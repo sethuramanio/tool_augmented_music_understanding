@@ -1,0 +1,84 @@
+\documentclass{article}
+\usepackage{spconf,amsmath,amssymb,graphicx,hyperref,booktabs,array,microtype,xcolor}
+
+\graphicspath{{figures/}}
+\usepackage[most]{tcolorbox}
+\usepackage{graphicx}  % \includegraphics
+\usepackage{caption}   % \captionsetup
+\usepackage{float} 
+\usepackage[scaled=0.85]{beramono}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\usepackage[table]{xcolor}   
+\definecolor{vGreen}{HTML}{E6F4EA}   % verdicts
+\definecolor{vBlue}{HTML}{E3EEFB}    % lightweight formats
+\definecolor{vRose}{HTML}{FBE7E7}    % raw tool output
+\definecolor{tGreen}{HTML}{2E7D32}
+\definecolor{tBlue}{HTML}{1F5FA8}
+\definecolor{tRose}{HTML}{B3261E}
+\definecolor{hdr}{HTML}{F2F2F2}
+
+\newtcolorbox{findingbox}{
+  enhanced,
+  colback=vBlue!60,
+  colframe=tBlue,
+  boxrule=0pt,
+  leftrule=2.5pt,
+  arc=2pt,
+  sharp corners=west,
+  left=6pt, right=6pt, top=4pt, bottom=4pt,
+  fontupper=\small,
+  before skip=6pt, after skip=6pt
+}
+
+\newcommand{\finding}[2]{%
+  \begin{findingbox}
+  \textcolor{tBlue}{\textbf{Finding #1.}}\ #2
+  \end{findingbox}}
+
+
+\IfFileExists{ptmr7t.tfm}{}{%
+  \renewcommand{\rmdefault}{cmr}%
+  \renewcommand{\sfdefault}{cmss}%
+  \renewcommand{\ttdefault}{cmtt}%
+  \typeout{** NOTE: PostScript fonts missing, using Computer Modern **}}
+
+\def\Ci#1{{\small[#1]}}
+% flipped-verdict format: F1 with a bar, replaces the old "F1x" everywhere
+\newcommand{\Fx}{\ensuremath{\overline{\mathrm{F1}}}}
+\newcommand{\Fxb}{\ensuremath{\overline{\mathbf{F1}}}}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+
+% \title{Tool-Augmented Music Analysis Requires Reasoning, Not Just Tool Outputs}
+
+\title{Audio-Language Models Copy Conclusions Instead of Deriving Them in Tool-Augmented Music Analysis}
+
+\name{Authors}
+\address{Affiliations}
+
+\begin{document}
+\ninept
+\maketitle
+% teaser figure removed 2026-09-24 (duplicate of the intro overview)
+
+
+
+\input{abstract}
+\begin{keywords}
+Audio--language models, music information retrieval, tool use, interpretability, model evaluation
+\end{keywords}
+
+\input{introduction}
+\input{method}
+\input{results}
+\input{conclusion}
+% \input{everything_else}
+
+
+
+
+\bibliographystyle{IEEEbib}
+\bibliography{refs}
+
+\end{document}

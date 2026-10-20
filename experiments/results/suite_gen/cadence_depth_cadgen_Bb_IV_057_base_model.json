@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "cadgen_Bb_IV_057",
+  "home_key": "Bb major",
+  "tool_report_a": "chord_report: bar5=Bb, bar6=Eb, bar7=F, bar8=Bb | home_key=Bb major | bar7=F | bar8=Bb | bar8_function=tonic (I) | bar8_pitches=Bb,D,F",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=Bb, bar6=Eb, bar7=F, bar8=Gm | home_key=Bb major | bar7=F | bar8=Gm | bar8_function=submediant (vi) | bar8_pitches=G,Bb,D",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

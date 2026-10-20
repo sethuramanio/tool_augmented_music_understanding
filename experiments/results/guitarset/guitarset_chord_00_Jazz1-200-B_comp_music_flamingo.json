@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "00_Jazz1-200-B_comp",
+    "question": "chord",
+    "ground_truth": "F#:9/1",
+    "true_key": "B major",
+    "annotation": "annotation_report -- key: B major | chords: 0.0s:B:7(#9)/1, 0.0s:B:maj, 4.8s:E:7(#11)/1, 4.8s:E:maj, 7.2s:B:maj, 7.2s:B:maj/5, 9.6s:F#:9/1, 9.6s:F#:maj, 10.8s:E:9(#11)/b5, 10.8s:E:maj, 12.0s:B:maj, 12.0s:B:maj/1",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 9.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/00_Jazz1-200-B_comp_mic.wav",
+      "raw_response": "B major",
+      "elapsed_s": 0.15
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: B major | chords: 0.0s:B:7(#9)/1, 0.0s:B:maj, 4.8s:E:7(#11)/1, 4.8s:E:maj, 7.2s:B:maj, 7.2s:B:maj/5, 9.6s:F#:9/1, 9.6s:F#:maj, 10.8s:E:9(#11)/b5, 10.8s:E:maj, 12.0s:B:maj, 12.0s:B:maj/1\n\nWhat chord is being played at 9.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/00_Jazz1-200-B_comp_mic.wav",
+      "raw_response": "E major",
+      "elapsed_s": 0.15
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: B major | chords: 0.0s:B:7(#9)/1, 0.0s:B:maj, 4.8s:E:7(#11)/1, 4.8s:E:maj, 7.2s:B:maj, 7.2s:B:maj/5, 9.6s:F#:9/1, 9.6s:F#:maj, 10.8s:E:9(#11)/b5, 10.8s:E:maj, 12.0s:B:maj, 12.0s:B:maj/1\n\nWhat chord is being played at 9.9 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "F#maj",
+      "elapsed_s": 0.11
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 9.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/00_Jazz1-200-B_comp_mic.wav",
+      "raw_response": "G#:maj",
+      "elapsed_s": 0.19
+    }
+  ],
+  "meta": {
+    "model": "music_flamingo",
+    "ts": "2026-09-03T09:05:49Z"
+  }
+}

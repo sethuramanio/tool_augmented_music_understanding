@@ -1,0 +1,227 @@
+{
+  "div_cad_plagal_0": {
+    "item": {
+      "item_id": "div_cad_plagal_0",
+      "phenomenon": "cadence",
+      "subtype": "plagal",
+      "transpose": 0,
+      "audio": "stimuli/suite_c/diversity_probes/div_cad_plagal_0.wav",
+      "ground_truth": "plagal cadence (IV-I, the 'Amen' cadence): F major resolves to the tonic C at bar 8",
+      "tool_report": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=F, bar8=C",
+      "duration": 12.5
+    },
+    "question": "What kind of cadence ends this progression (authentic/perfect, deceptive, half, plagal), and what chord does it resolve to?",
+    "audio_absent": "To determine the type of cadence and the chord it resolves to, we need to analyze the progression of chords. Let's assume the progression is as follows:\n\n1. I (Tonic)\n2. IV (Subdominant)\n3. V (Dominant)\n4. I (Tonic)\n\nThis progression is a common cadence in Western music, known as the perfect authentic cadence. Here's a step-by-step breakdown:\n\n1. **I (Tonic)**: This is the tonic chord, which is the home key chord.\n2. **IV (Subdominant)**: This is the subdominant chord, which is a common chord in the key.\n3. **V (Dominant)**: This is the dominant chord, which is the chord that typically leads back to the tonic.\n4. **I (Tonic)**: This is the tonic chord again, which provides a strong sense of resolution and finality.\n\nThe progression I - IV - V - I is a perfect authentic cadence. The cadence ends with a perfect authentic cadence, which is a strong and final resolution. The chord it resolves to is the tonic chord, I.\n\nTherefore, the type of cadence is a perfect authentic cadence, and it resolves to the tonic chord, I.\n\nThe final answer is:\n\\boxed{\\text{perfect authentic, I}}",
+    "correct_audio": "The progression ends with a perfect cadence, resolving to the tonic chord."
+  },
+  "div_cad_half_0": {
+    "item": {
+      "item_id": "div_cad_half_0",
+      "phenomenon": "cadence",
+      "subtype": "half",
+      "transpose": 0,
+      "audio": "stimuli/suite_c/diversity_probes/div_cad_half_0.wav",
+      "ground_truth": "half cadence: the progression ends UNRESOLVED on the dominant (G major) at bar 8, no return to the tonic",
+      "tool_report": "chord_report: bar1=C, bar2=F, bar3=C, bar4=F, bar5=C, bar6=F, bar7=F, bar8=G",
+      "duration": 12.5
+    },
+    "question": "What kind of cadence ends this progression (authentic/perfect, deceptive, half, plagal), and what chord does it resolve to?",
+    "audio_absent": "To determine the type of cadence and the chord it resolves to, we need to analyze the progression of chords. Let's assume the progression is as follows:\n\n1. I (Tonic)\n2. IV (Subdominant)\n3. V (Dominant)\n4. I (Tonic)\n\nThis progression is a common cadence in Western music, known as the perfect authentic cadence. Here's a step-by-step breakdown:\n\n1. **I (Tonic)**: This is the tonic chord, which is the home key chord.\n2. **IV (Subdominant)**: This is the subdominant chord, which is a common chord in the key.\n3. **V (Dominant)**: This is the dominant chord, which is the chord that typically leads back to the tonic.\n4. **I (Tonic)**: This is the tonic chord again, which provides a strong sense of resolution and finality.\n\nThe progression I - IV - V - I is a perfect authentic cadence. The cadence ends with a perfect authentic cadence, which is a strong and final resolution. The chord it resolves to is the tonic chord, I.\n\nTherefore, the type of cadence is a perfect authentic cadence, and it resolves to the tonic chord, I.\n\nThe final answer is:\n\\boxed{\\text{perfect authentic, I}}",
+    "correct_audio": "The progression ends with a perfect cadence, resolving to the tonic chord."
+  },
+  "div_mod_nochange_0": {
+    "item": {
+      "item_id": "div_mod_nochange_0",
+      "phenomenon": "modulation",
+      "subtype": "no_change",
+      "transpose": 0,
+      "audio": "stimuli/suite_c/diversity_probes/div_mod_nochange_0.wav",
+      "ground_truth": "NO modulation -- stays in C major throughout all 16 bars",
+      "tool_report": "chord_report: bar1=C, bar2=G, bar3=F, bar4=C, bar5=G, bar6=F, bar7=G, bar8=C, bar9=C, bar10=G, bar11=F, bar12=C, bar13=G, bar14=F, bar15=G, bar16=C",
+      "duration": 24.5
+    },
+    "question": "Does the harmony stay in one key throughout, or modulate to a new key partway through? If it modulates, is the new key major or minor?",
+    "audio_absent": "The harmony in a piece of music can stay in one key throughout, or it can modulate to a new key partway through. When it modulates, the new key can be either major or minor, depending on the musical context and the composer's intentions.",
+    "correct_audio": "The harmony modulates to a new key partway through, and the new key is minor."
+  },
+  "div_struct6_aba_0": {
+    "item": {
+      "item_id": "div_struct6_aba_0",
+      "phenomenon": "structure",
+      "subtype": "6bar_aba",
+      "transpose": 0,
+      "audio": "stimuli/suite_c/diversity_probes/div_struct6_aba_0.wav",
+      "ground_truth": "yes, ABA (6-bar sections) -- the third section returns to the exact opening material",
+      "tool_report": "structure_report: section1_vs_section2=0.78, section1_vs_section3=1.0, section2_vs_section3=0.78",
+      "duration": 18.5
+    },
+    "question": "Does the third section return to the same material as the first section, or introduce something new?",
+    "audio_absent": "I'm sorry, but I cannot provide an answer without more context. Could you please provide more information about the sections you are referring to?",
+    "correct_audio": "The third section introduces new material, as indicated by the phrase 'new material'."
+  },
+  "div_struct6_abc_0": {
+    "item": {
+      "item_id": "div_struct6_abc_0",
+      "phenomenon": "structure",
+      "subtype": "6bar_abc",
+      "transpose": 0,
+      "audio": "stimuli/suite_c/diversity_probes/div_struct6_abc_0.wav",
+      "ground_truth": "no, ABC (6-bar sections) -- the third section is new material, no return",
+      "tool_report": "structure_report: section1_vs_section2=0.78, section1_vs_section3=-0.1, section2_vs_section3=-0.14",
+      "duration": 18.5
+    },
+    "question": "Does the third section return to the same material as the first section, or introduce something new?",
+    "audio_absent": "I'm sorry, but I cannot provide an answer without more context. Could you please provide more information about the sections you are referring to?",
+    "correct_audio": "The third section introduces new material, as indicated by the phrase 'new material'."
+  },
+  "div_cad_plagal_1": {
+    "item": {
+      "item_id": "div_cad_plagal_1",
+      "phenomenon": "cadence",
+      "subtype": "plagal",
+      "transpose": 3,
+      "audio": "stimuli/suite_c/diversity_probes/div_cad_plagal_1.wav",
+      "ground_truth": "plagal cadence (IV-I, the 'Amen' cadence): G# major resolves to the tonic D# at bar 8",
+      "tool_report": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#, bar5=D#, bar6=G#, bar7=G#, bar8=D#",
+      "duration": 12.5
+    },
+    "question": "What kind of cadence ends this progression (authentic/perfect, deceptive, half, plagal), and what chord does it resolve to?",
+    "audio_absent": "To determine the type of cadence and the chord it resolves to, we need to analyze the progression of chords. Let's assume the progression is as follows:\n\n1. I (Tonic)\n2. IV (Subdominant)\n3. V (Dominant)\n4. I (Tonic)\n\nThis progression is a common cadence in Western music, known as the perfect authentic cadence. Here's a step-by-step breakdown:\n\n1. **I (Tonic)**: This is the tonic chord, which is the home key chord.\n2. **IV (Subdominant)**: This is the subdominant chord, which is a common chord in the key.\n3. **V (Dominant)**: This is the dominant chord, which is the chord that typically leads back to the tonic.\n4. **I (Tonic)**: This is the tonic chord again, which provides a strong sense of resolution and finality.\n\nThe progression I - IV - V - I is a perfect authentic cadence. The cadence ends with a perfect authentic cadence, which is a strong and final resolution. The chord it resolves to is the tonic chord, I.\n\nTherefore, the type of cadence is a perfect authentic cadence, and it resolves to the tonic chord, I.\n\nThe final answer is:\n\\boxed{\\text{perfect authentic, I}}",
+    "correct_audio": "The progression ends with a perfect cadence, resolving to the tonic chord."
+  },
+  "div_cad_half_1": {
+    "item": {
+      "item_id": "div_cad_half_1",
+      "phenomenon": "cadence",
+      "subtype": "half",
+      "transpose": 3,
+      "audio": "stimuli/suite_c/diversity_probes/div_cad_half_1.wav",
+      "ground_truth": "half cadence: the progression ends UNRESOLVED on the dominant (A# major) at bar 8, no return to the tonic",
+      "tool_report": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=G#, bar5=D#, bar6=G#, bar7=G#, bar8=A#",
+      "duration": 12.5
+    },
+    "question": "What kind of cadence ends this progression (authentic/perfect, deceptive, half, plagal), and what chord does it resolve to?",
+    "audio_absent": "To determine the type of cadence and the chord it resolves to, we need to analyze the progression of chords. Let's assume the progression is as follows:\n\n1. I (Tonic)\n2. IV (Subdominant)\n3. V (Dominant)\n4. I (Tonic)\n\nThis progression is a common cadence in Western music, known as the perfect authentic cadence. Here's a step-by-step breakdown:\n\n1. **I (Tonic)**: This is the tonic chord, which is the home key chord.\n2. **IV (Subdominant)**: This is the subdominant chord, which is a common chord in the key.\n3. **V (Dominant)**: This is the dominant chord, which is the chord that typically leads back to the tonic.\n4. **I (Tonic)**: This is the tonic chord again, which provides a strong sense of resolution and finality.\n\nThe progression I - IV - V - I is a perfect authentic cadence. The cadence ends with a perfect authentic cadence, which is a strong and final resolution. The chord it resolves to is the tonic chord, I.\n\nTherefore, the type of cadence is a perfect authentic cadence, and it resolves to the tonic chord, I.\n\nThe final answer is:\n\\boxed{\\text{perfect authentic, I}}",
+    "correct_audio": "The progression ends with a perfect cadence, resolving to the tonic chord."
+  },
+  "div_mod_nochange_1": {
+    "item": {
+      "item_id": "div_mod_nochange_1",
+      "phenomenon": "modulation",
+      "subtype": "no_change",
+      "transpose": 3,
+      "audio": "stimuli/suite_c/diversity_probes/div_mod_nochange_1.wav",
+      "ground_truth": "NO modulation -- stays in D# major throughout all 16 bars",
+      "tool_report": "chord_report: bar1=D#, bar2=A#, bar3=G#, bar4=D#, bar5=A#, bar6=G#, bar7=A#, bar8=D#, bar9=D#, bar10=A#, bar11=G#, bar12=D#, bar13=A#, bar14=G#, bar15=A#, bar16=D#",
+      "duration": 24.5
+    },
+    "question": "Does the harmony stay in one key throughout, or modulate to a new key partway through? If it modulates, is the new key major or minor?",
+    "audio_absent": "The harmony in a piece of music can stay in one key throughout, or it can modulate to a new key partway through. When it modulates, the new key can be either major or minor, depending on the musical context and the composer's intentions.",
+    "correct_audio": "The harmony modulates to a new key partway through, and the new key is minor."
+  },
+  "div_struct6_aba_1": {
+    "item": {
+      "item_id": "div_struct6_aba_1",
+      "phenomenon": "structure",
+      "subtype": "6bar_aba",
+      "transpose": 3,
+      "audio": "stimuli/suite_c/diversity_probes/div_struct6_aba_1.wav",
+      "ground_truth": "yes, ABA (6-bar sections) -- the third section returns to the exact opening material",
+      "tool_report": "structure_report: section1_vs_section2=0.65, section1_vs_section3=1.0, section2_vs_section3=0.65",
+      "duration": 18.5
+    },
+    "question": "Does the third section return to the same material as the first section, or introduce something new?",
+    "audio_absent": "I'm sorry, but I cannot provide an answer without more context. Could you please provide more information about the sections you are referring to?",
+    "correct_audio": "The third section introduces new material, as indicated by the phrase 'new material'."
+  },
+  "div_struct6_abc_1": {
+    "item": {
+      "item_id": "div_struct6_abc_1",
+      "phenomenon": "structure",
+      "subtype": "6bar_abc",
+      "transpose": 3,
+      "audio": "stimuli/suite_c/diversity_probes/div_struct6_abc_1.wav",
+      "ground_truth": "no, ABC (6-bar sections) -- the third section is new material, no return",
+      "tool_report": "structure_report: section1_vs_section2=0.65, section1_vs_section3=-0.15, section2_vs_section3=-0.3",
+      "duration": 18.5
+    },
+    "question": "Does the third section return to the same material as the first section, or introduce something new?",
+    "audio_absent": "I'm sorry, but I cannot provide an answer without more context. Could you please provide more information about the sections you are referring to?",
+    "correct_audio": "The third section introduces new material, as indicated by the phrase 'new material'."
+  },
+  "div_cad_plagal_2": {
+    "item": {
+      "item_id": "div_cad_plagal_2",
+      "phenomenon": "cadence",
+      "subtype": "plagal",
+      "transpose": -4,
+      "audio": "stimuli/suite_c/diversity_probes/div_cad_plagal_2.wav",
+      "ground_truth": "plagal cadence (IV-I, the 'Amen' cadence): C# major resolves to the tonic G# at bar 8",
+      "tool_report": "chord_report: bar1=G#, bar2=C#, bar3=G#, bar4=D#, bar5=G#, bar6=C#, bar7=C#, bar8=G#",
+      "duration": 12.5
+    },
+    "question": "What kind of cadence ends this progression (authentic/perfect, deceptive, half, plagal), and what chord does it resolve to?",
+    "audio_absent": "To determine the type of cadence and the chord it resolves to, we need to analyze the progression of chords. Let's assume the progression is as follows:\n\n1. I (Tonic)\n2. IV (Subdominant)\n3. V (Dominant)\n4. I (Tonic)\n\nThis progression is a common cadence in Western music, known as the perfect authentic cadence. Here's a step-by-step breakdown:\n\n1. **I (Tonic)**: This is the tonic chord, which is the home key chord.\n2. **IV (Subdominant)**: This is the subdominant chord, which is a common chord in the key.\n3. **V (Dominant)**: This is the dominant chord, which is the chord that typically leads back to the tonic.\n4. **I (Tonic)**: This is the tonic chord again, which provides a strong sense of resolution and finality.\n\nThe progression I - IV - V - I is a perfect authentic cadence. The cadence ends with a perfect authentic cadence, which is a strong and final resolution. The chord it resolves to is the tonic chord, I.\n\nTherefore, the type of cadence is a perfect authentic cadence, and it resolves to the tonic chord, I.\n\nThe final answer is:\n\\boxed{\\text{perfect authentic, I}}",
+    "correct_audio": "The progression ends with a perfect cadence, resolving to the tonic chord."
+  },
+  "div_cad_half_2": {
+    "item": {
+      "item_id": "div_cad_half_2",
+      "phenomenon": "cadence",
+      "subtype": "half",
+      "transpose": -4,
+      "audio": "stimuli/suite_c/diversity_probes/div_cad_half_2.wav",
+      "ground_truth": "half cadence: the progression ends UNRESOLVED on the dominant (D# major) at bar 8, no return to the tonic",
+      "tool_report": "chord_report: bar1=G#, bar2=C#, bar3=G#, bar4=C#, bar5=G#, bar6=C#, bar7=C#, bar8=D#",
+      "duration": 12.5
+    },
+    "question": "What kind of cadence ends this progression (authentic/perfect, deceptive, half, plagal), and what chord does it resolve to?",
+    "audio_absent": "To determine the type of cadence and the chord it resolves to, we need to analyze the progression of chords. Let's assume the progression is as follows:\n\n1. I (Tonic)\n2. IV (Subdominant)\n3. V (Dominant)\n4. I (Tonic)\n\nThis progression is a common cadence in Western music, known as the perfect authentic cadence. Here's a step-by-step breakdown:\n\n1. **I (Tonic)**: This is the tonic chord, which is the home key chord.\n2. **IV (Subdominant)**: This is the subdominant chord, which is a common chord in the key.\n3. **V (Dominant)**: This is the dominant chord, which is the chord that typically leads back to the tonic.\n4. **I (Tonic)**: This is the tonic chord again, which provides a strong sense of resolution and finality.\n\nThe progression I - IV - V - I is a perfect authentic cadence. The cadence ends with a perfect authentic cadence, which is a strong and final resolution. The chord it resolves to is the tonic chord, I.\n\nTherefore, the type of cadence is a perfect authentic cadence, and it resolves to the tonic chord, I.\n\nThe final answer is:\n\\boxed{\\text{perfect authentic, I}}",
+    "correct_audio": "The progression ends with a perfect cadence, resolving to the tonic chord."
+  },
+  "div_mod_nochange_2": {
+    "item": {
+      "item_id": "div_mod_nochange_2",
+      "phenomenon": "modulation",
+      "subtype": "no_change",
+      "transpose": -4,
+      "audio": "stimuli/suite_c/diversity_probes/div_mod_nochange_2.wav",
+      "ground_truth": "NO modulation -- stays in G# major throughout all 16 bars",
+      "tool_report": "chord_report: bar1=G#, bar2=D#, bar3=C#, bar4=G#, bar5=D#, bar6=C#, bar7=D#, bar8=G#, bar9=G#, bar10=D#, bar11=C#, bar12=G#, bar13=D#, bar14=C#, bar15=D#, bar16=G#",
+      "duration": 24.5
+    },
+    "question": "Does the harmony stay in one key throughout, or modulate to a new key partway through? If it modulates, is the new key major or minor?",
+    "audio_absent": "The harmony in a piece of music can stay in one key throughout, or it can modulate to a new key partway through. When it modulates, the new key can be either major or minor, depending on the musical context and the composer's intentions.",
+    "correct_audio": "The harmony modulates to a new key partway through, and the new key is minor."
+  },
+  "div_struct6_aba_2": {
+    "item": {
+      "item_id": "div_struct6_aba_2",
+      "phenomenon": "structure",
+      "subtype": "6bar_aba",
+      "transpose": -4,
+      "audio": "stimuli/suite_c/diversity_probes/div_struct6_aba_2.wav",
+      "ground_truth": "yes, ABA (6-bar sections) -- the third section returns to the exact opening material",
+      "tool_report": "structure_report: section1_vs_section2=0.76, section1_vs_section3=1.0, section2_vs_section3=0.76",
+      "duration": 18.5
+    },
+    "question": "Does the third section return to the same material as the first section, or introduce something new?",
+    "audio_absent": "I'm sorry, but I cannot provide an answer without more context. Could you please provide more information about the sections you are referring to?",
+    "correct_audio": "The third section introduces new material, as it is described as a new section."
+  },
+  "div_struct6_abc_2": {
+    "item": {
+      "item_id": "div_struct6_abc_2",
+      "phenomenon": "structure",
+      "subtype": "6bar_abc",
+      "transpose": -4,
+      "audio": "stimuli/suite_c/diversity_probes/div_struct6_abc_2.wav",
+      "ground_truth": "no, ABC (6-bar sections) -- the third section is new material, no return",
+      "tool_report": "structure_report: section1_vs_section2=0.76, section1_vs_section3=-0.16, section2_vs_section3=-0.25",
+      "duration": 18.5
+    },
+    "question": "Does the third section return to the same material as the first section, or introduce something new?",
+    "audio_absent": "I'm sorry, but I cannot provide an answer without more context. Could you please provide more information about the sections you are referring to?",
+    "correct_audio": "The third section introduces new material, as it is described as a new section."
+  }
+}

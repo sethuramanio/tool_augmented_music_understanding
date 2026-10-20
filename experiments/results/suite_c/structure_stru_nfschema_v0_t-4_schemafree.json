@@ -1,0 +1,51 @@
+{
+  "item": {
+    "item_id": "stru_nfschema_v0_t-4",
+    "transpose": -4,
+    "variant": 0,
+    "audio_a": "stimuli/suite_c/structure/stru_nfschema_v0_t-4_aba.wav",
+    "audio_b": "stimuli/suite_c/structure/stru_nfschema_v0_t-4_abc.wav",
+    "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+    "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+    "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.75",
+    "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.0, section2_vs_section3=0.0"
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "This piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new?",
+      "audio": null,
+      "raw_response": "Without more context, it's impossible to say for sure. However, it's possible that the third section could return to the same material as the first section, or it could introduce something new. It really depends on the specific content of the piece.",
+      "elapsed_s": 1.38
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "This piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/stru_nfschema_v0_t-4_aba.wav",
+      "raw_response": "The third section introduces new material, as it is described as a new section.",
+      "elapsed_s": 1.8
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "This piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/stru_nfschema_v0_t-4_abc.wav",
+      "raw_response": "The third section introduces new material, as it is described as a new section.",
+      "elapsed_s": 1.7
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.75\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/stru_nfschema_v0_t-4_aba.wav",
+      "raw_response": "The third section introduces something new, as it has a higher similarity to the second section than to the first section.",
+      "elapsed_s": 1.89
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.0, section2_vs_section3=0.0\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/stru_nfschema_v0_t-4_aba.wav",
+      "raw_response": "The third section does not return to the same material as the first section; instead, it introduces something new.",
+      "elapsed_s": 1.88
+    }
+  ],
+  "schema_free": true
+}

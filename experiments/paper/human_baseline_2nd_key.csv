@@ -1,0 +1,21 @@
+clip_2nd,clip_rater1,phenomenon,item,version,ground_truth,rater1_answer
+r2_001.wav,hb_003.wav,motif,motif_scaled_v3_t+0,a,"yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",Exact transposition.
+r2_002.wav,hb_002.wav,structure,struct_scaled_v4_t+0,a,"yes, ternary/ABA form -- the third section returns to the exact opening material of section 1","Returns to the first section, ABA."
+r2_003.wav,hb_041.wav,scale,scale_scaled_v3_t+0,b,,Natural 4th. The mode is Ionian/major.
+r2_004.wav,hb_033.wav,structure,struct_scaled_v2_t+0,b,"no, through-composed -- the third section introduces new material, it does not return to section 1",Introduce something new. The clip is of the ABC form.
+r2_005.wav,hb_029.wav,cadence,cad_scaled_v2_t+0,b,deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8,Deceptive cadence.
+r2_006.wav,hb_013.wav,motif,motif_scaled_v4_t+0,b,"no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",It is NOT an exact transposition. The 3rd note is a 3rd in the first phrase and a 4th in the second phrase.
+r2_007.wav,hb_025.wav,structure,struct_scaled_v0_t+0,a,"yes, ternary/ABA form -- the third section returns to the exact opening material of section 1","Returns to the first section, ABA."
+r2_008.wav,hb_038.wav,cadence,cad_scaled_v0_t+0,a,authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8,Authentic / Perfect cadence.
+r2_009.wav,hb_036.wav,modulation,mod_scaled_v4_t+0,b,"modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",It modulates to a new key. The new key is in a minor key.
+r2_010.wav,hb_039.wav,scale,scale_scaled_v5_t+0,a,,Raised 4th. Lydian.
+r2_011.wav,hb_060.wav,cadence,cad_scaled_v1_t+0,b,deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8,Deceptive cadence.
+r2_012.wav,hb_048.wav,cadence,cad_scaled_v5_t+0,a,authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8,Authentic / Perfect cadence.
+r2_013.wav,hb_024.wav,modulation,mod_scaled_v2_t+0,a,"modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",It modulates to a new key. The new key is major.
+r2_014.wav,hb_046.wav,motif,motif_scaled_v0_t+0,b,"no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",It is NOT an exact transposition. The 3rd note in the first motif is a fifth. The 3rd note in the second phrase is a sharp fourth.
+r2_015.wav,hb_050.wav,structure,struct_scaled_v0_t+0,b,"no, through-composed -- the third section introduces new material, it does not return to section 1",Introduce something new. The clip is of the ABC form.
+r2_016.wav,hb_035.wav,scale,scale_scaled_v0_t+0,a,,Raised 4th. Lydian.
+r2_017.wav,hb_056.wav,scale,scale_scaled_v0_t+0,b,,Natural 4th. The mode is Ionian/major.
+r2_018.wav,hb_006.wav,modulation,mod_scaled_v0_t+0,b,"modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",It modulates to a new key. The new key is in a minor key.
+r2_019.wav,hb_017.wav,motif,motif_scaled_v4_t+0,a,"yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",Exact transposition.
+r2_020.wav,hb_053.wav,modulation,mod_scaled_v3_t+0,b,"modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",It modulates to a new key. The new key is in a minor key.

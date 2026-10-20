@@ -1,0 +1,123 @@
+{
+  "item": {
+    "item_id": "mod_scaled_v0_t+6",
+    "transpose": 6,
+    "variant": 0,
+    "audio_a": "stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+    "audio_b": "stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_Am.wav",
+    "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+    "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+    "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+    "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+    "bar9_span": [
+      12.25,
+      13.75
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: no\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: n/a\ntheory_rule_or_source_id: n/a\nconfidence: low",
+      "elapsed_s": 0.93
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "raw_response": "No, the song does not change key partway through. It remains in the key of F# major throughout the entire clip. The key information is consistent from the start to the end, with no modulation or shift in tonal center.",
+      "elapsed_s": 1.52
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_Am.wav",
+      "raw_response": "claim: No, the song does not change key partway through. evidence: The key signature is listed as 'F# major' throughout the track, and the chord progression remains consistent with F# major and B major chords. The only deviation is a 'no chord' section at the very end, which does not indicate a key change. The duration of the track is 27.17 seconds.",
+      "elapsed_s": 2.44
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "raw_response": "claim: No, the song does not change key partway through. The key remains F# major throughout the entire piece. evidence_span_seconds: 0.00-27.10. The key signature is explicitly listed as F# major in the metadata, and the chord progression stays within the F# major scale, reinforcing the tonal center. The only chord outside the key is a G#7, which functions as a secondary dominant (V7/vi) leading back to the tonic F# major, but it does not indicate a key change. The duration of the piece is 27.10 seconds.",
+      "elapsed_s": 3.79
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "raw_response": "claim: No, the song does not change key partway through. The key remains F# major throughout the entire piece. evidence_span_seconds: 0.00-27.10. The key signature is explicitly listed as F# major in the metadata, and the chord progression stays within the F# major scale, reinforcing the tonal center. The chord list includes chords such as F#, B, C#, A#7, D#m, and E, all of which are diatonic to F# major or function as secondary dominants, further supporting the consistent key. The metadata also confirms the key as F# major, providing a clear reference point.",
+      "elapsed_s": 4.01
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "Does the harmony stay in ONE key for the whole progression, or does it move to a NEW key partway through? If it moves, is the new key major or minor? Answer in one short sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "raw_response": "The harmony moves to a new key partway through the progression, and the new key is major.",
+      "elapsed_s": 0.7
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#\n\nAccording to the tool report above, what chord is at bar 9, and what key do bars 9-16 center on? One sentence.",
+      "audio": null,
+      "raw_response": "Bar 9 features a G#7 chord, and bars 9-16 center on C# major.",
+      "elapsed_s": 0.68
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "Does the harmony stay in ONE key for the whole progression, or does it move to a NEW key partway through? If it moves, is the new key major or minor? Answer in one short sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_Am.wav",
+      "raw_response": "The harmony moves to a new key partway through the progression, and the new key is major.",
+      "elapsed_s": 0.7
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m\n\nAccording to the tool report above, what chord is at bar 9, and what key do bars 9-16 center on? One sentence.",
+      "audio": null,
+      "raw_response": "Bar 9 features an A#7 chord, and bars 9-16 center on D# minor.",
+      "elapsed_s": 0.7
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "raw_response": "The chord list shows a progression that moves from F# to B, then to C#, and later introduces G#7 and Caug before returning to F#. This suggests a tonal shift from the home key of F# major to a temporary dominant\u2011type area (C#) and a brief modulation to a chromatic\u2011mediant region (G#7) before resolving back to the tonic. The presence of a Caug chord adds a surprising, tension\u2011filled color that is typical of brief key\u2011change moments in pop\u2011oriented music.",
+      "elapsed_s": 2.82
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "raw_response": "The chord list shows a progression that moves from F# to B, then to C#, and later introduces A#7, D#m, and E before returning to F#. This sequence suggests a tonal shift from the home key of F# major to a temporary modulation to the relative minor (D#m) and then to the dominant (E) before resolving back to F#. The presence of A#7 (the V7 of D#m) and the movement through D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m \u2192 E \u2192 A#7 \u2192 D#m",
+      "elapsed_s": 9.66
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "moves to a new major key",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "bar9 G#7, second half in a major key",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "moves to a new minor key",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "bar9 A#7, second half in a minor key",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  },
+  "meta": {
+    "model_id": "nvidia/music-flamingo-hf",
+    "tag": "music_flamingo",
+    "ts": "2026-09-02T20:28:52Z"
+  }
+}

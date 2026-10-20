@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "cadgen_A_IV_041",
+  "home_key": "A major",
+  "tool_report_a": "chord_report: bar5=A, bar6=D, bar7=E, bar8=A | home_key=A major | bar7=E | bar8=A | bar8_function=tonic (I) | bar8_pitches=A,C#,E",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=A, bar6=D, bar7=E, bar8=F#m | home_key=A major | bar7=E | bar8=F#m | bar8_function=submediant (vi) | bar8_pitches=F#,A,C#",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

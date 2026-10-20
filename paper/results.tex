@@ -1,0 +1,192 @@
+\section{Results}
+\label{sec:results}
+
+\finding{1}{Models follow stated conclusions, even when they are wrong.}
+\noindent When the tool output states the conclusion (F1/F3), all models are
+near-perfect. But when we deliberately flip that conclusion in \Fx{}, accuracy falls to $0\%$ for every model, the frontier models included (Table~\ref{tab:profile}, last column): each follows the incorrect statement, even when audio is available. Thus, the models read the tool output but do not reliably verify its conclusion.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig1_format_profile.pdf}
+\caption{Pair accuracy by tool-output format, without and with audio, structure and modulation pooled ($n{=}60$ pairs, $12$ compositions). Open models drop abruptly from the verdict formats (\textcolor{tGreen}{F1, F3}) to the measurement formats (\textcolor{tRose}{F2, F4, F5, F6}); the frontier model drops less. Two models are omitted for space; all five are in Table~\ref{tab:profile}.}
+\label{fig:profile}
+\end{figure}
+
+% NEW (2026-09-24): compact numeric companion to Fig. 2, all five models.
+% Data: PINNED_NUMBERS.md Sec. 4 (Rupali's deltas, reproduced on current files).
+\begin{table}[t]
+\centering
+\caption{Format profile, pair accuracy (\%), structure and modulation pooled ($n{=}60$ pairs, $12$ compositions). \textcolor{tGreen}{Verdict} $=$ F1/F3, \textcolor{tRose}{Measurement} $=$ F2/F4/F5/F6. $\Delta$ is verdict minus measurement, no audio [95\% CI] and with audio. \Fx{} is the flipped verdict (pair accuracy; $0$ means every pair followed the wrong statement).}
+\label{tab:profile}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l cc cc c@{}}
+\toprule
+\rowcolor{hdr}
+Model & \textcolor{tGreen}{Verdict} & \textcolor{tRose}{Meas.} & $\Delta$ no audio & $\Delta$ $+$aud. & \Fx{} \\
+\midrule
+Qwen2.5-Omni     & \cellcolor{vGreen}100 & \cellcolor{vRose}36 & 64 \Ci{56,72} & 48 & 0 \\
+Music Flamingo   & \cellcolor{vGreen}100 & \cellcolor{vRose}35 & 65 \Ci{48,83} & 67 & 0 \\
+Audio Flamingo 3 & \cellcolor{vGreen}100 & \cellcolor{vRose}35 & 65 \Ci{48,83} & 58 & 0 \\
+Gemini 2.5 Flash & \cellcolor{vGreen}100 & \cellcolor{vRose}85 & 15 \Ci{9,21}  & 21 & 0 \\
+Gemini 3.6 Flash & \cellcolor{vGreen}100 & \cellcolor{vRose}90 & 10 \Ci{4,17}  & 15 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\finding{2}{Accuracy falls with the distance between tool output and answer; one reasoning step is enough.}
+
+% EDIT (2026-09-24): the format-profile paragraph moved here from Finding 1;
+% it is about report form, not about following a stated conclusion.
+\noindent\textbf{The format profile.} The gap appears as soon as the tool provides measurements rather than the answer itself (Fig.~\ref{fig:profile}, Table~\ref{tab:profile}). In the no-audio condition, open-model accuracy drops from \textcolor{tRose}{\textbf{$100\% \to {\sim}35\%$}}, while the Gemini models show a smaller but consistent drop. Providing the relevant tool output is therefore not sufficient; performance depends on how much reasoning remains between that output and the answer. Modulation F2 reveals one confound: it gives the new key but not the home key, so the output alone does not establish that a modulation occurred. We therefore use a controlled derivation ladder in which every rung contains sufficient information, while only the number of reasoning steps changes.
+
+\noindent\textbf{The derivation ladder.} We fix the musical fact and vary how many reasoning steps separate the tool output from the answer (Fig.~\ref{fig:depth}, Table~\ref{tab:ladder}). On modulation, all three open models score $100\%$ when the report states the conclusion (d0). Replacing the conclusion with the new key, ``D major,'' leaves one step: recognizing that D major is a major key. Accuracy falls to as low as $57\%$. Giving the secondary dominant instead (d2) drops it to $0$--$26\%$, at or below chance. Giving only its pitches (d3) drops it to $0\%$. The question and answer never change. Only the derivation does. Cadence and structure follow the same trend, though the step where models fail differs by task. The limitation appears before any long chain of reasoning. One elementary step between tool output and answer already costs up to $43$ points.
+% NEW sentence (2026-09-24): the frontier ladder now exists (PINNED_NUMBERS.md, Sec. 5 addendum).
+The frontier models split on the hardest chain: Gemini 2.5 Flash collapses at d2 like the open models ($15\%$), while Gemini 3.6 Flash, which reasons internally before answering, holds $86$ and $82\%$ at d2 and d3; both are at or near $100\%$ on every cadence and structure rung.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_depth_ladder.pdf}
+\caption{Pair accuracy against derivation depth on three tasks, no audio, $n{=}72$ independent items each. Depth zero states the conclusion; each further step withholds one inference. Open models in colour, frontier models in grey; dotted line is chance ($25\%$).}
+\label{fig:depth}
+\end{figure}
+
+
+\finding{3}{The first-step failure is not a knowledge gap}
+\label{sec:knowledge}
+\noindent A natural explanation for the depth drop is missing music-theory knowledge. We test the required intermediate facts directly
+(Table~\ref{tab:ladder}, right block). At d1, all three open models identify whether a named key is major or minor with 100\% accuracy, yet score as low as 57\% when that same fact must be used to answer the modulation question. Thus, even the first-step failure reflects difficulty applying available knowledge to the tool output, not simply missing knowledge. At deeper levels, both effects appear: some models lack the required theory, while others know the intermediate facts but still fail to combine them. The derivation failure therefore cannot be explained by knowledge gaps alone.
+
+% NEW (2026-09-24): the unified table requested in the TODO. Left block: the
+% modulation ladder, no-audio / +audio where audio exists (open models; the
+% Gemini audio ladder is running and can be filled in). Right block: the
+% isolated fact each rung needs. Data: PINNED_NUMBERS.md Sec. 5, 5-addendum, 6;
+% Gemini knowledge probes from results/mechanism/knowledge_probe_gemini-*.csv.
+\begin{table}[t]
+\centering
+\caption{Modulation: derivation ladder beside the knowledge each depth needs. Colour marks the reasoning required: \textcolor{tGreen}{none}, \textcolor{tBlue}{one step}, \textcolor{tRose}{two or more}. \emph{Audio, no report}: pair accuracy from the clip alone (chance $25$). \emph{Ladder}: pair accuracy (\%) without / with audio ($n{=}72$ items; one number when both agree). \emph{Knowledge}: the fact each depth needs, asked alone ($n{=}48$): d1, is a named key major or minor; d2, which key a dominant seventh resolves to / whether a scale degree is major or minor; d3, which chord a set of pitches spells. G2.5F/G3.6F: Gemini 2.5/3.6 Flash.}
+\label{tab:ladder}
+\scriptsize
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l c cccc ccc@{}}
+\toprule
+\rowcolor{hdr}
+ & Audio, & \multicolumn{4}{c}{Ladder, without/with audio} & \multicolumn{3}{c}{Knowledge, asked alone} \\
+\rowcolor{hdr}
+Model & no report & \textcolor{tGreen}{d0} & \textcolor{tBlue}{d1} & \textcolor{tRose}{d2} & \textcolor{tRose}{d3} & \textcolor{tBlue}{d1} & \textcolor{tRose}{d2} & \textcolor{tRose}{d3} \\
+\midrule
+Qwen       & 17 & \cellcolor{vGreen}100 & \cellcolor{vBlue}76/89 & \cellcolor{vRose}26/25 & \cellcolor{vRose}0/0  & \cellcolor{vBlue}100 & \cellcolor{vRose}19/59  & \cellcolor{vRose}0  \\
+AF3        & 0  & \cellcolor{vGreen}100 & \cellcolor{vBlue}81/8  & \cellcolor{vRose}0/0   & \cellcolor{vRose}0/0  & \cellcolor{vBlue}100 & \cellcolor{vRose}17/100 & \cellcolor{vRose}12 \\
+MF         & 0  & \cellcolor{vGreen}100 & \cellcolor{vBlue}57/81 & \cellcolor{vRose}6/3   & \cellcolor{vRose}0/1  & \cellcolor{vBlue}100 & \cellcolor{vRose}85/59  & \cellcolor{vRose}19 \\
+G2.5F & 17 & \cellcolor{vGreen}100 & \cellcolor{vBlue}100     & \cellcolor{vRose}15/43 & \cellcolor{vRose}21/32 & \cellcolor{vBlue}100 & \cellcolor{vRose}83/100 & \cellcolor{vRose}18 \\
+G3.6F & 13 & \cellcolor{vGreen}100 & \cellcolor{vBlue}100     & \cellcolor{vRose}86/81 & \cellcolor{vRose}82/47 & \cellcolor{vBlue}100 & \cellcolor{vRose}85/100 & \cellcolor{vRose}23 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\finding{4}{Audio does not rescue derivation, and the gap persists on real recordings.}
+
+Providing the original audio does not recover failures at deeper derivation depths (Table~\ref{tab:ladder}, left). We then test whether the same pattern holds when the tool output comes from a running librosa analyzer \cite{librosa} rather than the template report, and whether it carries over to real GuitarSet recordings \cite{guitarset} (Table~\ref{tab:real}). When the analyzer is correct, conclusion-style outputs remain near-perfect, while measurement-style outputs reduce accuracy by 54--73 points across the three open models. When the analyzer gives an incorrect conclusion, the models follow it rather than correcting it from the audio, and on GuitarSet every model follows a wrong key annotation (33--100\% of the time) even though the open models identify the key from audio alone in 50--62\% of recordings and the Geminis in only 8--15\%. Thus, neither access to the audio nor real tool output nor real recordings removes the derivation gap.
+% EDIT NOTE (2026-09-24): the original sentence said the analyser ran on GuitarSet; it ran on the synthetic battery audio. See METHOD_NOTES.md, point 0.
+
+% NEW (2026-09-24). CORRECTION to the source text: the "real tool" sweep
+% (delta 60/73/54, tool correct on 56/60) ran a real librosa analyser on the
+% SYNTHETIC battery audio (gpu/eval_format_sweep_realtool.py reads
+% stimuli/suite_c/). GuitarSet was a separate experiment (gpu/eval_guitarset.py):
+% key identification from real recordings with human annotations supplied as
+% the "tool" (audio only / +correct / annotation only / +wrong). The table keeps
+% the two apart. Data: paper/realtool_results.md, paper/NUMBERS.md (perceive_ok,
+% GuitarSet table), PINNED_NUMBERS.md Sec. 8.
+\begin{table}[t]
+\centering
+\caption{Beyond the template report. \emph{Audio, no report}: accuracy from the recording alone (synthetic: pair accuracy, chance $25$; GuitarSet: open-ended key identification on $60$ recordings, chance about $4$). $\Delta$: verdict minus measurement formats, without / with audio, for the template report and for a running librosa analyser on the same synthetic audio (analyser correct on $56$ of $60$ pairs in the open-model runs, $54$ in the Gemini runs). \emph{Wrong verdict followed}: how often a wrong tool conclusion was adopted (synthetic \Fx{}; the analyser's wrong pairs; a wrong key annotation on GuitarSet).}
+\label{tab:real}
+\scriptsize
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l cc cc ccc@{}}
+\toprule
+\rowcolor{hdr}
+ & \multicolumn{2}{c}{Audio, no report} & \multicolumn{2}{c}{$\Delta$ verdict$-$meas.} & \multicolumn{3}{c}{Wrong verdict followed (\%)} \\
+\rowcolor{hdr}
+Model & Synth. & Guitar & Templ. & Librosa & \Fx{} & Librosa & Guitar \\
+\midrule
+Qwen       & 21 & 55 & \cellcolor{vRose}64/48 & \cellcolor{vRose}60/57 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}63 \\
+MF         & 0  & 62 & \cellcolor{vRose}65/67 & \cellcolor{vRose}73/52 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 \\
+AF3        & 0  & 50 & \cellcolor{vRose}65/58 & \cellcolor{vRose}54/61 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}33 \\
+\midrule
+G2.5F & 17 & 8  & \cellcolor{vRose}15/21 & \cellcolor{vRose}33/23 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 \\
+G3.6F & 13 & 15 & \cellcolor{vRose}10/15 & \cellcolor{vRose}12/22 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\finding{5}{Derivation fails either because the conclusion is never formed or because it is lost.}
+
+\noindent The mechanistic probes reveal two distinct failure modes
+(Fig.~\ref{fig:mech}, Table~\ref{tab:steer}). For modulation, the correct answer never becomes
+reliably decodable at any layer when derivation is required. Activation
+steering does not recover it, and explicitly providing the required rule
+also fails to help. These three probes point to an \emph{absence} failure: the model does not appear to form the required conclusion.
+Structure shows the opposite pattern. Although the final answer is wrong, the correct conclusion becomes decodable on 93\% of items at an intermediate layer before weakening toward the output. This is a \emph{loss} failure: useful information is formed internally but does not reliably reach the final prediction. Notably, structure is also the task on which Qwen remains robust to greater derivation depth, reaching 90\% at d2, linking stronger internal representation with greater behavioral robustness. These results suggest different opportunities for intervention. If the conclusion is never formed, as in modulation, there may be little for prompting to recover. If it is formed but lost, as in structure, externalizing that intermediate interpretation may help. We test this directly next.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_logit_lens.pdf}
+\caption{Logit lens on Qwen2.5-Omni: log-probability margin between the correct and incorrect answer words decoded from each layer. With derivation required the margin never leaves zero for modulation (d2, $n{=}72$ items) but rises to $+0.9$ at layer $25$ for structure (F4, $n{=}30$) before falling at the output.}
+\label{fig:mech}\label{fig:lens}
+\end{figure}
+
+% NEW (2026-09-24): the steering and rule controls as one compact row table.
+% Data: PINNED_NUMBERS.md Sec. 7 and Sec. 5 (d2r).
+\begin{table}[t]
+\centering
+\caption{Supplying the missing conclusion on modulation d2, pair accuracy (\%). \emph{Steering}: the verdict-minus-measurement direction injected at one layer (Qwen only; best of layers $4$ to $27$, $n{=}24$ items, unpatched $25$ \Ci{8,42}). \emph{Rule stated}: the decision rule written into the prompt ($n{=}72$). Only stating the rule helps, and only the frontier models.}
+\label{tab:steer}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l ccc cc@{}}
+\toprule
+\rowcolor{hdr}
+Condition & Qwen & AF3 & MF & G2.5 Flash & G3.6 Flash \\
+\midrule
+\textcolor{tRose}{d2}, no intervention & \cellcolor{vRose}26 & \cellcolor{vRose}0 & \cellcolor{vRose}6 & \cellcolor{vRose}15 & \cellcolor{vRose}86 \\
+d2 $+$ steering (best layer)  & 29 & --- & --- & --- & --- \\
+d2 $+$ rule stated            & 12 & 0 & 0 & \cellcolor{vGreen}92 & \cellcolor{vGreen}99 \\
+\textcolor{tGreen}{d0}, verdict given & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 & \cellcolor{vGreen}100 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\finding{6}{Explicit intermediate reasoning helps selectively, but does not solve the problem.}
+
+\noindent Some failures arise because a useful intermediate
+conclusion is formed but does not reach the final answer. We therefore test whether externalizing this intermediate step can preserve it: in a first call, the model states what the tool output says and what it implies; in a second call, it answers the original question using only its own interpretation, with the tool output withheld. The benefit is limited (Table~\ref{tab:mitigation}). Cadence d2 improves from $17\%$ to $42\%$, and the failing structure full report on the battery from $0\%$ to $17\%$. But deeper
+derivations are not rescued: modulation d3 remains at $0\%$, while cadence d3 falls from $17\%$ to $8\%$. The procedure can also destroy information that was previously usable: structure d1 drops from $100\%$ to $62\%$ and d2 from $90\%$ to $38\%$ when the intermediate summary omits the score the second call needs. Thus, externalizing the intermediate interpretation helps only when the model can produce a useful summary without discarding necessary evidence; it does not extend the model's derivation depth.
+
+% Table carried over from everything_else.tex; colour added on the delta.
+\begin{table}[t]
+\centering
+\caption{Two-call mitigation on Qwen2.5-Omni, pair accuracy (\%), single call $\to$ two-call. Column colour marks the reasoning depth (\textcolor{tBlue}{one step}, \textcolor{tRose}{two or more}); cell colour marks the direction of change. All rungs $n{=}72$. On the battery's structure formats ($n{=}30$) the same procedure moves the full report (F4) from $0$ to $17$ and the bare score (F2) from $100$ to $0$.}
+\label{tab:mitigation}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}l ccc@{}}
+\toprule
+\rowcolor{hdr}
+Task & \textcolor{tBlue}{d1} & \textcolor{tRose}{d2} & \textcolor{tRose}{d3} \\
+\midrule
+Modulation & \cellcolor{vGreen}$76 \to 79$ & \cellcolor{vRose}$26 \to 0$ & $0 \to 0$ \\
+Cadence    & $83 \to 83$ & \cellcolor{vGreen}$17 \to 42$ & \cellcolor{vRose}$17 \to 8$ \\
+Structure  & \cellcolor{vRose}$100 \to 62$ & \cellcolor{vRose}$90 \to 38$ & \cellcolor{vGreen}$40 \to 43$ \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "strgen_Bb_d5_maj_065",
+  "home_key": "Bb major",
+  "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=0.94, section2_vs_section3=0.36 | home_key=Bb major | s13_label=identical material | s13=0.94 | section1_pitches=Bb,D,F | section3_pitches=Bb,D,F",
+  "ground_truth_a": "ABA / ternary -- the third section returns to the opening material",
+  "tool_report_b": "structure_report: section1_vs_section2=0.38, section1_vs_section3=0.19, section2_vs_section3=0.49 | home_key=Bb major | s13_label=unrelated material | s13=0.19 | section1_pitches=Bb,D,F | section3_pitches=Eb,G,Bb",
+  "ground_truth_b": "through-composed -- the third section is new material"
+ },
+ "phenom": "structure_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

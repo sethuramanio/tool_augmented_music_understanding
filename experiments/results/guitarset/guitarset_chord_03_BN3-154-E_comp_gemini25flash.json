@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "03_BN3-154-E_comp",
+    "question": "chord",
+    "ground_truth": "E:maj",
+    "true_key": "E major",
+    "annotation": "annotation_report -- key: E major | chords: 0.0s:E:maj, 0.0s:E:maj7/5, 1.6s:B:7/1, 1.6s:B:maj, 3.1s:C#:min, 3.1s:C#:min7/5, 4.7s:G#:min, 4.7s:G#:min7/1, 6.2s:A:maj, 6.2s:A:maj7/1, 7.8s:E:maj, 7.8s:E:maj7/1, 9.4s:A:maj, 9.4s:A:maj7/1, 10.9s:B:7/1, 10.9s:B:maj, 12.5s:E:maj, 12.5s:E:maj7/5, 14.0s:B:7/1, 14.0s:B:maj, 15.6s:C#:min, 15.6s:C#:min7/5, 17.1s:G#:min, 17.1s:G#:min7/b3",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 12.8 seconds into the recording? Answer with just the chord name.",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/03_BN3-154-E_comp_mic.wav",
+      "raw_response": "E major",
+      "elapsed_s": 1.94
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: E major | chords: 0.0s:E:maj, 0.0s:E:maj7/5, 1.6s:B:7/1, 1.6s:B:maj, 3.1s:C#:min, 3.1s:C#:min7/5, 4.7s:G#:min, 4.7s:G#:min7/1, 6.2s:A:maj, 6.2s:A:maj7/1, 7.8s:E:maj, 7.8s:E:maj7/1, 9.4s:A:maj, 9.4s:A:maj7/1, 10.9s:B:7/1, 10.9s:B:maj, 12.5s:E:maj, 12.5s:E:maj7/5, 14.0s:B:7/1, 14.0s:B:maj, 15.6s:C#:min, 15.6s:C#:min7/5, 17.1s:G#:min, 17.1s:G#:min7/b3\n\nWhat chord is being played at 12.8 seconds into the recording? Answer with just the chord name.",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/03_BN3-154-E_comp_mic.wav",
+      "raw_response": "E:maj",
+      "elapsed_s": 2.14
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: E major | chords: 0.0s:E:maj, 0.0s:E:maj7/5, 1.6s:B:7/1, 1.6s:B:maj, 3.1s:C#:min, 3.1s:C#:min7/5, 4.7s:G#:min, 4.7s:G#:min7/1, 6.2s:A:maj, 6.2s:A:maj7/1, 7.8s:E:maj, 7.8s:E:maj7/1, 9.4s:A:maj, 9.4s:A:maj7/1, 10.9s:B:7/1, 10.9s:B:maj, 12.5s:E:maj, 12.5s:E:maj7/5, 14.0s:B:7/1, 14.0s:B:maj, 15.6s:C#:min, 15.6s:C#:min7/5, 17.1s:G#:min, 17.1s:G#:min7/b3\n\nWhat chord is being played at 12.8 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "E:maj7/5",
+      "elapsed_s": 5.77
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 12.8 seconds into the recording? Answer with just the chord name.",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/03_BN3-154-E_comp_mic.wav",
+      "raw_response": "A#:maj",
+      "elapsed_s": 1.87
+    }
+  ],
+  "meta": {
+    "model": "gemini-2.5-flash",
+    "ts": "2026-09-24T02:39:22Z"
+  }
+}

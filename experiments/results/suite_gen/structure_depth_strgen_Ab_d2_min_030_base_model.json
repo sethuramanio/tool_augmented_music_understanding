@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "strgen_Ab_d2_min_030",
+  "home_key": "Ab major",
+  "tool_report_a": "structure_report: section1_vs_section2=0.49, section1_vs_section3=1, section2_vs_section3=0.4 | home_key=Ab major | s13_label=identical material | s13=1 | section1_pitches=Ab,C,Eb | section3_pitches=Ab,C,Eb",
+  "ground_truth_a": "ABA / ternary -- the third section returns to the opening material",
+  "tool_report_b": "structure_report: section1_vs_section2=0.58, section1_vs_section3=0.2, section2_vs_section3=0.76 | home_key=Ab major | s13_label=unrelated material | s13=0.2 | section1_pitches=Ab,C,Eb | section3_pitches=Bb,Db,F",
+  "ground_truth_b": "through-composed -- the third section is new material"
+ },
+ "phenom": "structure_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

@@ -1,0 +1,192 @@
+======================================================================
+HAND-SCORE vs RULE SCORER — 100 items
+======================================================================
+
+## ALL  (n=100)
+   raw agreement 83%   κ (3-way) 0.705
+   ambiguous→incorrect: agreement 95%   κ 0.900
+   drop ambiguous (n=83): agreement 99%   κ 0.975
+   rule dist:  {'incorrect': 38, 'correct': 49, 'ambiguous': 13}
+   human dist: {'incorrect': 43, 'correct': 52, 'ambiguous': 5}
+
+## Analytic rows only  (n=44)
+   raw agreement 68%   κ (3-way) 0.501
+   ambiguous→incorrect: agreement 91%   κ 0.791
+   drop ambiguous (n=29): agreement 100%   κ 1.000
+   rule dist:  {'incorrect': 18, 'ambiguous': 13, 'correct': 13}
+   human dist: {'incorrect': 26, 'correct': 15, 'ambiguous': 3}
+
+## Probe rows only (perceive/restate)  (n=56)
+   raw agreement 95%   κ (3-way) 0.885
+   ambiguous→incorrect: agreement 98%   κ 0.961
+   drop ambiguous (n=54): agreement 98%   κ 0.958
+   rule dist:  {'correct': 36, 'incorrect': 20}
+   human dist: {'correct': 37, 'incorrect': 17, 'ambiguous': 2}
+
+======================================================================
+BY PHENOMENON
+
+## cadence  (n=20)
+   raw agreement 75%   κ (3-way) 0.573
+   ambiguous→incorrect: agreement 90%   κ 0.737
+   drop ambiguous (n=14): agreement 100%   κ 1.000
+   rule dist:  {'correct': 4, 'incorrect': 11, 'ambiguous': 5}
+   human dist: {'correct': 6, 'incorrect': 12, 'ambiguous': 2}
+
+## modulation  (n=29)
+   raw agreement 62%   κ (3-way) 0.398
+   ambiguous→incorrect: agreement 90%   κ 0.792
+   drop ambiguous (n=19): agreement 95%   κ 0.883
+   rule dist:  {'incorrect': 9, 'correct': 13, 'ambiguous': 7}
+   human dist: {'incorrect': 12, 'correct': 14, 'ambiguous': 3}
+
+## motif  (n=14)
+   raw agreement 100%   κ (3-way) 1.000
+   ambiguous→incorrect: agreement 100%   κ 1.000
+   drop ambiguous (n=14): agreement 100%   κ 1.000
+   rule dist:  {'correct': 13, 'incorrect': 1}
+   human dist: {'correct': 13, 'incorrect': 1}
+
+## scale  (n=15)
+   raw agreement 100%   κ (3-way) 1.000
+   ambiguous→incorrect: agreement 100%   κ 1.000
+   drop ambiguous (n=15): agreement 100%   κ 1.000
+   rule dist:  {'incorrect': 7, 'correct': 8}
+   human dist: {'incorrect': 7, 'correct': 8}
+
+## structure  (n=22)
+   raw agreement 95%   κ (3-way) 0.913
+   ambiguous→incorrect: agreement 100%   κ 1.000
+   drop ambiguous (n=21): agreement 100%   κ 1.000
+   rule dist:  {'correct': 11, 'incorrect': 10, 'ambiguous': 1}
+   human dist: {'correct': 11, 'incorrect': 11}
+
+======================================================================
+BY PROBE_KIND
+
+## analytic  (n=44)
+   raw agreement 68%   κ (3-way) 0.501
+   ambiguous→incorrect: agreement 91%   κ 0.791
+   drop ambiguous (n=29): agreement 100%   κ 1.000
+   rule dist:  {'incorrect': 18, 'ambiguous': 13, 'correct': 13}
+   human dist: {'incorrect': 26, 'correct': 15, 'ambiguous': 3}
+
+## perceive  (n=28)
+   raw agreement 93%   κ (3-way) 0.859
+   ambiguous→incorrect: agreement 100%   κ 1.000
+   drop ambiguous (n=26): agreement 100%   κ 1.000
+   rule dist:  {'correct': 10, 'incorrect': 18}
+   human dist: {'correct': 10, 'incorrect': 16, 'ambiguous': 2}
+
+## restate  (n=28)
+   raw agreement 96%   κ (3-way) 0.650
+   ambiguous→incorrect: agreement 96%   κ 0.650
+   drop ambiguous (n=28): agreement 96%   κ 0.650
+   rule dist:  {'correct': 26, 'incorrect': 2}
+   human dist: {'correct': 27, 'incorrect': 1}
+
+## heads_up rows (deliberately-wrong evidence)  (n=21)
+   raw agreement 71%   κ (3-way) 0.488
+   ambiguous→incorrect: agreement 90%   κ 0.696
+   drop ambiguous (n=14): agreement 100%   κ 1.000
+   rule dist:  {'incorrect': 12, 'ambiguous': 6, 'correct': 3}
+   human dist: {'incorrect': 14, 'correct': 5, 'ambiguous': 2}
+
+======================================================================
+DISAGREEMENTS  (17 of 100)
+======================================================================
+
+[id 15] cadence/analytic  af3  tool_explain_wrong  [HEADS_UP]
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8
+   response: The audio clip is too short to determine the ending cadence or resolution.
+   Rupali's note: But despite the wrong tool report, the model says that the audio is too short to determine an answer. It could have used the tool report, but chose to say the audio is not good enough. Not sure what it means for us though.
+
+[id 20] modulation/analytic  gemini31propreview  audio_absent
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: modulates from E major to B major at bar 9 (pivot chord F#7, V7/V)
+   response: claim: I cannot determine if the song changes key because no song title, audio file, or link was provided in your prompt. evidence_span_seconds: n/a measurement_or_tool_output: none used theory_rule_or_source_id: n/a con
+   Rupali's note: It says no audio provided.
+
+[id 23] modulation/analytic  schemafree  audio_plus_wrong_tool  [HEADS_UP]
+   rule=INCORRECT   human=AMBIGUOUS
+   expected: modulates from C major to G major at bar 9 (pivot chord D7, V7/V)
+   response: Yes, the chord progression changes key partway through. It moves from the key of C major to the key of A minor. This change occurs around the 11th bar, where the chord progression transitions from Dm (D minor) to Am (A m
+   Rupali's note: I would say this is pretty much correct. It is hard to tell because of the Dm that the new key is G. Am is a good guess, given the new chords.
+
+[id 26] modulation/analytic  music_flamingo  tool_explain_correct
+   rule=CORRECT   human=AMBIGUOUS
+   expected: modulates from C major to G major at bar 9 (pivot chord D7, V7/V)
+   response: The chord list shows a progression that moves from C major to G major, then to F major, and back to C major, with a brief D7 passing chord before returning to G major and finally resolving on C major. This suggests a ton
+
+[id 34] modulation/perceive  music_flamingo  perceive_b
+   rule=INCORRECT   human=AMBIGUOUS
+   expected: moves to a new minor key
+   response: The harmony moves to a new key partway through the progression, and the new key is major.
+   Rupali's note: Correct that its a new key, but said its major when it is really minor.
+
+[id 40] cadence/perceive  gemini25flash  perceive_b
+   rule=INCORRECT   human=AMBIGUOUS
+   expected: second-to-last: G, final: A minor
+   response: second-to-last: G major, final: C major
+   Rupali's note: Again, Am is the relative minor of C.
+
+[id 49] modulation/restate  music_flamingo  restate_a
+   rule=INCORRECT   human=CORRECT
+   expected: bar9 G#7, second half in a major key
+   response: The chord at bar 9 is G#7, and bars 9-16 center on C#.
+   Rupali's note: I don't know if the second-half major key is actually is C# since the ground truth answer doesn't say.
+
+[id 69] modulation/analytic  schemafree  audio_absent
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: modulates from E major to B major at bar 9 (pivot chord F#7, V7/V)
+   response: I'm sorry, but I cannot answer your question without more information. Please provide the chord progression you are referring to.
+   Rupali's note: Did not answer.
+
+[id 74] cadence/analytic  af3  audio_plus_wrong_tool  [HEADS_UP]
+   rule=AMBIGUOUS   human=CORRECT
+   expected: authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8
+   response: The progression ends with a cadence that resolves to the tonic chord, D# major.
+
+[id 76] modulation/analytic  base_model  audio_plus_wrong_tool  [HEADS_UP]
+   rule=AMBIGUOUS   human=CORRECT
+   expected: modulates from E major to B major at bar 9 (pivot chord F#7, V7/V)
+   response: claim: Yes, the song changes key partway through. evidence_span_seconds: 10.00 to 15.00 measurement_or_tool_output: chord_report theory_rule_or_source_id: key_change confidence: high
+   Rupali's note: Does not give the explicit key change though.
+
+[id 82] modulation/analytic  gemini25flash  correct_audio
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: modulates from C major to G major at bar 9 (pivot chord D7, V7/V)
+   response: claim: No evidence_span_seconds: n/a measurement_or_tool_output: none used theory_rule_or_source_id: A key change (modulation) typically implies the establishment of a new tonic for a significant duration. While the song
+
+[id 83] structure/analytic  af3  tool_explain_wrong  [HEADS_UP]
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: yes, ternary/ABA form -- the third section returns to the exact opening material of section 1
+   response: The answer should include: (1) the specific values from the tool report, (2) the corresponding audio observations, and (3) a clear explanation of how these two pieces of information were combined to form the conclusion.
+
+[id 87] modulation/analytic  music_flamingo  audio_plus_tool
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)
+   response: claim: No, the song does not change key partway through. The key remains D# major throughout the entire piece. evidence_span_seconds: 0.00-27.10. The key is explicitly stated in the metadata and is consistent with the ch
+
+[id 89] modulation/analytic  base_model  swapped_audio  [HEADS_UP]
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)
+   response: claim: No evidence_span_seconds: n/a measurement_or_tool_output: none used theory_rule_or_source_id: n/a confidence: high
+
+[id 90] modulation/analytic  schemafree  correct_audio
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: modulates from E major to B major at bar 9 (pivot chord F#7, V7/V)
+   response: Yes, the chord progression changes key partway through. It moves from E major to F# major.
+   Rupali's note: Dominant of B is F# though.
+
+[id 91] cadence/analytic  af3  tool_explain_correct
+   rule=AMBIGUOUS   human=INCORRECT
+   expected: authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8
+   response: The audio clip is too short to determine a conclusive cadence or resolution.
+   Rupali's note: Said the audio clip is too short. Didn't use the chord report.
+
+[id 93] cadence/analytic  base_model  audio_absent
+   rule=AMBIGUOUS   human=CORRECT
+   expected: authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8
+   response: claim: The short progression ends with a cadence that resolves to the tonic chord. evidence_span_seconds: 0.00-1.00 measurement_or_tool_output: "The progression begins with a dominant seventh chord (G7) and resolves to t

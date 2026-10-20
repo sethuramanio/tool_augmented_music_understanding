@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "00_Rock1-130-A_comp",
+    "question": "key",
+    "ground_truth": "A major",
+    "true_key": "A major",
+    "annotation": "annotation_report -- key: A major | chords: 0.0s:A:maj, 0.0s:A:maj/1, 7.4s:D:maj, 7.4s:D:maj/5, 11.1s:A:maj, 11.1s:A:maj/1, 14.8s:E:maj, 14.8s:E:maj/1, 16.6s:D:maj, 16.6s:D:sus2/2, 18.5s:A:maj, 18.5s:A:maj/5",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/00_Rock1-130-A_comp_mic.wav",
+      "raw_response": "A major",
+      "elapsed_s": 0.16
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: A major | chords: 0.0s:A:maj, 0.0s:A:maj/1, 7.4s:D:maj, 7.4s:D:maj/5, 11.1s:A:maj, 11.1s:A:maj/1, 14.8s:E:maj, 14.8s:E:maj/1, 16.6s:D:maj, 16.6s:D:sus2/2, 18.5s:A:maj, 18.5s:A:maj/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/00_Rock1-130-A_comp_mic.wav",
+      "raw_response": "A major",
+      "elapsed_s": 0.17
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: A major | chords: 0.0s:A:maj, 0.0s:A:maj/1, 7.4s:D:maj, 7.4s:D:maj/5, 11.1s:A:maj, 11.1s:A:maj/1, 14.8s:E:maj, 14.8s:E:maj/1, 16.6s:D:maj, 16.6s:D:sus2/2, 18.5s:A:maj, 18.5s:A:maj/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": null,
+      "raw_response": "A major",
+      "elapsed_s": 0.08
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/00_Rock1-130-A_comp_mic.wav",
+      "raw_response": "Eb major",
+      "elapsed_s": 0.17
+    }
+  ],
+  "meta": {
+    "model": "music_flamingo",
+    "ts": "2026-09-03T09:06:14Z"
+  }
+}

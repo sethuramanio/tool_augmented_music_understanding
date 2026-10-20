@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "cadgen_Eb_ii_019",
+  "home_key": "Eb major",
+  "tool_report_a": "chord_report: bar5=Eb, bar6=Fm, bar7=Bb, bar8=Eb | home_key=Eb major | bar7=Bb | bar8=Eb | bar8_function=tonic (I) | bar8_pitches=Eb,G,Bb",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=Eb, bar6=Fm, bar7=Bb, bar8=Cm | home_key=Eb major | bar7=Bb | bar8=Cm | bar8_function=submediant (vi) | bar8_pitches=C,Eb,G",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

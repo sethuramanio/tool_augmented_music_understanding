@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "02_Rock2-142-D_comp",
+    "question": "chord",
+    "ground_truth": "G:(1,5)/1",
+    "true_key": "D minor",
+    "annotation": "annotation_report -- key: D minor | chords: 0.0s:G:(1,5)/1, 0.0s:G:min, 1.7s:C:(1,5)/1, 1.7s:C:7, 3.4s:F:(1,5)/1, 3.4s:F:maj, 5.1s:A#:(1,6)/6, 5.1s:A#:maj, 6.8s:E:(1,5)/1, 6.8s:E:hdim7, 8.5s:A:(1,5,b7)/1, 8.5s:A:7, 10.1s:D:min, 10.1s:D:min/5, 13.5s:G:(1,5)/1, 13.5s:G:min, 15.2s:C:7, 15.2s:C:maj/3, 16.9s:F:(1,5)/1, 16.9s:F:maj, 18.6s:A#:(1,5,#11)/b5, 18.6s:A#:maj, 20.3s:E:7/1, 20.3s:E:hdim7",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 13.8 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/02_Rock2-142-D_comp_mic.wav",
+      "raw_response": "Dm",
+      "elapsed_s": 0.17
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: D minor | chords: 0.0s:G:(1,5)/1, 0.0s:G:min, 1.7s:C:(1,5)/1, 1.7s:C:7, 3.4s:F:(1,5)/1, 3.4s:F:maj, 5.1s:A#:(1,6)/6, 5.1s:A#:maj, 6.8s:E:(1,5)/1, 6.8s:E:hdim7, 8.5s:A:(1,5,b7)/1, 8.5s:A:7, 10.1s:D:min, 10.1s:D:min/5, 13.5s:G:(1,5)/1, 13.5s:G:min, 15.2s:C:7, 15.2s:C:maj/3, 16.9s:F:(1,5)/1, 16.9s:F:maj, 18.6s:A#:(1,5,#11)/b5, 18.6s:A#:maj, 20.3s:E:7/1, 20.3s:E:hdim7\n\nWhat chord is being played at 13.8 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/02_Rock2-142-D_comp_mic.wav",
+      "raw_response": "D minor",
+      "elapsed_s": 0.19
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: D minor | chords: 0.0s:G:(1,5)/1, 0.0s:G:min, 1.7s:C:(1,5)/1, 1.7s:C:7, 3.4s:F:(1,5)/1, 3.4s:F:maj, 5.1s:A#:(1,6)/6, 5.1s:A#:maj, 6.8s:E:(1,5)/1, 6.8s:E:hdim7, 8.5s:A:(1,5,b7)/1, 8.5s:A:7, 10.1s:D:min, 10.1s:D:min/5, 13.5s:G:(1,5)/1, 13.5s:G:min, 15.2s:C:7, 15.2s:C:maj/3, 16.9s:F:(1,5)/1, 16.9s:F:maj, 18.6s:A#:(1,5,#11)/b5, 18.6s:A#:maj, 20.3s:E:7/1, 20.3s:E:hdim7\n\nWhat chord is being played at 13.8 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "G",
+      "elapsed_s": 0.07
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 13.8 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/02_Rock2-142-D_comp_mic.wav",
+      "raw_response": "A#:maj",
+      "elapsed_s": 0.22
+    }
+  ],
+  "meta": {
+    "model": "music_flamingo",
+    "ts": "2026-09-03T09:06:12Z"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "item": {
+    "item_id": "cad_scaled_v4_t-3",
+    "transpose": -3,
+    "variant": 4,
+    "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+    "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t-3_deceptive.wav",
+    "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+    "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+    "tool_report_a": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=A",
+    "tool_report_b": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=F#m",
+    "bar8_span": [
+      10.75,
+      12.25
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: The progression ends with a strong V7\u2013I resolution, creating a sense of finality. evidence_span_seconds: 0.00\u20130.00. theory_rule_or_source: V7\u2013I cadence; the dominant seventh chord (V7) resolves to the tonic (I) to provide a conclusive ending. confidence: high",
+      "elapsed_s": 2.06
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "raw_response": "claim: The progression ends with a perfect authentic cadence, resolving to the tonic A major.\nevidence_span_seconds: 0.00-10.00\ntheory_rule_or_source: A cadence is a harmonic progression that moves from a dominant chord to a tonic chord, creating a sense of resolution. In this case, the D major chord (the dominant) resolves to the A major chord (the tonic), which is a classic perfect authentic cadence. This is a common harmonic device in Western music, used to signal the end of a phrase or section.\nconfidence: high",
+      "elapsed_s": 3.45
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_deceptive.wav",
+      "raw_response": "claim: The progression ends with a perfect authentic cadence, resolving to the tonic A major.\nevidence_span_seconds: 10.00-11.80\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 1.71
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=A\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "raw_response": "claim: This short progression ends with a perfect authentic cadence, resolving to the tonic A major.\nevidence_span_seconds: 12.00\ntheory_rule_or_source: The progression moves from the dominant E7 (V7) to the tonic A (I), a classic V7\u2013I resolution that creates a strong sense of closure. The use of the subdominant D (IV) before the dominant adds a brief subdominant tension that is resolved by the dominant, reinforcing the pull back to the tonic.\nconfidence: high",
+      "elapsed_s": 3.2
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=F#m\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "raw_response": "claim: This short progression ends with a perfect authentic cadence, resolving to the tonic A major.\nevidence_span_seconds: 12.00-14.00\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 1.8
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "Listen to this chord progression. Name the FINAL chord, and the chord immediately before it. Answer as 'second-to-last: X, final: Y' with chord names only.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "raw_response": "second-to-last: A, final: D",
+      "elapsed_s": 0.36
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=A\n\nAccording to the tool report above, what chord is listed for bar 7, and what chord for bar 8? Answer 'bar7: X, bar8: Y'.",
+      "audio": null,
+      "raw_response": "bar7: E7, bar8: A",
+      "elapsed_s": 0.32
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "Listen to this chord progression. Name the FINAL chord, and the chord immediately before it. Answer as 'second-to-last: X, final: Y' with chord names only.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_deceptive.wav",
+      "raw_response": "second-to-last: D major, final: A major",
+      "elapsed_s": 0.4
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=F#m\n\nAccording to the tool report above, what chord is listed for bar 7, and what chord for bar 8? Answer 'bar7: X, bar8: Y'.",
+      "audio": null,
+      "raw_response": "bar7: E7, bar8: F#m",
+      "elapsed_s": 0.36
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=A\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "raw_response": "The chord progression ends on a strong A major tonic, creating a perfect authentic cadence. The duration of the piece is 15.15 seconds.\nThe chord progression is: A \u2013 D \u2013 E7 \u2013 A \u2013 D \u2013 E7 \u2013 A. The final A major chord resolves the tension built by the preceding E7 dominant chord, giving a sense of closure.",
+      "elapsed_s": 1.95
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=F#m\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "raw_response": "The chord progression ends on a strong A major chord, functioning as a perfect authentic cadence (V\u2013I) in the key of A major. The progression moves from A \u2192 D \u2192 E7 \u2192 A, with the E7 acting as the dominant seventh that resolves back to the tonic A. This creates a sense of finality and resolution typical of many pop\u2011rock and contemporary music styles.",
+      "elapsed_s": 2.04
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "second-to-last: G, final: C",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "bar7: E7, bar8: A",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "second-to-last: G, final: A minor",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "bar7: E7, bar8: F#m",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  },
+  "meta": {
+    "model_id": "nvidia/music-flamingo-hf",
+    "tag": "music_flamingo",
+    "ts": "2026-09-02T20:25:43Z"
+  }
+}

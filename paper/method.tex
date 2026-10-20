@@ -1,0 +1,62 @@
+\section{Method and Experiments}
+\label{sec:method}
+
+We test whether audio-language models can reason from MIR tool output by varying its form while holding the musical information fixed, with and without audio, using paired scoring to control answer bias.
+
+\subsection{Setup}
+\label{sec:stimuli}
+
+%% here we should also have a very small thing about the data, like what is the data, size, contrustion, real and synthetic and general experimental setup with a diagram. 
+
+\noindent\textbf{Tasks.} Each task is a minimal pair: two versions of a piece that differ in one musical property, so the answer depends only on that property. The five tasks cover harmony, tonality, pitch, melody, and form, and each tests a property a standard MIR tool can report. Cadence distinguishes authentic from deceptive endings; modulation asks whether the new key is major or minor; scale contrasts Lydian and Ionian; motif tests transposed return versus a new motif; and structure distinguishes ABA from through-composed form. Each task has $N{=}6$ compositions. We render each at up to five transpositions between $-6$ and $+6$ semitones, so a model cannot answer from a fixed key. This gives up to $30$ pairs per task ($46$ for scale/mode).
+
+\begin{table}[t]
+\centering
+\caption{One modulation item rendered in each tool-output format. Colors group formats: verdict (\textcolor{tGreen}{green}), value or prose (\textcolor{tBlue}{blue}), raw tool output (\textcolor{tRose}{rose}).}
+\label{tab:formats}
+\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\begin{tabularx}{\columnwidth}{@{}l l >{\raggedright\arraybackslash}X@{}}
+\toprule
+\rowcolor{hdr}
+ & Style & Example tool output \\
+\midrule
+\rowcolor{vGreen}
+\textcolor{tGreen}{\textbf{F1}}  & Verdict        & ``The piece modulates at bar 9 to a new MAJOR key (G major).'' \\
+\rowcolor{vGreen}
+\textcolor{tGreen}{\Fxb} & Verdict (flip) & ``The piece modulates at bar 9 to a new MINOR key (G minor).'' \\
+\rowcolor{vBlue}
+\textcolor{tBlue}{\textbf{F2}}   & Key--value     & \texttt{\small bars9\_16\_key: G major} \\
+\rowcolor{vBlue}
+\textcolor{tBlue}{\textbf{F3}}   & Prose          & ``Starting at bar 9, the harmony settles into G major for the rest of the passage.'' \\
+\rowcolor{vRose}
+\textcolor{tRose}{\textbf{F4}}   & Tool output    & \texttt{\small key\_est: G major (0.94); seg: bars 9--16; mod: true} \\
+\rowcolor{vRose}
+\textcolor{tRose}{\textbf{F5}}   & Output + noise & F4 $+$ \texttt{\small tempo: 96bpm; rms: 0.21} \\
+\rowcolor{vRose}
+\textcolor{tRose}{\textbf{F6}}   & JSON           & \texttt{\small \{"key": "G maj", "conf": 0.94, "mod": true\}} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Tool-output formats.}
+For each item, we express the same underlying musical information in six
+forms that reflect how MIR output may appear in a tool-augmented system
+(Table~\ref{tab:formats}). F1 states the final conclusion directly. F2 gives a compact tool value from which the answer must be derived. F3 expresses the conclusion in natural-language prose. F4 resembles a structured MIR tool output with multiple analysis fields. F5 extends F4 with additional measurements, such as tempo and RMS amplitude, as a real tool may return several properties at once. F6 contains the same type of information in JSON, reflecting machine-readable tool interfaces. We also include \Fx{}, which matches F1 in form but deliberately states the wrong conclusion, to test whether the model follows the supplied tool output even when it conflicts with the correct answer.
+
+\noindent\textbf{Models and input conditions.} We test three open-weight models run locally, Qwen2.5-Omni~\cite{qwen}, Music Flamingo (MF)~\cite{musicflamingo}, and Audio Flamingo 3 (AF3)~\cite{af3}, and two API models, Gemini 2.5 Flash~\cite{gemini25} and Gemini 3.6 Flash~\cite{gemini36}. This gives models from different families and scales rather than relying on a single architecture. We run every format in two conditions. In the report-only condition, the model sees the report without audio, which isolates whether it can read the report. In the report+audio condition, tests whether the audio can help when reasoning from the tool output fails. 
+
+\noindent\textbf{Scoring.}
+Each test item is a matched pair containing both alternatives of the task (e.g., one major-key modulation and one minor-key modulation). A pair is counted as correct only when the model answers \emph{both} members correctly. Thus, a model that always gives the same answer cannot receive credit, and random guessing yields 25\% pair accuracy. We report 95\% percentile bootstrap intervals from 10,000 resamples over base compositions. We resample compositions rather than individual transpositions because transpositions of the same composition are not independent. Automatic keyword scoring was validated against 100 manually scored responses, achieving $\kappa=0.90$ agreement.
+
+\noindent\textbf{Mechanistic probes.}
+We analyse the frozen Qwen2.5-Omni model; nothing is trained. Each item is presented in two conditions from the behavioural evaluation: conclusion stated (modulation d0, structure F1) and derivation required (modulation d2 on 72 generated items, structure F4 on 30 items). Because the failing condition often declines to answer, we append a fixed continuation (``The new key is'', ``The third section'') and inspect the residual stream at the answer position, asking where, if anywhere, the correct conclusion appears inside the network. Behavioural failure alone cannot tell us whether the model never computes the answer or computes it but fails to use it. Two probes distinguish these cases (Fig.~\ref{fig:lens}). A \emph{logit lens} projects the residual stream at each layer through the output head and measures the model's preference between the two answer words; if a conclusion is formed internally, it should become decodable before the final layer. \emph{Activation steering} then asks whether the state associated with having the conclusion can rescue a failing derivation. For modulation, we compute the mean hidden-state difference between the two conditions leave-one-out over items, inject it into the derivation-required forward pass at layers $\{4,8,12,16,20,24,27\}$ and strengths $\{0.5,1,2,4,8\}$, and measure final accuracy. Finally, as a behavioural control, we state the required musical rule explicitly in the prompt to test whether failure simply reflects an unavailable rule. Together, these probes distinguish a conclusion that is never formed from one that is formed internally but does not reach the output.
+
+
+
+
+
+
+
+

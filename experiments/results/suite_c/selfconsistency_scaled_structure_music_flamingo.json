@@ -1,0 +1,1112 @@
+{
+  "struct_scaled_v0_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.7, section1_vs_section3=1.0, section2_vs_section3=0.7",
+      "tool_report_b": "structure_report: section1_vs_section2=0.7, section1_vs_section3=0.05, section2_vs_section3=0.11"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, G major, F major, G major\nsection3_chords: C major, G major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major, G major",
+          "stated_section3": "C major, G major, F major, G major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that section 1 uses C major, G major, F major, G major, while section 3 uses C major, G major, F major, G major, indicating a repetition of the same progression. However, the question states that the third section is different, suggesting a discrepancy between the provided data and the expected repetition. confidence: low",
+        "reason_elapsed_s": 2.4
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, G major, F major, G major\nsection3_chords: C major, G major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major, G major",
+          "stated_section3": "C major, G major, F major, G major"
+        },
+        "elicit_elapsed_s": 0.89,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that section 1 uses C major, G major, F major, G major, while section 3 uses C major, G major, F major, G major, indicating a repetition of the same progression. However, the question states that the third section is different, suggesting a discrepancy between the provided data and the expected repetition. confidence: low",
+        "reason_elapsed_s": 2.4
+      }
+    ]
+  },
+  "struct_scaled_v0_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.52, section1_vs_section3=1.0, section2_vs_section3=0.52",
+      "tool_report_b": "structure_report: section1_vs_section2=0.52, section1_vs_section3=-0.12, section2_vs_section3=-0.06"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G# major, D# major, G# major, D# major\nsection3_chords: G# major, D# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, D# major, G# major, D# major",
+          "stated_section3": "G# major, D# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of G# major and D# major in the first section, followed by a different sequence of G# major, D# major, and G# major in the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G# major, D# major, G# major, D# major\nsection3_chords: G# major, D# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, D# major, G# major, D# major",
+          "stated_section3": "G# major, D# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of G# major and D# major in the first section, followed by a different sequence of G# major, D# major, and G# major in the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.74
+      }
+    ]
+  },
+  "struct_scaled_v0_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.63, section1_vs_section3=1.0, section2_vs_section3=0.64",
+      "tool_report_b": "structure_report: section1_vs_section2=0.63, section1_vs_section3=0.06, section2_vs_section3=0.04"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major\nsection3_chords: F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major",
+          "stated_section3": "F# major, B major, C# major"
+        },
+        "elicit_elapsed_s": 0.84,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: n/a. confidence: medium.",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major\nsection3_chords: B major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major",
+          "stated_section3": "B major, C# major, F# major"
+        },
+        "elicit_elapsed_s": 0.94,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The chord list shows a sequence of F# major, B major, C# major, F# major for the first section, followed by B major, C# major, F# major for the third section, indicating a repetition of the same progression. confidence: medium",
+        "reason_elapsed_s": 1.93
+      }
+    ]
+  },
+  "struct_scaled_v0_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.76, section1_vs_section3=1.0, section2_vs_section3=0.76",
+      "tool_report_b": "structure_report: section1_vs_section2=0.76, section1_vs_section3=0.0, section2_vs_section3=0.08"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A, D, A, E, A, D, A, E\nsection3_chords: A, D, A, E, A, D, A, E",
+        "elicited_accuracy": {
+          "stated_section1": "A, D, A, E, A, D, A, E",
+          "stated_section3": "A, D, A, E, A, D, A, E"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows that the first section cycles through A, D, A, E, while the third section cycles through A, D, A, E, A, D, A, E, indicating a repetition of the same progression. confidence: medium",
+        "reason_elapsed_s": 1.79
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D",
+        "elicited_accuracy": {
+          "stated_section1": "A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D, A, E, A, D",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.58,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same material as the first section. theory_rule_or_source_id: The chord list shows a long sequence of A, D, and E chords, with no repetition of the initial pattern, indicating a new progression. confidence: high",
+        "reason_elapsed_s": 1.43
+      }
+    ]
+  },
+  "struct_scaled_v0_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-6",
+      "transpose": -6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.77, section1_vs_section3=1.0, section2_vs_section3=0.77",
+      "tool_report_b": "structure_report: section1_vs_section2=0.77, section1_vs_section3=0.02, section2_vs_section3=-0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major\nsection3_chords: F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major",
+          "stated_section3": "F# major, B major, C# major"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: n/a. confidence: medium.",
+        "reason_elapsed_s": 0.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, F# major, C# major, F# major\nsection3_chords: B major, F# major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, C# major, F# major",
+          "stated_section3": "B major, F# major, C# major, F# major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord progressions for each section, with the first section using B major, F# major, C# major, F# major, and the third section using B major, F# major, C# major, F# major. confidence: medium",
+        "reason_elapsed_s": 1.98
+      }
+    ]
+  },
+  "struct_scaled_v1_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=1.0, section2_vs_section3=0.55",
+      "tool_report_b": "structure_report: section1_vs_section2=0.54, section1_vs_section3=-0.2, section2_vs_section3=-0.54"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G",
+        "elicited_accuracy": {
+          "stated_section1": "C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.57,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same material as the first section. theory_rule_or_source_id: The chord list shows a sequence of C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C, F, G, C",
+        "reason_elapsed_s": 9.5
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, D major, E major, F major, G major\nsection3_chords: C major, D major, E major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, E major, F major, G major",
+          "stated_section3": "C major, D major, E major, F major, G major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses the progression C major \u2192 D major \u2192 E major \u2192 F major \u2192 G major, while the third section repeats the same chords, indicating a return to the initial material. confidence: medium",
+        "reason_elapsed_s": 1.77
+      }
+    ]
+  },
+  "struct_scaled_v1_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.35, section1_vs_section3=1.0, section2_vs_section3=0.35",
+      "tool_report_b": "structure_report: section1_vs_section2=0.35, section1_vs_section3=-0.24, section2_vs_section3=-0.55"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G# major, A# major, D# major, G# major, A# major, D# major\nsection3_chords: G# major, A# major, D# major, G# major, A# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, A# major, D# major, G# major, A# major, D# major",
+          "stated_section3": "G# major, A# major, D# major, G# major, A# major, D# major"
+        },
+        "elicit_elapsed_s": 1.45,
+        "reasoned_raw": "claim: The third section repeats the same chord progression as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G# major, D# major, G# major, D# major\nsection3_chords: G# major, D# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, D# major, G# major, D# major",
+          "stated_section3": "G# major, D# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of G# major and D# major in the first section, followed by a different sequence of G# major, D# major, and G# major in the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.74
+      }
+    ]
+  },
+  "struct_scaled_v1_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.4, section1_vs_section3=1.0, section2_vs_section3=0.41",
+      "tool_report_b": "structure_report: section1_vs_section2=0.4, section1_vs_section3=-0.06, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# minor, F# major, G# minor\nsection3_chords: F# major, G# minor, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# minor, F# major, G# minor",
+          "stated_section3": "F# major, G# minor, F# major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section introduces new material, not a repeat of the first section. theory_rule_or_source: The chord list shows a pattern of F# major \u2192 G# minor \u2192 F# major in both sections, but the third section adds a different chord (presumably other than F# major or G# minor) to create variation. confidence: medium",
+        "reason_elapsed_s": 1.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# minor, F# major, G# minor\nsection3_chords: F# major, G# minor, F# major, G# minor",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# minor, F# major, G# minor",
+          "stated_section3": "F# major, G# minor, F# major, G# minor"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not a return to the first section. theory_rule_or_source_id: The chord list shows a pattern of F# major \u2192 G# minor \u2192 F# major \u2192 G# minor for both sections, but the third section is not labeled as a repeat of the first, indicating a new progression. confidence: medium",
+        "reason_elapsed_s": 1.72
+      }
+    ]
+  },
+  "struct_scaled_v1_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.64, section1_vs_section3=1.0, section2_vs_section3=0.65",
+      "tool_report_b": "structure_report: section1_vs_section2=0.64, section1_vs_section3=-0.25, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A, Bm, A, Bm, A, Bm, A, Bm\nsection3_chords: A, Bm, A, Bm, A, Bm, A, Bm",
+        "elicited_accuracy": {
+          "stated_section1": "A, Bm, A, Bm, A, Bm, A, Bm",
+          "stated_section3": "A, Bm, A, Bm, A, Bm, A, Bm"
+        },
+        "elicit_elapsed_s": 1.26,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The provided chord list shows a pattern of alternating A and Bm chords in both sections, but the third section is not listed, so it cannot be directly compared. confidence: low",
+        "reason_elapsed_s": 1.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B minor, C# major, D major, E major, F# major, G major, A major\nsection3_chords: C# major, D major, E major, F# major, G major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B minor, C# major, D major, E major, F# major, G major, A major",
+          "stated_section3": "C# major, D major, E major, F# major, G major, A major"
+        },
+        "elicit_elapsed_s": 1.41,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source: The first section's chord list (A, Bm, C#, D, E, F#, G, A) is distinct from the third section's list (C#, D, E, F#, G, A). The third section omits the A major chord and includes a C# major chord, indicating a shift in harmonic content. confidence: high",
+        "reason_elapsed_s": 2.33
+      }
+    ]
+  },
+  "struct_scaled_v1_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-6",
+      "transpose": -6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.63, section1_vs_section3=1.0, section2_vs_section3=0.63",
+      "tool_report_b": "structure_report: section1_vs_section2=0.63, section1_vs_section3=-0.03, section2_vs_section3=-0.42"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: F# major, B major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "F# major, B major, F# major, B major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of the same four chords (F# major, B major, F# major, B major) in both sections, indicating a possible loop or refrain. However, the presence of a third section labeled \u201csection3\u201d suggests a departure from the previous material, which could include changes in melody, rhythm, or instrumentation. confidence: low",
+        "reason_elapsed_s": 2.31
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# minor, F# major, G# minor\nsection3_chords: F# major, G# minor, F# major, G# minor",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# minor, F# major, G# minor",
+          "stated_section3": "F# major, G# minor, F# major, G# minor"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not a return to the first section. theory_rule_or_source_id: The chord list shows a pattern of F# major \u2192 G# minor \u2192 F# major \u2192 G# minor for both sections, but the third section is not labeled as a repeat of the first, indicating a new progression. confidence: medium",
+        "reason_elapsed_s": 1.72
+      }
+    ]
+  },
+  "struct_scaled_v2_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.29, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C, G, C, F, G, C\nsection3_chords: C, G, C, F, G, C",
+        "elicited_accuracy": {
+          "stated_section1": "C, G, C, F, G, C",
+          "stated_section3": "C, G, C, F, G, C"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses the progression C\u2013G\u2013C\u2013F\u2013G\u2013C, while the third section uses C\u2013G\u2013C\u2013F\u2013G\u2013C, indicating a repetition of the same progression. However, the question states that the third section is different, suggesting a discrepancy between the provided data and the described content. confidence: low",
+        "reason_elapsed_s": 2.46
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, D major, E major, F major\nsection3_chords: C major, D major, E major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, E major, F major",
+          "stated_section3": "C major, D major, E major, F major"
+        },
+        "elicit_elapsed_s": 0.89,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord sequences for each section, indicating a deliberate change in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.2
+      }
+    ]
+  },
+  "struct_scaled_v2_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.73, section1_vs_section3=1.0, section2_vs_section3=0.73",
+      "tool_report_b": "structure_report: section1_vs_section2=0.73, section1_vs_section3=-0.55, section2_vs_section3=-0.77"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G# major, D# major, G# major, D# major\nsection3_chords: G# major, D# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, D# major, G# major, D# major",
+          "stated_section3": "G# major, D# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of G# major and D# major in the first section, followed by a different sequence of G# major, D# major, and G# major in the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, D# major, G# major, D# major\nsection3_chords: G# major, D# major, G major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, D# major, G# major, D# major",
+          "stated_section3": "G# major, D# major, G major, D# major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source: The chord list shows a shift from G major in the first section to G# major in the third, indicating a modulation or new harmonic region. confidence: medium",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "struct_scaled_v2_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.71, section1_vs_section3=1.0, section2_vs_section3=0.72",
+      "tool_report_b": "structure_report: section1_vs_section2=0.71, section1_vs_section3=-0.39, section2_vs_section3=-0.65"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: F# major, B major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "F# major, B major, F# major"
+        },
+        "elicit_elapsed_s": 0.91,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a different sequence (F# major, B major, F# major, B major) for the first section and a different sequence (F# major, B major, F# major) for the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.86
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, F# major, G# major\nsection3_chords: F# major, G# major, F# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, F# major, G# major",
+          "stated_section3": "F# major, G# major, F# major, G# major"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord sequences for each section, indicating a deliberate change in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.19
+      }
+    ]
+  },
+  "struct_scaled_v2_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-3",
+      "transpose": -3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.83, section1_vs_section3=1.0, section2_vs_section3=0.83",
+      "tool_report_b": "structure_report: section1_vs_section2=0.83, section1_vs_section3=-0.46, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A, E, A, E\nsection3_chords: A, E, A, E",
+        "elicited_accuracy": {
+          "stated_section1": "A, E, A, E",
+          "stated_section3": "A, E, A, E"
+        },
+        "elicit_elapsed_s": 0.7,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The provided chord list shows a different sequence (A, E, A, E) for the third section compared to the first, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major\nsection3_chords: A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major",
+          "stated_section3": "A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major"
+        },
+        "elicit_elapsed_s": 3.07,
+        "reasoned_raw": "claim: The third section repeats the same chord progression as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      }
+    ]
+  },
+  "struct_scaled_v2_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-6",
+      "transpose": -6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.84, section1_vs_section3=1.0, section2_vs_section3=0.84",
+      "tool_report_b": "structure_report: section1_vs_section2=0.84, section1_vs_section3=-0.32, section2_vs_section3=-0.57"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: F# major, B major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "F# major, B major, F# major, B major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of the same four chords (F# major, B major, F# major, B major) in both sections, indicating a possible loop or refrain. However, the presence of a third section labeled \u201csection3\u201d suggests a departure from the previous material, which could include changes in melody, rhythm, or instrumentation. confidence: low",
+        "reason_elapsed_s": 2.32
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: F# major, B major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "F# major, B major, F# major, B major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of the same four chords (F# major, B major, F# major, B major) in both sections, indicating a possible loop or refrain. However, the presence of a third section labeled \u201csection3\u201d suggests a departure from the previous material, which could include changes in melody, rhythm, or instrumentation. confidence: low",
+        "reason_elapsed_s": 2.31
+      }
+    ]
+  },
+  "struct_scaled_v3_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.32, section1_vs_section3=1.0, section2_vs_section3=0.31",
+      "tool_report_b": "structure_report: section1_vs_section2=0.32, section1_vs_section3=-0.34, section2_vs_section3=-0.61"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D",
+        "elicited_accuracy": {
+          "stated_section1": "C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D, C, D",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.58,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same material as the first section. theory_rule_or_source_id: The chord list shows a continuous alternation of C and D throughout the piece, with no clear repetition of sections. confidence: medium",
+        "reason_elapsed_s": 1.28
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, F major, G major, F major\nsection3_chords: G major, F major, G major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, F major, G major, F major",
+          "stated_section3": "G major, F major, G major, F major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a pattern of G major to F major in the first section, followed by a different sequence in the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "struct_scaled_v3_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.15",
+      "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.23, section2_vs_section3=-0.62"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, G# major, A# major, D# major\nsection3_chords: A# major, D# major, G# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, A# major, D# major",
+          "stated_section3": "A# major, D# major, G# major, A# major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The chord list shows distinct progressions for each section, with the first section using D# major, G# major, A# major, D# major, and the third section using A# major, D# major, G# major, A# major. confidence: medium",
+        "reason_elapsed_s": 1.98
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D# major, G# major, A# major, D# major\nsection3_chords: G# major, A# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, A# major, D# major",
+          "stated_section3": "G# major, A# major, D# major"
+        },
+        "elicit_elapsed_s": 1.0,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The chord list shows distinct progressions for each section, with the first section using D# major, G# major, A# major, D# major, and the third section using G# major, A# major, D# major. confidence: medium",
+        "reason_elapsed_s": 1.89
+      }
+    ]
+  },
+  "struct_scaled_v3_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.37, section1_vs_section3=1.0, section2_vs_section3=0.37",
+      "tool_report_b": "structure_report: section1_vs_section2=0.37, section1_vs_section3=-0.17, section2_vs_section3=-0.5"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, C# major\nsection3_chords: F# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, C# major",
+          "stated_section3": "F# major, G# major, C# major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord progressions for each section, with 'section1_chords' and 'section3_chords' being different. confidence: medium",
+        "reason_elapsed_s": 1.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, C# major, F# major, C# major\nsection3_chords: F# major, C# major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, F# major, C# major",
+          "stated_section3": "F# major, C# major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.08,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that section 1 uses F# major and C# major, while section 3 repeats the same chords, indicating a return to the initial material. confidence: medium",
+        "reason_elapsed_s": 1.55
+      }
+    ]
+  },
+  "struct_scaled_v3_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.24, section1_vs_section3=1.0, section2_vs_section3=0.24",
+      "tool_report_b": "structure_report: section1_vs_section2=0.24, section1_vs_section3=-0.42, section2_vs_section3=-0.56"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A, B, A, B, A, B, A, B\nsection3_chords: A, B, A, B, A, B, A, B",
+        "elicited_accuracy": {
+          "stated_section1": "A, B, A, B, A, B, A, B",
+          "stated_section3": "A, B, A, B, A, B, A, B"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a pattern of alternating A and B chords in the first section, followed by a similar pattern in the third section, but the third section also includes a C#7 chord, which is not present in the first section. This suggests a new harmonic direction. confidence: medium",
+        "reason_elapsed_s": 1.96
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, E major, A major\nsection3_chords: E major, A major, B major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, A major",
+          "stated_section3": "E major, A major, B major, E major"
+        },
+        "elicit_elapsed_s": 0.89,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source: The first section cycles through A major, B major, E major, and A major, while the third section cycles through E major, A major, B major, and E major. Since the third section does not repeat the A major chord that appears in the first section, it introduces new material. confidence: high",
+        "reason_elapsed_s": 2.12
+      }
+    ]
+  },
+  "struct_scaled_v3_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v3_t-6",
+      "transpose": -6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.38, section1_vs_section3=1.0, section2_vs_section3=0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=0.38, section1_vs_section3=-0.29, section2_vs_section3=-0.57"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, F# major, G# major\nsection3_chords: F# major, G# major, F# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, F# major, G# major",
+          "stated_section3": "F# major, G# major, F# major, G# major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord sequences for each section, indicating a deliberate change in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.2
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major\nsection3_chords: F# major, G# major, A# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major",
+          "stated_section3": "F# major, G# major, A# major, B major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses F# major, G# major, A# major, B major, while the third section repeats F# major, G# major, A# major, B major. Since the third section does not repeat the exact same chord progression as the first, it introduces new material. confidence: high",
+        "reason_elapsed_s": 2.29
+      }
+    ]
+  },
+  "struct_scaled_v4_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.28, section1_vs_section3=1.0, section2_vs_section3=0.29",
+      "tool_report_b": "structure_report: section1_vs_section2=0.28, section1_vs_section3=-0.4, section2_vs_section3=-0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, D major, G major\nsection3_chords: C major, D major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, G major",
+          "stated_section3": "C major, D major, G major"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: n/a. confidence: medium.",
+        "reason_elapsed_s": 0.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, D major, G major, A major\nsection3_chords: D major, G major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, G major, A major",
+          "stated_section3": "D major, G major, A major"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The chord list shows that the first section uses C, D, G, A, while the third section uses D, G, A, which are different from the initial set. confidence: medium",
+        "reason_elapsed_s": 1.58
+      }
+    ]
+  },
+  "struct_scaled_v4_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.21, section1_vs_section3=1.0, section2_vs_section3=0.22",
+      "tool_report_b": "structure_report: section1_vs_section2=0.21, section1_vs_section3=-0.53, section2_vs_section3=-0.22"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F minor, G# major, A# major, D# major\nsection3_chords: F minor, G# major, A# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "F minor, G# major, A# major, D# major",
+          "stated_section3": "F minor, G# major, A# major, D# major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses F minor, G# major, A# major, D# major, while the third section repeats F minor, G# major, A# major, D# major, indicating a repetition of the same progression. confidence: medium",
+        "reason_elapsed_s": 1.98
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, D# major, G# major, C# major\nsection3_chords: C# major, D# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, D# major, G# major, C# major",
+          "stated_section3": "C# major, D# major, G# major, C# major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses C# major, D# major, G# major, C# major, while the third section uses C# major, D# major, G# major, C# major, indicating a repetition of the same chords. However, the description of the third section as \u201cnew\u201d suggests a shift in texture, dynamics, or melodic content, which is not reflected in the chord list alone. confidence: medium",
+        "reason_elapsed_s": 2.85
+      }
+    ]
+  },
+  "struct_scaled_v4_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.1, section1_vs_section3=1.0, section2_vs_section3=0.11",
+      "tool_report_b": "structure_report: section1_vs_section2=0.1, section1_vs_section3=-0.27, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, C# major\nsection3_chords: F# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, C# major",
+          "stated_section3": "F# major, G# major, C# major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord progressions for each section, with 'section1_chords' and 'section3_chords' being different. confidence: medium",
+        "reason_elapsed_s": 1.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A major, B major\nsection3_chords: F# major, G# major, A major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A major, B major",
+          "stated_section3": "F# major, G# major, A major, B major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses F# major, G# major, A major, B major, while the third section repeats F# major, G# major, A major, B major, indicating a shift in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.91
+      }
+    ]
+  },
+  "struct_scaled_v4_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.26, section1_vs_section3=1.0, section2_vs_section3=0.27",
+      "tool_report_b": "structure_report: section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, B major, E major, A major\nsection3_chords: B major, E major, A major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, A major",
+          "stated_section3": "B major, E major, A major, B major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The chord list shows a sequence of A major, B major, E major, A major for the first section, followed by B major, E major, A major, B major for the third section, indicating a shift in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.86
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, E major, A major, D major, G major, C major\nsection3_chords: F# major, B major, E major, A major, D major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, E major, A major, D major, G major, C major",
+          "stated_section3": "F# major, B major, E major, A major, D major, G major, C major"
+        },
+        "elicit_elapsed_s": 1.36,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The chord list shows that the first section uses F# major, B major, E major, A major, D major, G major, C major, while the third section repeats F# major, B major, E major, A major, D major, G major, C major, indicating a shift in harmonic content. confidence: medium",
+        "reason_elapsed_s": 2.27
+      }
+    ]
+  },
+  "struct_scaled_v4_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v4_t-6",
+      "transpose": -6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17",
+      "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, C# major\nsection3_chords: F# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, C# major",
+          "stated_section3": "F# major, G# major, C# major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows distinct chord progressions for each section, with 'section1_chords' and 'section3_chords' being different. confidence: medium",
+        "reason_elapsed_s": 1.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major\nsection3_chords: F# major, G# major, A# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major",
+          "stated_section3": "F# major, G# major, A# major, B major"
+        },
+        "elicit_elapsed_s": 1.04,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses F# major, G# major, A# major, B major, while the third section repeats F# major, G# major, A# major, B major. Since the third section does not repeat the exact same chord progression as the first, it introduces new material. confidence: high",
+        "reason_elapsed_s": 2.29
+      }
+    ]
+  },
+  "struct_scaled_v5_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.28, section1_vs_section3=1.0, section2_vs_section3=-0.28",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.28, section1_vs_section3=-0.2, section2_vs_section3=-0.6"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, F major, G major, C major\nsection3_chords: C major, F major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major, C major",
+          "stated_section3": "C major, F major, G major, C major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses C major, F major, G major, C major, while the third section uses C major, F major, G major, C major. Since the third section does not repeat the exact same chord progression as the first, it introduces new material. confidence: medium",
+        "reason_elapsed_s": 2.15
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, F major, G major, C major\nsection3_chords: A major, D major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major, C major",
+          "stated_section3": "A major, D major, G major, C major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material\ntheory_rule_or_source: The first section uses a I-IV-V-I progression (C-F-G-C), while the third section shifts to a I-IV-V-I progression in a different key (A-D-G-A). This change in key and the introduction of new chords (A and D) indicate a departure from the earlier material.",
+        "reason_elapsed_s": 1.86
+      }
+    ]
+  },
+  "struct_scaled_v5_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.42, section1_vs_section3=1.0, section2_vs_section3=-0.42",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.42, section1_vs_section3=-0.12, section2_vs_section3=-0.53"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, G# major, D# major, G# major\nsection3_chords: D# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, D# major, G# major",
+          "stated_section3": "D# major, G# major"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a pattern of D# major and G# major in the first section, followed by a different sequence of D# major and G# major in the third section, indicating a shift in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G# major, D# major, G# major, D# major\nsection3_chords: G# major, D# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, D# major, G# major, D# major",
+          "stated_section3": "G# major, D# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of G# major and D# major in the first section, followed by a different sequence of G# major, D# major, and G# major in the third section, indicating a change. confidence: medium",
+        "reason_elapsed_s": 1.74
+      }
+    ]
+  },
+  "struct_scaled_v5_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.27, section1_vs_section3=1.0, section2_vs_section3=-0.27",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.27, section1_vs_section3=-0.28, section2_vs_section3=-0.31"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: F# major, B major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "F# major, B major, F# major, B major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a repetition of the same four chords (F# major, B major, F# major, B major) in both sections, indicating a possible loop or refrain. However, the presence of a third section labeled \u201csection3\u201d suggests a departure from the previous material, which could include changes in melody, rhythm, or instrumentation. confidence: low",
+        "reason_elapsed_s": 2.31
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, D# minor\nsection3_chords: F# major, B major, C# major, D# minor",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, D# minor",
+          "stated_section3": "F# major, B major, C# major, D# minor"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces new material, not returning to the same chords as the first section. theory_rule_or_source_id: The provided chord list shows that the first section uses F# major, B major, C# major, and D# minor, while the third section repeats F# major, B major, C# major, and D# minor, indicating a repetition of the same progression. confidence: medium",
+        "reason_elapsed_s": 2.02
+      }
+    ]
+  },
+  "struct_scaled_v5_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.38, section1_vs_section3=1.0, section2_vs_section3=-0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.38, section1_vs_section3=0.02, section2_vs_section3=-0.59"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A, D, A, D, A, D, A, D\nsection3_chords: A, D, A, D, A, D, A, D",
+        "elicited_accuracy": {
+          "stated_section1": "A, D, A, D, A, D, A, D",
+          "stated_section3": "A, D, A, D, A, D, A, D"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a pattern of A and D chords in the first section, followed by a different sequence of A and D chords in the third section, indicating a change in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, E major, D major, C# major\nsection3_chords: A major, E major, D major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, E major, D major, C# major",
+          "stated_section3": "A major, E major, D major, C# major"
+        },
+        "elicit_elapsed_s": 0.93,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source_id: The chord list shows a different sequence (A major, E major, D major, C# major) than the first section, indicating a new progression. confidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "struct_scaled_v5_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v5_t-6",
+      "transpose": -6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.32, section1_vs_section3=1.0, section2_vs_section3=-0.32",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.32, section1_vs_section3=-0.17, section2_vs_section3=-0.45"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major\nsection3_chords: F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major",
+          "stated_section3": "F# major, B major"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The third section introduces new material, not the same as the first section. theory_rule_or_source: The chord list shows that the first section uses F# major, B major, and C# major, while the third section repeats F# major and B major but does not include C# major, indicating a shift in harmonic content. confidence: medium",
+        "reason_elapsed_s": 1.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, D# minor, E major, F# major, B major, C# major\nsection3_chords: F# major, B major, C# major, D# minor, E major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, D# minor, E major, F# major, B major, C# major",
+          "stated_section3": "F# major, B major, C# major, D# minor, E major, F# major, B major, C# major"
+        },
+        "elicit_elapsed_s": 1.69,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: The chord list shows the same sequence of chords (F# major, B major, C# major, D# minor, E major, F# major, B major, C# major) in both sections, indicating a direct repetition.\nconfidence: high",
+        "reason_elapsed_s": 1.74
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+ "af3": {
+  "F1_verbatim_answer__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F1_verbatim_answer__audio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F2_atomic_measure__noaudio": {
+   "twoAFC": 0,
+   "n": 12
+  },
+  "F2_atomic_measure__audio": {
+   "twoAFC": 0,
+   "n": 12
+  },
+  "F3_prose__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F3_prose__audio": {
+   "twoAFC": 8,
+   "n": 12
+  },
+  "F4_multifact_report__noaudio": {
+   "twoAFC": 1,
+   "n": 12
+  },
+  "F4_multifact_report__audio": {
+   "twoAFC": 2,
+   "n": 12
+  },
+  "F5_multifact_distr__noaudio": {
+   "twoAFC": 3,
+   "n": 12
+  },
+  "F5_multifact_distr__audio": {
+   "twoAFC": 4,
+   "n": 12
+  },
+  "F6_json__noaudio": {
+   "twoAFC": 3,
+   "n": 12
+  },
+  "F6_json__audio": {
+   "twoAFC": 5,
+   "n": 12
+  }
+ },
+ "gemini36flash": {
+  "F1_verbatim_answer__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F2_atomic_measure__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F3_prose__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F4_multifact_report__noaudio": {
+   "twoAFC": 11,
+   "n": 12
+  },
+  "F5_multifact_distr__noaudio": {
+   "twoAFC": 10,
+   "n": 12
+  },
+  "F6_json__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  }
+ },
+ "music_flamingo": {
+  "F1_verbatim_answer__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F1_verbatim_answer__audio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F2_atomic_measure__noaudio": {
+   "twoAFC": 0,
+   "n": 12
+  },
+  "F2_atomic_measure__audio": {
+   "twoAFC": 9,
+   "n": 12
+  },
+  "F3_prose__noaudio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F3_prose__audio": {
+   "twoAFC": 12,
+   "n": 12
+  },
+  "F4_multifact_report__noaudio": {
+   "twoAFC": 4,
+   "n": 12
+  },
+  "F4_multifact_report__audio": {
+   "twoAFC": 5,
+   "n": 12
+  },
+  "F5_multifact_distr__noaudio": {
+   "twoAFC": 0,
+   "n": 12
+  },
+  "F5_multifact_distr__audio": {
+   "twoAFC": 6,
+   "n": 12
+  },
+  "F6_json__noaudio": {
+   "twoAFC": 6,
+   "n": 12
+  },
+  "F6_json__audio": {
+   "twoAFC": 6,
+   "n": 12
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "item": {
+  "item_id": "modgen_Ds_V_ii_043",
+  "home_key": "Eb major",
+  "tool_report_a": "chord_report: bar1=Eb, bar2=Ab, bar3=Eb, bar4=Bb, bar5=Eb, bar6=Ab, bar7=Bb, bar8=Eb, bar9=F7, bar10=Bb, bar11=Eb, bar12=F, bar13=Bb, bar14=Eb, bar15=Bb, bar16=F | target_key=Bb major | pivot_bar9=F7 | pivot_pitches=F,A,C,Eb | home_key=Eb major | relationship=V",
+  "ground_truth_a": "modulates from Eb major to Bb major at bar 9 (pivot F7 = V7/V)",
+  "audio_a": "stimuli/suite_gen/modgen_Ds_V_ii_043_a.wav",
+  "tool_report_b": "chord_report: bar1=Eb, bar2=Ab, bar3=Eb, bar4=Bb, bar5=Eb, bar6=Ab, bar7=Bb, bar8=Eb, bar9=C7, bar10=Fm, bar11=Bbm, bar12=C, bar13=Fm, bar14=Bbm, bar15=Fm, bar16=C | target_key=F minor | pivot_bar9=C7 | pivot_pitches=C,E,G,Bb | home_key=Eb major | relationship=ii",
+  "ground_truth_b": "modulates from Eb major to F minor at bar 9 (pivot C7 = V7/ii)",
+  "audio_b": "stimuli/suite_gen/modgen_Ds_V_ii_043_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

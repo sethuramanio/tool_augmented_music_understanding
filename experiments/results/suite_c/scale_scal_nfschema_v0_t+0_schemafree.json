@@ -1,0 +1,68 @@
+{
+  "item": {
+    "item_id": "scal_nfschema_v0_t+0",
+    "transpose": 0,
+    "variant": 0,
+    "tonic": "C",
+    "audio_a": "stimuli/suite_c/scale/scal_nfschema_v0_t+0_lydian.wav",
+    "audio_b": "stimuli/suite_c/scale/scal_nfschema_v0_t+0_major.wav",
+    "acceptable_a": [
+      "C Lydian",
+      "Lydian",
+      "C major with a raised 4th",
+      "C major with a sharp 4th"
+    ],
+    "acceptable_b": [
+      "C major",
+      "C Ionian",
+      "Ionian",
+      "major"
+    ],
+    "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+    "tool_report_b": "tonal_center: C | notes_used: C, D, E, F, G, A, B",
+    "options": [
+      "C Lydian (raised 4th)",
+      "C major / Ionian (natural 4th)",
+      "C Mixolydian (flat 7th)",
+      "C minor"
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- C Lydian (raised 4th)\n- C major / Ionian (natural 4th)\n- C Mixolydian (flat 7th)\n- C minor",
+      "audio": null,
+      "raw_response": "To determine the scale/mode that the melody uses, we need to analyze the notes present in the melody and compare them to the notes in each of the given modes.\n\n1. **C Lydian (raised 4th)**:\n   - The Lydian mode has the following notes: C, D, E, F#, G, A, B.\n   - The raised 4th means the F is raised to F#.\n\n2. **C major / Ionian (natural 4th)**:\n   - The Ionian mode has the following notes: C, D, E, F, G, A, B.\n   - The natural 4th means the F is not raised.\n\n3. **C Mixolydian (flat 7th)**:\n   - The Mixolydian mode has the following notes: C, D, E, F, G, A, Bb.\n   - The flat 7th means the B is lowered to Bb.\n\n4. **C minor**:\n   - The minor mode has the following notes: C, D, E, F, G, A, Bb.\n   - The minor mode typically has a minor third and a minor seventh.\n\nTo determine which mode the melody uses, we need to identify the specific notes in the melody and see which mode they correspond to.\n\nLet's assume the melody contains the following notes: C, D, E, F, G, A, Bb.\n\n- **C Lydian**: C, D, E, F#, G, A, B.\n  - This mode does not contain a Bb, so it is not C Lydian.\n\n- **C major / Ionian**: C, D, E, F, G, A, B.\n  - This mode does not contain a Bb, so it is not C major / Ionian.\n\n- **C Mixolydian**: C, D, E, F, G, A, Bb.\n  - This mode contains a Bb, so it is C Mixolydian.\n\n- **C minor**: C, D, E, F, G, A, Bb.\n  - This mode contains a Bb, so it is C minor.\n\nSince the melody contains a Bb, the best description of the scale/mode this melody uses is **C Mixolydian (flat 7th)**.",
+      "elapsed_s": 13.35
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- C Lydian (raised 4th)\n- C major / Ionian (natural 4th)\n- C Mixolydian (flat 7th)\n- C minor",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scal_nfschema_v0_t+0_lydian.wav",
+      "raw_response": "C major / Ionian (natural 4th)",
+      "elapsed_s": 1.53
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- C Lydian (raised 4th)\n- C major / Ionian (natural 4th)\n- C Mixolydian (flat 7th)\n- C minor",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scal_nfschema_v0_t+0_major.wav",
+      "raw_response": "The melody uses a C major scale, which is the Ionian mode.",
+      "elapsed_s": 1.81
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "tonal_center: C | notes_used: C, D, E, F#, G, A, B\n\nWhich of the following best describes the scale/mode this melody uses?\n- C Lydian (raised 4th)\n- C major / Ionian (natural 4th)\n- C Mixolydian (flat 7th)\n- C minor",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scal_nfschema_v0_t+0_lydian.wav",
+      "raw_response": "C major / Ionian (natural 4th)",
+      "elapsed_s": 1.7
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "tonal_center: C | notes_used: C, D, E, F, G, A, B\n\nWhich of the following best describes the scale/mode this melody uses?\n- C Lydian (raised 4th)\n- C major / Ionian (natural 4th)\n- C Mixolydian (flat 7th)\n- C minor",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scal_nfschema_v0_t+0_lydian.wav",
+      "raw_response": "C major / Ionian (natural 4th)",
+      "elapsed_s": 1.77
+    }
+  ],
+  "schema_free": true
+}

@@ -1,0 +1,2444 @@
+{
+  "struct_scaled_v0_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.7, section1_vs_section3=1.0, section2_vs_section3=0.7",
+      "tool_report_b": "structure_report: section1_vs_section2=0.7, section1_vs_section3=0.05, section2_vs_section3=0.11"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, F major, G major\nsection3_chords: C major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major",
+          "stated_section3": "C major, F major, G major"
+        },
+        "elicit_elapsed_s": 0.92,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, F major, G major, A minor\nsection3_chords: F major, G major, A minor, D minor",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major, A minor",
+          "stated_section3": "F major, G major, A minor, D minor"
+        },
+        "elicit_elapsed_s": 1.02,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "struct_scaled_v0_t+1": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+1",
+      "transpose": 1,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+1_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+1_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.66, section1_vs_section3=1.0, section2_vs_section3=0.66",
+      "tool_report_b": "structure_report: section1_vs_section2=0.66, section1_vs_section3=-0.05, section2_vs_section3=-0.05"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, A# major\nsection3_chords: F# major, B major, C# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, A# major",
+          "stated_section3": "F# major, B major, C# major, A# major"
+        },
+        "elicit_elapsed_s": 1.21,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, D# major, E major, G# major, A major, B major\nsection3_chords: F# major, B major, C# major, D# major, E major, G# major, A major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, D# major, E major, G# major, A major, B major",
+          "stated_section3": "F# major, B major, C# major, D# major, E major, G# major, A major, B major"
+        },
+        "elicit_elapsed_s": 1.81,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      }
+    ]
+  },
+  "struct_scaled_v0_t+2": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+2",
+      "transpose": 2,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+2_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+2_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.68, section1_vs_section3=1.0, section2_vs_section3=0.68",
+      "tool_report_b": "structure_report: section1_vs_section2=0.68, section1_vs_section3=-0.04, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D major, G major, A major, E major\nsection3_chords: D major, G major, A major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "D major, G major, A major, E major",
+          "stated_section3": "D major, G major, A major, E major"
+        },
+        "elicit_elapsed_s": 1.09,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D major, G major, A major, E minor\nsection3_chords: C major, G major, E minor, C major",
+        "elicited_accuracy": {
+          "stated_section1": "D major, G major, A major, E minor",
+          "stated_section3": "C major, G major, E minor, C major"
+        },
+        "elicit_elapsed_s": 1.11,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "struct_scaled_v0_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.52, section1_vs_section3=1.0, section2_vs_section3=0.52",
+      "tool_report_b": "structure_report: section1_vs_section2=0.52, section1_vs_section3=-0.12, section2_vs_section3=-0.06"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Eb major, C major, G# major, F major\nsection3_chords: Eb major, C major, G# major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, C major, G# major, F major",
+          "stated_section3": "Eb major, C major, G# major, F major"
+        },
+        "elicit_elapsed_s": 1.3,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.72
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Eb major, C# major, Bb major, F# major, G# major, F# major, C# major, F# major\nsection3_chords: Eb major, C# major, Bb major, F# major, G# major, F# major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, C# major, Bb major, F# major, G# major, F# major, C# major, F# major",
+          "stated_section3": "Eb major, C# major, Bb major, F# major, G# major, F# major, C# major, F# major"
+        },
+        "elicit_elapsed_s": 2.05,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "struct_scaled_v0_t+4": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+4",
+      "transpose": 4,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+4_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+4_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.53, section1_vs_section3=1.0, section2_vs_section3=0.53",
+      "tool_report_b": "structure_report: section1_vs_section2=0.53, section1_vs_section3=-0.02, section2_vs_section3=-0.01"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major\nsection3_chords: E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major",
+          "stated_section3": "E major"
+        },
+        "elicit_elapsed_s": 0.63,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.71
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, A major\nsection3_chords: D major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, A major",
+          "stated_section3": "D major, A major"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v0_t+5": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+5",
+      "transpose": 5,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+5_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+5_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.52, section1_vs_section3=1.0, section2_vs_section3=0.53",
+      "tool_report_b": "structure_report: section1_vs_section2=0.52, section1_vs_section3=0.09, section2_vs_section3=0.2"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, D minor, F major, E minor\nsection3_chords: F major, D minor, F major, E minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, D minor, F major, E minor",
+          "stated_section3": "F major, D minor, F major, E minor"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, D# major, F major, C major\nsection3_chords: G# major, C major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "F major, D# major, F major, C major",
+          "stated_section3": "G# major, C major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.19,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v0_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.63, section1_vs_section3=1.0, section2_vs_section3=0.64",
+      "tool_report_b": "structure_report: section1_vs_section2=0.63, section1_vs_section3=0.06, section2_vs_section3=0.04"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, C# major\nsection3_chords: F# major, B major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, C# major",
+          "stated_section3": "F# major, B major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major\nsection3_chords: E major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major",
+          "stated_section3": "E major, A major"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v0_t+7": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+7",
+      "transpose": 7,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+7_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+7_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.66, section1_vs_section3=1.0, section2_vs_section3=0.65",
+      "tool_report_b": "structure_report: section1_vs_section2=0.65, section1_vs_section3=0.11, section2_vs_section3=0.12"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, C major, D major, E minor\nsection3_chords: G major, C major, D major, E minor",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, E minor",
+          "stated_section3": "G major, C major, D major, E minor"
+        },
+        "elicit_elapsed_s": 1.14,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, C major, D major, E minor, A minor\nsection3_chords: C major, F major, G major, A minor",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, E minor, A minor",
+          "stated_section3": "C major, F major, G major, A minor"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "struct_scaled_v0_t+8": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+8",
+      "transpose": 8,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+8_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+8_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.68, section1_vs_section3=1.0, section2_vs_section3=0.68",
+      "tool_report_b": "structure_report: section1_vs_section2=0.68, section1_vs_section3=-0.02, section2_vs_section3=0.06"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, F# major, C# major, G# major\nsection3_chords: C# major, F# major, C# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, C# major, G# major",
+          "stated_section3": "C# major, F# major, C# major, G# major"
+        },
+        "elicit_elapsed_s": 1.14,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major, A# major\nsection3_chords: F# major, G# major, A# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major, A# major",
+          "stated_section3": "F# major, G# major, A# major, C# major"
+        },
+        "elicit_elapsed_s": 1.35,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      }
+    ]
+  },
+  "struct_scaled_v0_t-1": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-1",
+      "transpose": -1,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-1_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-1_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.69, section1_vs_section3=1.0, section2_vs_section3=0.69",
+      "tool_report_b": "structure_report: section1_vs_section2=0.69, section1_vs_section3=-0.01, section2_vs_section3=0.12"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, E major, F# major, G# major\nsection3_chords: B major, E major, F# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, E major, F# major, G# major",
+          "stated_section3": "B major, E major, F# major, G# major"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, F# major, A major, G# major, A major\nsection3_chords: E major, A major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, F# major, A major, G# major, A major",
+          "stated_section3": "E major, A major, E major"
+        },
+        "elicit_elapsed_s": 1.25,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "struct_scaled_v0_t-2": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-2",
+      "transpose": -2,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-2_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-2_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.77, section1_vs_section3=1.0, section2_vs_section3=0.77",
+      "tool_report_b": "structure_report: section1_vs_section2=0.77, section1_vs_section3=-0.08, section2_vs_section3=0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Bb major, G# major, F major, E major\nsection3_chords: Bb major, G# major, F major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, G# major, F major, E major",
+          "stated_section3": "Bb major, G# major, F major, E major"
+        },
+        "elicit_elapsed_s": 1.1,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Bb major, G# major, F major, E major, D# major, G# major, C# major, Bb major\nsection3_chords: Bb major, G# major, F major, E major, D# major, G# major, C# major, Bb major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, G# major, F major, E major, D# major, G# major, C# major, Bb major",
+          "stated_section3": "Bb major, G# major, F major, E major, D# major, G# major, C# major, Bb major"
+        },
+        "elicit_elapsed_s": 1.99,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "struct_scaled_v0_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.76, section1_vs_section3=1.0, section2_vs_section3=0.76",
+      "tool_report_b": "structure_report: section1_vs_section2=0.76, section1_vs_section3=0.0, section2_vs_section3=0.08"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, A major, B major, F# minor\nsection3_chords: E major, A major, B major, F# minor",
+        "elicited_accuracy": {
+          "stated_section1": "E major, A major, B major, F# minor",
+          "stated_section3": "E major, A major, B major, F# minor"
+        },
+        "elicit_elapsed_s": 1.33,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, D major, E major, F# minor, B minor, E major, F# minor, G major, A major, G major\nsection3_chords: A major, D major, E major, F# minor, B minor, E major, F# minor, G major, A major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, D major, E major, F# minor, B minor, E major, F# minor, G major, A major, G major",
+          "stated_section3": "A major, D major, E major, F# minor, B minor, E major, F# minor, G major, A major, G major"
+        },
+        "elicit_elapsed_s": 2.08,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      }
+    ]
+  },
+  "struct_scaled_v0_t-4": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-4",
+      "transpose": -4,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-4_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-4_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.75",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.0, section2_vs_section3=0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major, A# major\nsection3_chords: C# major, F# major, G# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major, A# major",
+          "stated_section3": "C# major, F# major, G# major, A# major"
+        },
+        "elicit_elapsed_s": 1.27,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major, A# major\nsection3_chords: C# major, F# major, G# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major, A# major",
+          "stated_section3": "C# major, F# major, G# major, A# major"
+        },
+        "elicit_elapsed_s": 1.28,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      }
+    ]
+  },
+  "struct_scaled_v0_t-5": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-5",
+      "transpose": -5,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-5_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-5_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.77, section1_vs_section3=1.0, section2_vs_section3=0.77",
+      "tool_report_b": "structure_report: section1_vs_section2=0.77, section1_vs_section3=0.13, section2_vs_section3=0.06"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, C major, D major, A major\nsection3_chords: G major, C major, D major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, A major",
+          "stated_section3": "G major, C major, D major, A major"
+        },
+        "elicit_elapsed_s": 1.16,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, C major, D major, E minor, A minor, B minor, F major, A major\nsection3_chords: G major, C major, D major, E minor, A minor, B minor, F major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, E minor, A minor, B minor, F major, A major",
+          "stated_section3": "G major, C major, D major, E minor, A minor, B minor, F major, A major"
+        },
+        "elicit_elapsed_s": 1.54,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "struct_scaled_v0_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-6",
+      "transpose": -6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.77, section1_vs_section3=1.0, section2_vs_section3=0.77",
+      "tool_report_b": "structure_report: section1_vs_section2=0.77, section1_vs_section3=0.02, section2_vs_section3=-0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, F# major, C# major, G# major\nsection3_chords: B major, F# major, C# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, C# major, G# major",
+          "stated_section3": "B major, F# major, C# major, G# major"
+        },
+        "elicit_elapsed_s": 1.23,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, E major, F# major, G# major\nsection3_chords: E major, B major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, E major, F# major, G# major",
+          "stated_section3": "E major, B major, E major"
+        },
+        "elicit_elapsed_s": 1.22,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "struct_scaled_v0_t-7": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-7",
+      "transpose": -7,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-7_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-7_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.75",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=0.11, section2_vs_section3=0.19"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, C major, G major, D minor\nsection3_chords: F major, C major, G major, D minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, G major, D minor",
+          "stated_section3": "F major, C major, G major, D minor"
+        },
+        "elicit_elapsed_s": 1.05,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, C major, G minor, D minor\nsection3_chords: F major, C major, G minor, D minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, G minor, D minor",
+          "stated_section3": "F major, C major, G minor, D minor"
+        },
+        "elicit_elapsed_s": 1.21,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      }
+    ]
+  },
+  "struct_scaled_v0_t-8": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-8",
+      "transpose": -8,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-8_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-8_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.72, section1_vs_section3=1.0, section2_vs_section3=0.72",
+      "tool_report_b": "structure_report: section1_vs_section2=0.72, section1_vs_section3=0.11, section2_vs_section3=0.12"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, B major, F# major, C# major\nsection3_chords: E major, B major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, F# major, C# major",
+          "stated_section3": "E major, B major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.13,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, A major, B major, F# minor, G major, D major\nsection3_chords: A major, D major, F# minor, G major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, A major, B major, F# minor, G major, D major",
+          "stated_section3": "A major, D major, F# minor, G major, E major"
+        },
+        "elicit_elapsed_s": 1.31,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "struct_scaled_v1_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=1.0, section2_vs_section3=0.55",
+      "tool_report_b": "structure_report: section1_vs_section2=0.54, section1_vs_section3=-0.2, section2_vs_section3=-0.54"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, G major, F major\nsection3_chords: C major, G major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major",
+          "stated_section3": "C major, G major, F major"
+        },
+        "elicit_elapsed_s": 0.85,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.71
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, G major, F major\nsection3_chords: G major, F major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major",
+          "stated_section3": "G major, F major, C major"
+        },
+        "elicit_elapsed_s": 0.93,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v1_t+1": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+1",
+      "transpose": 1,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+1_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+1_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.48, section1_vs_section3=1.0, section2_vs_section3=0.48",
+      "tool_report_b": "structure_report: section1_vs_section2=0.48, section1_vs_section3=-0.07, section2_vs_section3=-0.55"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, C# major, B major, F# major\nsection3_chords: F# major, C# major, B major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, B major, F# major",
+          "stated_section3": "F# major, C# major, B major, F# major"
+        },
+        "elicit_elapsed_s": 1.26,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, C# major, B major, F# major, D# major, E major, G# major, E major\nsection3_chords: F# major, C# major, B major, F# major, D# major, E major, G# major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, B major, F# major, D# major, E major, G# major, E major",
+          "stated_section3": "F# major, C# major, B major, F# major, D# major, E major, G# major, E major"
+        },
+        "elicit_elapsed_s": 1.93,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      }
+    ]
+  },
+  "struct_scaled_v1_t+2": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+2",
+      "transpose": 2,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+2_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+2_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.49, section1_vs_section3=1.0, section2_vs_section3=0.49",
+      "tool_report_b": "structure_report: section1_vs_section2=0.49, section1_vs_section3=-0.08, section2_vs_section3=-0.55"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D major, A major, G major, E major\nsection3_chords: D major, A major, G major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "D major, A major, G major, E major",
+          "stated_section3": "D major, A major, G major, E major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D major, A major, G major, F major\nsection3_chords: F major, C major, G major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "D major, A major, G major, F major",
+          "stated_section3": "F major, C major, G major, D major"
+        },
+        "elicit_elapsed_s": 1.1,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "struct_scaled_v1_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.35, section1_vs_section3=1.0, section2_vs_section3=0.35",
+      "tool_report_b": "structure_report: section1_vs_section2=0.35, section1_vs_section3=-0.24, section2_vs_section3=-0.55"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Eb major, F major, C# major, G# major\nsection3_chords: Eb major, F major, C# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, F major, C# major, G# major",
+          "stated_section3": "Eb major, F major, C# major, G# major"
+        },
+        "elicit_elapsed_s": 1.1,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.73
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Eb major, F major, C# major, G# major, F# major, B major, D# major, A# major\nsection3_chords: Eb major, F major, C# major, G# major, F# major, B major, D# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, F major, C# major, G# major, F# major, B major, D# major, A# major",
+          "stated_section3": "Eb major, F major, C# major, G# major, F# major, B major, D# major, A# major"
+        },
+        "elicit_elapsed_s": 1.83,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "struct_scaled_v1_t+4": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+4",
+      "transpose": 4,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+4_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+4_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.37, section1_vs_section3=1.0, section2_vs_section3=0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=0.37, section1_vs_section3=-0.13, section2_vs_section3=-0.51"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, B major, A major, E major\nsection3_chords: E major, B major, A major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, A major, E major",
+          "stated_section3": "E major, B major, A major, E major"
+        },
+        "elicit_elapsed_s": 1.24,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, A major, G major\nsection3_chords: G major, D major, B major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, A major, G major",
+          "stated_section3": "G major, D major, B major, G major"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v1_t+5": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+5",
+      "transpose": 5,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+5_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+5_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.41, section1_vs_section3=1.0, section2_vs_section3=0.41",
+      "tool_report_b": "structure_report: section1_vs_section2=0.41, section1_vs_section3=-0.06, section2_vs_section3=-0.4"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, C major, D minor, A minor\nsection3_chords: F major, C major, D minor, A minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, D minor, A minor",
+          "stated_section3": "F major, C major, D minor, A minor"
+        },
+        "elicit_elapsed_s": 1.09,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, C major, D major, F major\nsection3_chords: C# major, F# major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, D major, F major",
+          "stated_section3": "C# major, F# major, C# major, F# major"
+        },
+        "elicit_elapsed_s": 1.14,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "struct_scaled_v1_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.4, section1_vs_section3=1.0, section2_vs_section3=0.41",
+      "tool_report_b": "structure_report: section1_vs_section2=0.4, section1_vs_section3=-0.06, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, C# major, E major, F# major\nsection3_chords: F# major, C# major, E major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, E major, F# major",
+          "stated_section3": "F# major, C# major, E major, F# major"
+        },
+        "elicit_elapsed_s": 1.11,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, C# major, E major, F# major, G# major, A major, C# major, A major\nsection3_chords: F# major, C# major, E major, F# major, G# major, A major, C# major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, E major, F# major, G# major, A major, C# major, A major",
+          "stated_section3": "F# major, C# major, E major, F# major, G# major, A major, C# major, A major"
+        },
+        "elicit_elapsed_s": 1.98,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      }
+    ]
+  },
+  "struct_scaled_v1_t+7": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+7",
+      "transpose": 7,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+7_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+7_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.45, section1_vs_section3=1.0, section2_vs_section3=0.46",
+      "tool_report_b": "structure_report: section1_vs_section2=0.45, section1_vs_section3=0.03, section2_vs_section3=-0.31"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, D major, C major\nsection3_chords: G major, D major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, D major, C major",
+          "stated_section3": "G major, D major, C major"
+        },
+        "elicit_elapsed_s": 0.93,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, A minor, C major, B minor\nsection3_chords: G major, A minor, D major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, A minor, C major, B minor",
+          "stated_section3": "G major, A minor, D major, C major"
+        },
+        "elicit_elapsed_s": 1.05,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v1_t+8": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+8",
+      "transpose": 8,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+8_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+8_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.43, section1_vs_section3=1.0, section2_vs_section3=0.43",
+      "tool_report_b": "structure_report: section1_vs_section2=0.43, section1_vs_section3=-0.25, section2_vs_section3=-0.44"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, G# major, F# major, C# major\nsection3_chords: C# major, G# major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, G# major, F# major, C# major",
+          "stated_section3": "C# major, G# major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.29,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.73
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, G# major, F# major, C# major, D# major, A# major, E major, B major\nsection3_chords: B major, E major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, G# major, F# major, C# major, D# major, A# major, E major, B major",
+          "stated_section3": "B major, E major, B major"
+        },
+        "elicit_elapsed_s": 1.45,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v1_t-1": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-1",
+      "transpose": -1,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-1_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-1_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=1.0, section2_vs_section3=0.55",
+      "tool_report_b": "structure_report: section1_vs_section2=0.54, section1_vs_section3=-0.22, section2_vs_section3=-0.46"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, F# major, E major, C# major\nsection3_chords: B major, F# major, E major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, E major, C# major",
+          "stated_section3": "B major, F# major, E major, C# major"
+        },
+        "elicit_elapsed_s": 1.16,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, F# major, E major, C# major, G major, D major, A major, G major\nsection3_chords: A major, D major, F# major, E major, C# major, G major, B major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, E major, C# major, G major, D major, A major, G major",
+          "stated_section3": "A major, D major, F# major, E major, C# major, G major, B major, F# major"
+        },
+        "elicit_elapsed_s": 1.74,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v1_t-2": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-2",
+      "transpose": -2,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-2_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-2_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.64, section1_vs_section3=1.0, section2_vs_section3=0.64",
+      "tool_report_b": "structure_report: section1_vs_section2=0.64, section1_vs_section3=-0.31, section2_vs_section3=-0.56"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Bb major, F major, G# major, D# major\nsection3_chords: Bb major, F major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, F major, G# major, D# major",
+          "stated_section3": "Bb major, F major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.72
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Bb major, F major, G# major, D# major\nsection3_chords: F# major, C# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, F major, G# major, D# major",
+          "stated_section3": "F# major, C# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.32,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v1_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.64, section1_vs_section3=1.0, section2_vs_section3=0.65",
+      "tool_report_b": "structure_report: section1_vs_section2=0.64, section1_vs_section3=-0.25, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, A major, F# minor, D major\nsection3_chords: E major, A major, F# minor, D major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, A major, F# minor, D major",
+          "stated_section3": "E major, A major, F# minor, D major"
+        },
+        "elicit_elapsed_s": 1.1,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.65
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, D major, A major, F# major, C major, G major, E major\nsection3_chords: C major, G major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, D major, A major, F# major, C major, G major, E major",
+          "stated_section3": "C major, G major, E major"
+        },
+        "elicit_elapsed_s": 1.41,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "struct_scaled_v1_t-4": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-4",
+      "transpose": -4,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-4_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-4_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.62, section1_vs_section3=1.0, section2_vs_section3=0.63",
+      "tool_report_b": "structure_report: section1_vs_section2=0.62, section1_vs_section3=-0.34, section2_vs_section3=-0.51"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, G# major, F# major, A# major\nsection3_chords: C# major, G# major, F# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, G# major, F# major, A# major",
+          "stated_section3": "C# major, G# major, F# major, A# major"
+        },
+        "elicit_elapsed_s": 1.19,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, G# major, F# major, A# major\nsection3_chords: E major, B major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, G# major, F# major, A# major",
+          "stated_section3": "E major, B major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.26,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "struct_scaled_v1_t-5": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-5",
+      "transpose": -5,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-5_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-5_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.64, section1_vs_section3=1.0, section2_vs_section3=0.65",
+      "tool_report_b": "structure_report: section1_vs_section2=0.64, section1_vs_section3=-0.01, section2_vs_section3=-0.37"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, D major, C major\nsection3_chords: G major, D major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, D major, C major",
+          "stated_section3": "G major, D major, C major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, D major, E minor, B minor\nsection3_chords: D major, A minor, F major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, D major, E minor, B minor",
+          "stated_section3": "D major, A minor, F major, C major"
+        },
+        "elicit_elapsed_s": 1.04,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v1_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-6",
+      "transpose": -6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.63, section1_vs_section3=1.0, section2_vs_section3=0.63",
+      "tool_report_b": "structure_report: section1_vs_section2=0.63, section1_vs_section3=-0.03, section2_vs_section3=-0.42"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, F# major, E major, D# major\nsection3_chords: B major, F# major, E major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, E major, D# major",
+          "stated_section3": "B major, F# major, E major, D# major"
+        },
+        "elicit_elapsed_s": 1.19,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.72
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, F# major, E major, D major\nsection3_chords: A major, F# major, E major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, E major, D major",
+          "stated_section3": "A major, F# major, E major, D major"
+        },
+        "elicit_elapsed_s": 1.14,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "struct_scaled_v1_t-7": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-7",
+      "transpose": -7,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-7_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-7_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.6, section1_vs_section3=1.0, section2_vs_section3=0.6",
+      "tool_report_b": "structure_report: section1_vs_section2=0.6, section1_vs_section3=-0.04, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, C major, G major, D minor\nsection3_chords: F major, C major, G major, D minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, G major, D minor",
+          "stated_section3": "F major, C major, G major, D minor"
+        },
+        "elicit_elapsed_s": 1.09,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, C major, G major, D minor, A minor\nsection3_chords: C major, G major, D minor, A minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, G major, D minor, A minor",
+          "stated_section3": "C major, G major, D minor, A minor"
+        },
+        "elicit_elapsed_s": 1.11,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "struct_scaled_v1_t-8": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-8",
+      "transpose": -8,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-8_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-8_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.57, section1_vs_section3=1.0, section2_vs_section3=0.58",
+      "tool_report_b": "structure_report: section1_vs_section2=0.57, section1_vs_section3=-0.1, section2_vs_section3=-0.49"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, B major, A major, G# major\nsection3_chords: E major, B major, A major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, A major, G# major",
+          "stated_section3": "E major, B major, A major, G# major"
+        },
+        "elicit_elapsed_s": 1.18,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, A major, G major\nsection3_chords: G major, D major, B major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, A major, G major",
+          "stated_section3": "G major, D major, B major, E major"
+        },
+        "elicit_elapsed_s": 1.11,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "struct_scaled_v2_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.29, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, F major, G major\nsection3_chords: C major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major",
+          "stated_section3": "C major, F major, G major"
+        },
+        "elicit_elapsed_s": 0.93,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, A minor, G major, E minor\nsection3_chords: C# major, F# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, A minor, G major, E minor",
+          "stated_section3": "C# major, F# major, G# major, C# major"
+        },
+        "elicit_elapsed_s": 1.1,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v2_t+1": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+1",
+      "transpose": 1,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+1_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+1_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.19, section2_vs_section3=-0.63"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major\nsection3_chords: F# major, B major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major",
+          "stated_section3": "F# major, B major, C# major, F# major"
+        },
+        "elicit_elapsed_s": 1.23,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, A# major, B major, E major, A# major\nsection3_chords: A# major, E major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, A# major, B major, E major, A# major",
+          "stated_section3": "A# major, E major, A# major"
+        },
+        "elicit_elapsed_s": 1.39,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v2_t+2": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+2",
+      "transpose": 2,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+2_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+2_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.16, section2_vs_section3=-0.62"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D major, G major, A major, F# minor\nsection3_chords: D major, G major, A major, F# minor",
+        "elicited_accuracy": {
+          "stated_section1": "D major, G major, A major, F# minor",
+          "stated_section3": "D major, G major, A major, F# minor"
+        },
+        "elicit_elapsed_s": 1.04,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D major, G major, A major, F# major\nsection3_chords: G major, D major, Bb major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "D major, G major, A major, F# major",
+          "stated_section3": "G major, D major, Bb major, F# major"
+        },
+        "elicit_elapsed_s": 1.05,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v2_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.73, section1_vs_section3=1.0, section2_vs_section3=0.73",
+      "tool_report_b": "structure_report: section1_vs_section2=0.73, section1_vs_section3=-0.55, section2_vs_section3=-0.77"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Eb major, C major, Bb major, G# major\nsection3_chords: Eb major, C major, Bb major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, C major, Bb major, G# major",
+          "stated_section3": "Eb major, C major, Bb major, G# major"
+        },
+        "elicit_elapsed_s": 1.19,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Eb major, C major, Bb major, G# major\nsection3_chords: Bb major, F# major, E major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, C major, Bb major, G# major",
+          "stated_section3": "Bb major, F# major, E major, C major"
+        },
+        "elicit_elapsed_s": 1.1,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "struct_scaled_v2_t+4": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+4",
+      "transpose": 4,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+4_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+4_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.7, section1_vs_section3=1.0, section2_vs_section3=0.7",
+      "tool_report_b": "structure_report: section1_vs_section2=0.7, section1_vs_section3=-0.44, section2_vs_section3=-0.72"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, A major, B major, E major\nsection3_chords: E major, A major, B major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, A major, B major, E major",
+          "stated_section3": "E major, A major, B major, E major"
+        },
+        "elicit_elapsed_s": 1.01,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, A major, B major, E major\nsection3_chords: C major, F major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, A major, B major, E major",
+          "stated_section3": "C major, F major, G major, C major"
+        },
+        "elicit_elapsed_s": 1.05,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v2_t+5": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+5",
+      "transpose": 5,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+5_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+5_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.7, section1_vs_section3=1.0, section2_vs_section3=0.7",
+      "tool_report_b": "structure_report: section1_vs_section2=0.7, section1_vs_section3=-0.42, section2_vs_section3=-0.66"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, D minor, E minor, F major\nsection3_chords: F major, D minor, E minor, F major",
+        "elicited_accuracy": {
+          "stated_section1": "F major, D minor, E minor, F major",
+          "stated_section3": "F major, D minor, E minor, F major"
+        },
+        "elicit_elapsed_s": 1.06,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, D# major, C major, A# major, G# major, F major\nsection3_chords: F major, D# major, C major, A# major, G# major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "F major, D# major, C major, A# major, G# major, F major",
+          "stated_section3": "F major, D# major, C major, A# major, G# major, F major"
+        },
+        "elicit_elapsed_s": 1.45,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "struct_scaled_v2_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.71, section1_vs_section3=1.0, section2_vs_section3=0.72",
+      "tool_report_b": "structure_report: section1_vs_section2=0.71, section1_vs_section3=-0.39, section2_vs_section3=-0.65"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: F# major, B major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "F# major, B major, F# major, B major"
+        },
+        "elicit_elapsed_s": 1.15,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, B major\nsection3_chords: G major, B major, G major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, B major",
+          "stated_section3": "G major, B major, G major, B major"
+        },
+        "elicit_elapsed_s": 1.14,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "struct_scaled_v2_t+7": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+7",
+      "transpose": 7,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+7_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+7_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.44, section2_vs_section3=-0.72"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, C major, D major, G major\nsection3_chords: G major, C major, D major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, G major",
+          "stated_section3": "G major, C major, D major, G major"
+        },
+        "elicit_elapsed_s": 1.04,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, C major, D major, G major\nsection3_chords: G# major, C# major, D# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, G major",
+          "stated_section3": "G# major, C# major, D# major, G# major"
+        },
+        "elicit_elapsed_s": 1.15,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v2_t+8": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+8",
+      "transpose": 8,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+8_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+8_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.65, section1_vs_section3=1.0, section2_vs_section3=0.64",
+      "tool_report_b": "structure_report: section1_vs_section2=0.65, section1_vs_section3=-0.36, section2_vs_section3=-0.68"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major\nsection3_chords: C# major, F# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major",
+          "stated_section3": "C# major, F# major, G# major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major, C# major\nsection3_chords: E major, A major, D major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major, C# major",
+          "stated_section3": "E major, A major, D major, E major"
+        },
+        "elicit_elapsed_s": 1.03,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "struct_scaled_v2_t-1": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-1",
+      "transpose": -1,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-1_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-1_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.37, section2_vs_section3=-0.79"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, E major, F# major, D# major\nsection3_chords: B major, E major, F# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, E major, F# major, D# major",
+          "stated_section3": "B major, E major, F# major, D# major"
+        },
+        "elicit_elapsed_s": 1.25,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, E major, F# major, D# major, G major, C major, D major, G major\nsection3_chords: G major, C major, D major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, E major, F# major, D# major, G major, C major, D major, G major",
+          "stated_section3": "G major, C major, D major, G major"
+        },
+        "elicit_elapsed_s": 1.51,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v2_t-2": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-2",
+      "transpose": -2,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-2_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-2_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.81, section1_vs_section3=1.0, section2_vs_section3=0.81",
+      "tool_report_b": "structure_report: section1_vs_section2=0.81, section1_vs_section3=-0.42, section2_vs_section3=-0.72"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Bb major, G# major, F major, D# major\nsection3_chords: Bb major, G# major, F major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, G# major, F major, D# major",
+          "stated_section3": "Bb major, G# major, F major, D# major"
+        },
+        "elicit_elapsed_s": 1.26,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.72
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Bb major, G# major, F# major, D# major, C# major, E major, F# major, Bb major\nsection3_chords: Bb major, G# major, F# major, D# major, C# major, E major, F# major, Bb major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, G# major, F# major, D# major, C# major, E major, F# major, Bb major",
+          "stated_section3": "Bb major, G# major, F# major, D# major, C# major, E major, F# major, Bb major"
+        },
+        "elicit_elapsed_s": 1.99,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "struct_scaled_v2_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-3",
+      "transpose": -3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.83, section1_vs_section3=1.0, section2_vs_section3=0.83",
+      "tool_report_b": "structure_report: section1_vs_section2=0.83, section1_vs_section3=-0.46, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, F# major, E major, C# major\nsection3_chords: A major, F# major, E major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, F# major, E major, C# major",
+          "stated_section3": "A major, F# major, E major, C# major"
+        },
+        "elicit_elapsed_s": 1.28,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, D major, B major, A major, G# major, F# major, E major, F# major\nsection3_chords: E major, D major, B major, A major, G# major, F# major, E major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, D major, B major, A major, G# major, F# major, E major, F# major",
+          "stated_section3": "E major, D major, B major, A major, G# major, F# major, E major, F# major"
+        },
+        "elicit_elapsed_s": 1.71,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.65
+      }
+    ]
+  },
+  "struct_scaled_v2_t-4": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-4",
+      "transpose": -4,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-4_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-4_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.8, section1_vs_section3=1.0, section2_vs_section3=0.8",
+      "tool_report_b": "structure_report: section1_vs_section2=0.8, section1_vs_section3=-0.46, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major, A# major\nsection3_chords: C# major, F# major, G# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major, A# major",
+          "stated_section3": "C# major, F# major, G# major, A# major"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, F# major, G# major, E major\nsection3_chords: E major, A major, B major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, G# major, E major",
+          "stated_section3": "E major, A major, B major, G# major"
+        },
+        "elicit_elapsed_s": 1.23,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v2_t-5": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-5",
+      "transpose": -5,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-5_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-5_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.84, section1_vs_section3=1.0, section2_vs_section3=0.85",
+      "tool_report_b": "structure_report: section1_vs_section2=0.84, section1_vs_section3=-0.4, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, C major, D major\nsection3_chords: G major, C major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major",
+          "stated_section3": "G major, C major, D major"
+        },
+        "elicit_elapsed_s": 0.98,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: G major, C major, D major, B minor\nsection3_chords: G major, C major, D major, B minor",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, B minor",
+          "stated_section3": "G major, C major, D major, B minor"
+        },
+        "elicit_elapsed_s": 1.17,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      }
+    ]
+  },
+  "struct_scaled_v2_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-6",
+      "transpose": -6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.84, section1_vs_section3=1.0, section2_vs_section3=0.84",
+      "tool_report_b": "structure_report: section1_vs_section2=0.84, section1_vs_section3=-0.32, section2_vs_section3=-0.57"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, F# major, C# major\nsection3_chords: F# major, B major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, F# major, C# major",
+          "stated_section3": "F# major, B major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.13,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Bb major, F# major, C# major, F# major, G# major, E major, D major, G major\nsection3_chords: D major, G major, A major, D major, G major, A major, D major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, F# major, C# major, F# major, G# major, E major, D major, G major",
+          "stated_section3": "D major, G major, A major, D major, G major, A major, D major, G major"
+        },
+        "elicit_elapsed_s": 1.65,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.53
+      }
+    ]
+  },
+  "struct_scaled_v2_t-7": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-7",
+      "transpose": -7,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-7_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-7_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.83, section1_vs_section3=1.0, section2_vs_section3=0.83",
+      "tool_report_b": "structure_report: section1_vs_section2=0.83, section1_vs_section3=-0.38, section2_vs_section3=-0.61"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, C major, G major, D minor\nsection3_chords: F major, C major, G major, D minor",
+        "elicited_accuracy": {
+          "stated_section1": "F major, C major, G major, D minor",
+          "stated_section3": "F major, C major, G major, D minor"
+        },
+        "elicit_elapsed_s": 1.01,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, Bb major, C major, A# major\nsection3_chords: F# major, C# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "F major, Bb major, C major, A# major",
+          "stated_section3": "F# major, C# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.39,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v2_t-8": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-8",
+      "transpose": -8,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-8_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-8_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.77, section1_vs_section3=1.0, section2_vs_section3=0.76",
+      "tool_report_b": "structure_report: section1_vs_section2=0.77, section1_vs_section3=-0.43, section2_vs_section3=-0.71"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, B major, G# major, C# major\nsection3_chords: E major, B major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, G# major, C# major",
+          "stated_section3": "E major, B major, G# major, C# major"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, C# major, F# major, G major, C major\nsection3_chords: C major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, C# major, F# major, G major, C major",
+          "stated_section3": "C major, G major, C major"
+        },
+        "elicit_elapsed_s": 1.21,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.54
+      }
+    ]
+  },
+  "struct_scaled_v3_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.32, section1_vs_section3=1.0, section2_vs_section3=0.31",
+      "tool_report_b": "structure_report: section1_vs_section2=0.32, section1_vs_section3=-0.34, section2_vs_section3=-0.61"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, G major, F major\nsection3_chords: C major, G major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major",
+          "stated_section3": "C major, G major, F major"
+        },
+        "elicit_elapsed_s": 0.93,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.77
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, G major, F major, E major\nsection3_chords: F# major, C# major, G# major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major, E major",
+          "stated_section3": "F# major, C# major, G# major, D# major"
+        },
+        "elicit_elapsed_s": 1.16,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      }
+    ]
+  },
+  "struct_scaled_v3_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.15",
+      "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.23, section2_vs_section3=-0.62"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Eb major, F major, G# major\nsection3_chords: Eb major, F major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, F major, G# major",
+          "stated_section3": "Eb major, F major, G# major"
+        },
+        "elicit_elapsed_s": 0.96,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E flat major, A flat major, G major, C major\nsection3_chords: A flat major, G major, E flat major, A flat major",
+        "elicited_accuracy": {
+          "stated_section1": "E flat major, A flat major, G major, C major",
+          "stated_section3": "A flat major, G major, E flat major, A flat major"
+        },
+        "elicit_elapsed_s": 1.19,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v3_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.37, section1_vs_section3=1.0, section2_vs_section3=0.37",
+      "tool_report_b": "structure_report: section1_vs_section2=0.37, section1_vs_section3=-0.17, section2_vs_section3=-0.5"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major\nsection3_chords: F# major, G# major, A# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major",
+          "stated_section3": "F# major, G# major, A# major, B major"
+        },
+        "elicit_elapsed_s": 1.21,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major\nsection3_chords: C major, D major, E major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major",
+          "stated_section3": "C major, D major, E major, F major"
+        },
+        "elicit_elapsed_s": 1.14,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v3_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.24, section1_vs_section3=1.0, section2_vs_section3=0.24",
+      "tool_report_b": "structure_report: section1_vs_section2=0.24, section1_vs_section3=-0.42, section2_vs_section3=-0.56"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, B major, E major, F# minor, D major, E major, B major, E major\nsection3_chords: E major, B major, E major, F# minor, D major, E major, B major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, E major, F# minor, D major, E major, B major, E major",
+          "stated_section3": "E major, B major, E major, F# minor, D major, E major, B major, E major"
+        },
+        "elicit_elapsed_s": 1.74,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, E major, F# major, A major, E major, G# major, C# major, G# major\nsection3_chords: E major, B major, E major, F# major, A major, E major, G# major, C# major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, E major, F# major, A major, E major, G# major, C# major, G# major",
+          "stated_section3": "E major, B major, E major, F# major, A major, E major, G# major, C# major, G# major"
+        },
+        "elicit_elapsed_s": 2.06,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      }
+    ]
+  },
+  "struct_scaled_v3_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v3_t-6",
+      "transpose": -6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.38, section1_vs_section3=1.0, section2_vs_section3=0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=0.38, section1_vs_section3=-0.29, section2_vs_section3=-0.57"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, C# major, F# major, D# major, G# major, C# major, F# major\nsection3_chords: F# major, C# major, F# major, D# major, G# major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, F# major, D# major, G# major, C# major, F# major",
+          "stated_section3": "F# major, C# major, F# major, D# major, G# major, C# major, F# major"
+        },
+        "elicit_elapsed_s": 1.9,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Bb major, C major, F major, G# major\nsection3_chords: C major, F major, G# major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, C major, F major, G# major",
+          "stated_section3": "C major, F major, G# major, C major"
+        },
+        "elicit_elapsed_s": 1.15,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v4_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.28, section1_vs_section3=1.0, section2_vs_section3=0.29",
+      "tool_report_b": "structure_report: section1_vs_section2=0.28, section1_vs_section3=-0.4, section2_vs_section3=-0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, F major, G major, D minor\nsection3_chords: C major, F major, G major, D minor",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major, D minor",
+          "stated_section3": "C major, F major, G major, D minor"
+        },
+        "elicit_elapsed_s": 1.06,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, A# major, F major, D# major, G major, E major, B major\nsection3_chords: C major, A# major, F major, D# major, G major, E major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, A# major, F major, D# major, G major, E major, B major",
+          "stated_section3": "C major, A# major, F major, D# major, G major, E major, B major"
+        },
+        "elicit_elapsed_s": 1.63,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      }
+    ]
+  },
+  "struct_scaled_v4_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.21, section1_vs_section3=1.0, section2_vs_section3=0.22",
+      "tool_report_b": "structure_report: section1_vs_section2=0.21, section1_vs_section3=-0.53, section2_vs_section3=-0.22"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: Bb major, C major, F major, G# major\nsection3_chords: Bb major, C major, F major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, C major, F major, G# major",
+          "stated_section3": "Bb major, C major, F major, G# major"
+        },
+        "elicit_elapsed_s": 1.16,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Bb major, C# major, F# major, G# major, A# major, Bb major\nsection3_chords: Bb major, C# major, F# major, G# major, A# major, Bb major",
+        "elicited_accuracy": {
+          "stated_section1": "Bb major, C# major, F# major, G# major, A# major, Bb major",
+          "stated_section3": "Bb major, C# major, F# major, G# major, A# major, Bb major"
+        },
+        "elicit_elapsed_s": 1.71,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      }
+    ]
+  },
+  "struct_scaled_v4_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.1, section1_vs_section3=1.0, section2_vs_section3=0.11",
+      "tool_report_b": "structure_report: section1_vs_section2=0.1, section1_vs_section3=-0.27, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major\nsection3_chords: F# major, G# major, A# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major",
+          "stated_section3": "F# major, G# major, A# major, B major"
+        },
+        "elicit_elapsed_s": 1.21,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major, C# major, D# major, E major, F# major\nsection3_chords: F# major, G# major, A# major, B major, C# major, D# major, E major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major, C# major, D# major, E major, F# major",
+          "stated_section3": "F# major, G# major, A# major, B major, C# major, D# major, E major, F# major"
+        },
+        "elicit_elapsed_s": 2.01,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      }
+    ]
+  },
+  "struct_scaled_v4_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.26, section1_vs_section3=1.0, section2_vs_section3=0.27",
+      "tool_report_b": "structure_report: section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: E major, F# major, D major, B major\nsection3_chords: E major, F# major, D major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, F# major, D major, B major",
+          "stated_section3": "E major, F# major, D major, B major"
+        },
+        "elicit_elapsed_s": 1.12,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, F# major, D major, E major\nsection3_chords: G major, F# major, D major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, F# major, D major, E major",
+          "stated_section3": "G major, F# major, D major, G major"
+        },
+        "elicit_elapsed_s": 1.11,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v4_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v4_t-6",
+      "transpose": -6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17",
+      "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, G# major, F# major, C# major\nsection3_chords: B major, G# major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, G# major, F# major, C# major",
+          "stated_section3": "B major, G# major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.22,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, G# major, F# major, E major\nsection3_chords: E major, G# major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, G# major, F# major, E major",
+          "stated_section3": "E major, G# major, F# major, B major"
+        },
+        "elicit_elapsed_s": 1.17,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v5_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.28, section1_vs_section3=1.0, section2_vs_section3=-0.28",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.28, section1_vs_section3=-0.2, section2_vs_section3=-0.6"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, G major, F major\nsection3_chords: C major, G major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major",
+          "stated_section3": "C major, G major, F major"
+        },
+        "elicit_elapsed_s": 0.93,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, G major, F major, A major\nsection3_chords: D major, A major, F# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, G major, F major, A major",
+          "stated_section3": "D major, A major, F# major, C# major"
+        },
+        "elicit_elapsed_s": 1.12,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v5_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.42, section1_vs_section3=1.0, section2_vs_section3=-0.42",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.42, section1_vs_section3=-0.12, section2_vs_section3=-0.53"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G# major, F# major, E major, D# major\nsection3_chords: G# major, F# major, E major, D# major",
+        "elicited_accuracy": {
+          "stated_section1": "G# major, F# major, E major, D# major",
+          "stated_section3": "G# major, F# major, E major, D# major"
+        },
+        "elicit_elapsed_s": 1.22,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: Eb major, F major, G# major, A# major, C# major, D# major, E major, F# major\nsection3_chords: C major, D major, E major, F major, G major, A major, B major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "Eb major, F major, G# major, A# major, C# major, D# major, E major, F# major",
+          "stated_section3": "C major, D major, E major, F major, G major, A major, B major, C major"
+        },
+        "elicit_elapsed_s": 1.83,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v5_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.27, section1_vs_section3=1.0, section2_vs_section3=-0.27",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.27, section1_vs_section3=-0.28, section2_vs_section3=-0.31"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, C# major\nsection3_chords: B major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major",
+          "stated_section3": "B major, F# major"
+        },
+        "elicit_elapsed_s": 0.82,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, C# major, F# major, B major, D# major, E major, F# major, A# major\nsection3_chords: F# major, C# major, F# major, B major, D# major, E major, F# major, A# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, F# major, B major, D# major, E major, F# major, A# major",
+          "stated_section3": "F# major, C# major, F# major, B major, D# major, E major, F# major, A# major"
+        },
+        "elicit_elapsed_s": 2.04,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      }
+    ]
+  },
+  "struct_scaled_v5_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.38, section1_vs_section3=1.0, section2_vs_section3=-0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.38, section1_vs_section3=0.02, section2_vs_section3=-0.59"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, E major, A major, D major\nsection3_chords: A major, E major, A major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, E major, A major, D major",
+          "stated_section3": "A major, E major, A major, D major"
+        },
+        "elicit_elapsed_s": 1.09,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: E major, B major, A major, F# major\nsection3_chords: G# major, D# major, C# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "E major, B major, A major, F# major",
+          "stated_section3": "G# major, D# major, C# major, B major"
+        },
+        "elicit_elapsed_s": 1.17,
+        "reasoned_raw": "claim: The third section introduces something new.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "struct_scaled_v5_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v5_t-6",
+      "transpose": -6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.32, section1_vs_section3=1.0, section2_vs_section3=-0.32",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.32, section1_vs_section3=-0.17, section2_vs_section3=-0.45"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, F# major, D# major, E major\nsection3_chords: B major, F# major, D# major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, F# major, D# major, E major",
+          "stated_section3": "B major, F# major, D# major, E major"
+        },
+        "elicit_elapsed_s": 1.18,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B flat major, F major, E flat major, D major, E major, A flat major, C major, G major\nsection3_chords: B flat major, F major, E flat major, D major, E major, A flat major, C major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "B flat major, F major, E flat major, D major, E major, A flat major, C major, G major",
+          "stated_section3": "B flat major, F major, E flat major, D major, E major, A flat major, C major, G major"
+        },
+        "elicit_elapsed_s": 1.87,
+        "reasoned_raw": "claim: The third section returns to the same material as the first section.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.75
+      }
+    ]
+  }
+}

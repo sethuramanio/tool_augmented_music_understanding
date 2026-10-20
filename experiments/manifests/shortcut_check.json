@@ -1,0 +1,32 @@
+[
+  {
+    "item_id": "shortcut_t+0",
+    "transpose": 0,
+    "audio_a": "stimuli/suite_c/shortcut_check/shortcut_t+0_target_G.wav",
+    "audio_b": "stimuli/suite_c/shortcut_check/shortcut_t+0_target_Am.wav",
+    "ground_truth_a": "modulates to G major at bar 9 (pivot chord D7, V7/V) -- the tonic does not appear until bar 11, bars 9-10 are both the pivot",
+    "ground_truth_b": "modulates to A minor at bar 9 (pivot chord D7, V7/vi) -- the tonic does not appear until bar 11, bars 9-10 are both the pivot",
+    "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=D7, bar10=D7, bar11=G, bar12=C, bar13=G, bar14=D7, bar15=G, bar16=G",
+    "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=E7, bar10=E7, bar11=Am, bar12=Dm, bar13=Am, bar14=E7, bar15=Am, bar16=Am"
+  },
+  {
+    "item_id": "shortcut_t+3",
+    "transpose": 3,
+    "audio_a": "stimuli/suite_c/shortcut_check/shortcut_t+3_target_G.wav",
+    "audio_b": "stimuli/suite_c/shortcut_check/shortcut_t+3_target_Am.wav",
+    "ground_truth_a": "modulates to A# major at bar 9 (pivot chord F7, V7/V) -- the tonic does not appear until bar 11, bars 9-10 are both the pivot",
+    "ground_truth_b": "modulates to C minor at bar 9 (pivot chord F7, V7/vi) -- the tonic does not appear until bar 11, bars 9-10 are both the pivot",
+    "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#, bar5=D#, bar6=G#, bar7=A#, bar8=D#, bar9=F7, bar10=F7, bar11=A#, bar12=D#, bar13=A#, bar14=F, bar15=A#, bar16=A#",
+    "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#, bar5=D#, bar6=G#, bar7=A#, bar8=D#, bar9=G, bar10=G, bar11=Cm, bar12=Fm, bar13=Cm, bar14=G, bar15=Cm, bar16=Cm"
+  },
+  {
+    "item_id": "shortcut_t-4",
+    "transpose": -4,
+    "audio_a": "stimuli/suite_c/shortcut_check/shortcut_t-4_target_G.wav",
+    "audio_b": "stimuli/suite_c/shortcut_check/shortcut_t-4_target_Am.wav",
+    "ground_truth_a": "modulates to D# major at bar 9 (pivot chord A#7, V7/V) -- the tonic does not appear until bar 11, bars 9-10 are both the pivot",
+    "ground_truth_b": "modulates to F minor at bar 9 (pivot chord A#7, V7/vi) -- the tonic does not appear until bar 11, bars 9-10 are both the pivot",
+    "tool_report_a": "chord_report: bar1=G#, bar2=C#, bar3=G#, bar4=D#, bar5=G#, bar6=C#, bar7=D#, bar8=G#, bar9=A#7, bar10=A#7, bar11=D#, bar12=G#, bar13=D#, bar14=A#7, bar15=D#, bar16=D#",
+    "tool_report_b": "chord_report: bar1=G#, bar2=C#, bar3=G#, bar4=D#, bar5=G#, bar6=C#, bar7=D#, bar8=G#, bar9=C7, bar10=C7, bar11=Fm, bar12=A#m, bar13=Fm, bar14=C7, bar15=Fm, bar16=Fm"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "03_SS2-107-Ab_solo",
+    "question": "key",
+    "ground_truth": "Ab minor",
+    "true_key": "Ab minor",
+    "annotation": "annotation_report -- key: Ab minor | chords: 0.0s:C#:min, 0.0s:C#:min/1, 2.2s:F#:7, 2.2s:F#:7/1, 4.5s:B:maj, 4.5s:B:maj6(#11)/b5, 6.7s:E:maj, 6.7s:E:maj/1, 9.0s:A#:hdim7, 9.0s:A#:hdim7(11,*1)/4, 11.2s:D#:7, 11.2s:D#:7/1, 13.5s:G#:min, 13.5s:G#:min/1, 17.9s:C#:min, 17.9s:C#:min/1, 20.2s:F#:7, 20.2s:F#:7/1, 22.4s:B:maj, 22.4s:B:maj/1, 24.7s:E:maj, 24.7s:E:maj/1, 26.9s:A#:hdim7, 26.9s:A#:hdim7(*1)/b7",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/03_SS2-107-Ab_solo_mic.wav",
+      "raw_response": "G# minor",
+      "elapsed_s": 0.25
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: Ab minor | chords: 0.0s:C#:min, 0.0s:C#:min/1, 2.2s:F#:7, 2.2s:F#:7/1, 4.5s:B:maj, 4.5s:B:maj6(#11)/b5, 6.7s:E:maj, 6.7s:E:maj/1, 9.0s:A#:hdim7, 9.0s:A#:hdim7(11,*1)/4, 11.2s:D#:7, 11.2s:D#:7/1, 13.5s:G#:min, 13.5s:G#:min/1, 17.9s:C#:min, 17.9s:C#:min/1, 20.2s:F#:7, 20.2s:F#:7/1, 22.4s:B:maj, 22.4s:B:maj/1, 24.7s:E:maj, 24.7s:E:maj/1, 26.9s:A#:hdim7, 26.9s:A#:hdim7(*1)/b7\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/03_SS2-107-Ab_solo_mic.wav",
+      "raw_response": "G# minor",
+      "elapsed_s": 0.26
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: Ab minor | chords: 0.0s:C#:min, 0.0s:C#:min/1, 2.2s:F#:7, 2.2s:F#:7/1, 4.5s:B:maj, 4.5s:B:maj6(#11)/b5, 6.7s:E:maj, 6.7s:E:maj/1, 9.0s:A#:hdim7, 9.0s:A#:hdim7(11,*1)/4, 11.2s:D#:7, 11.2s:D#:7/1, 13.5s:G#:min, 13.5s:G#:min/1, 17.9s:C#:min, 17.9s:C#:min/1, 20.2s:F#:7, 20.2s:F#:7/1, 22.4s:B:maj, 22.4s:B:maj/1, 24.7s:E:maj, 24.7s:E:maj/1, 26.9s:A#:hdim7, 26.9s:A#:hdim7(*1)/b7\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": null,
+      "raw_response": "Ab minor",
+      "elapsed_s": 0.09
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/03_SS2-107-Ab_solo_mic.wav",
+      "raw_response": "G# minor",
+      "elapsed_s": 0.26
+    }
+  ],
+  "meta": {
+    "model": "af3",
+    "ts": "2026-09-03T11:11:30Z"
+  }
+}

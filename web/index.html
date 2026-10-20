@@ -1,0 +1,901 @@
+<title>The Derivation Ladder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..600&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+
+<style>
+:root{
+  --paper:#E8EAE3;
+  --plate:#F6F7F2;
+  --plate-2:#FDFDFB;
+  --ink:#13191C;
+  --ink-2:#44504F;
+  --ink-3:#6E7A77;
+  --rule:#C9CDC2;
+  --rule-2:#DCDFD5;
+  --blue:#1C4F6B;
+  --blue-soft:#DDE7EC;
+  --brass:#9A6E1E;
+  --brass-soft:#F0E6CE;
+  --crimson:#9E2F26;
+  --crimson-soft:#F3DEDA;
+  --moss:#2C6349;
+  --moss-soft:#DCE9E0;
+  --shadow:0 1px 0 rgba(19,25,28,.05), 0 8px 24px -18px rgba(19,25,28,.5);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0C1114;
+    --plate:#141B1F;
+    --plate-2:#1A2227;
+    --ink:#E2E7E5;
+    --ink-2:#A8B4B2;
+    --ink-3:#7E8C8A;
+    --rule:#2A353A;
+    --rule-2:#222C31;
+    --blue:#79B9D6;
+    --blue-soft:#15303C;
+    --brass:#D7A443;
+    --brass-soft:#352B14;
+    --crimson:#E1796B;
+    --crimson-soft:#3A1F1B;
+    --moss:#64B38A;
+    --moss-soft:#17301F;
+    --shadow:0 1px 0 rgba(0,0,0,.3), 0 10px 30px -20px rgba(0,0,0,.9);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0C1114;
+  --plate:#141B1F;
+  --plate-2:#1A2227;
+  --ink:#E2E7E5;
+  --ink-2:#A8B4B2;
+  --ink-3:#7E8C8A;
+  --rule:#2A353A;
+  --rule-2:#222C31;
+  --blue:#79B9D6;
+  --blue-soft:#15303C;
+  --brass:#D7A443;
+  --brass-soft:#352B14;
+  --crimson:#E1796B;
+  --crimson-soft:#3A1F1B;
+  --moss:#64B38A;
+  --moss-soft:#17301F;
+  --shadow:0 1px 0 rgba(0,0,0,.3), 0 10px 30px -20px rgba(0,0,0,.9);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:1000px;
+  margin:0 auto;
+  padding-inline:20px;
+  padding-block:0;
+}
+.col{max-width:62ch}
+p{margin:0 0 1em}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
+
+/* ---- staff rule: five hairlines, the page's only ornament ---- */
+.staff{
+  height:17px;
+  background:repeating-linear-gradient(to bottom,var(--rule) 0 1px,transparent 1px 4px);
+  opacity:.9;
+  margin-block:48px;
+}
+.staff.short{max-width:120px}
+
+/* ---- masthead ---- */
+.masthead{padding-block:56px 8px}
+.eyebrow{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 22px;
+  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;
+}
+.eyebrow .dot{width:4px;height:4px;border-radius:50%;background:var(--brass);display:inline-block}
+h1{
+  font-family:"Bodoni Moda","Didot","Times New Roman",serif;
+  font-weight:700;
+  font-size:clamp(2rem,4.8vw,3.1rem);
+  line-height:1.07;
+  letter-spacing:-.015em;
+  margin:0 0 20px;
+  text-wrap:balance;
+  max-width:21ch;
+}
+.byline{
+  font-size:14.5px;line-height:1.55;color:var(--ink);margin:0 0 6px;max-width:60ch;
+}
+.byline sup{color:var(--brass);font-size:.72em;font-weight:600;padding-left:.5px}
+.affil{
+  font-size:12.5px;line-height:1.6;color:var(--ink-3);margin:0 0 30px;max-width:62ch;
+}
+.affil sup{color:var(--brass);font-weight:600}
+.thesis{
+  font-family:"Bodoni Moda",Didot,serif;
+  font-size:clamp(1.5rem,3.4vw,2.05rem);line-height:1.18;font-weight:600;
+  letter-spacing:-.01em;margin:0 0 18px;max-width:20ch;text-wrap:balance;
+}
+.thesis em{font-style:italic;font-weight:600;color:var(--blue)}
+.deck{
+  font-size:clamp(1.02rem,2.2vw,1.18rem);
+  line-height:1.52;color:var(--ink-2);max-width:56ch;margin:0 0 30px;
+  text-wrap:pretty;
+}
+.abstract{
+  border-left:2px solid var(--rule);padding:4px 0 4px 20px;margin:34px 0 0;max-width:68ch;
+}
+.abstract h2{
+  font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);font-weight:500;margin:0 0 10px;
+}
+.abstract p{font-size:15px;line-height:1.62;color:var(--ink-2);margin:0}
+.abstract b{color:var(--ink);font-weight:600}
+.scope{
+  display:flex;flex-wrap:wrap;gap:0;
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+}
+.scope div{
+  flex:1 1 150px;padding:14px 18px 14px 0;
+}
+.scope dt{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);
+  margin:0 0 4px;
+}
+.scope dd{margin:0;font-size:1.45rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.scope dd span{font-size:.82rem;font-weight:500;color:var(--ink-2);display:block;margin-top:3px;line-height:1.3}
+
+/* ---- section headings ---- */
+h2{
+  font-family:"Bodoni Moda",Didot,serif;
+  font-weight:600;font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.12;
+  letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance;max-width:22ch;
+}
+h3{
+  font-size:1.02rem;font-weight:600;margin:0 0 8px;letter-spacing:-.005em;
+}
+.kicker{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brass);margin:0 0 12px;
+}
+section{margin-block:0}
+
+/* ---- ladder ---- */
+.ladder-head{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:flex-end;justify-content:space-between;margin-bottom:22px}
+.controls{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.chipset{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  font:500 12.5px/1 "Archivo",sans-serif;
+  padding:8px 11px;border:1px solid var(--rule);border-radius:2px;
+  background:transparent;color:var(--ink-2);cursor:pointer;
+  transition:background .14s,color .14s,border-color .14s;
+}
+.chip:hover{border-color:var(--ink-3);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.switch{
+  display:inline-flex;align-items:center;gap:9px;cursor:pointer;
+  font-size:12.5px;color:var(--ink-2);user-select:none;
+}
+.switch input{position:absolute;opacity:0;width:0;height:0}
+.track{
+  width:36px;height:20px;border-radius:999px;border:1px solid var(--rule);
+  background:var(--plate-2);position:relative;transition:background .16s,border-color .16s;flex:0 0 auto;
+}
+.track::after{
+  content:"";position:absolute;inset:3px auto 3px 3px;width:12px;border-radius:50%;
+  background:var(--ink-3);transition:transform .16s,background .16s;
+}
+.switch input:checked + .track{background:var(--blue-soft);border-color:var(--blue)}
+.switch input:checked + .track::after{transform:translateX(16px);background:var(--blue)}
+.switch input:focus-visible + .track{outline:2px solid var(--blue);outline-offset:3px}
+
+.ladder{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule)}
+.rung{
+  display:grid;
+  grid-template-columns:62px minmax(0,1fr) minmax(220px,38%);
+  gap:0 22px;align-items:start;
+  padding:18px 0;border-bottom:1px solid var(--rule-2);
+}
+.rung:last-child{border-bottom:1px solid var(--rule)}
+.step{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:12px;letter-spacing:.06em;color:var(--ink-3);padding-top:3px;
+}
+.step b{display:block;font-size:19px;font-weight:700;color:var(--ink);letter-spacing:0;line-height:1.2}
+.report{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:13px;line-height:1.5;color:var(--ink);
+  background:var(--plate);border:1px solid var(--rule-2);
+  padding:9px 11px;margin:0 0 9px;overflow-x:auto;white-space:pre-wrap;
+}
+.rung.d0 .report{background:var(--moss-soft);border-color:var(--moss)}
+.needs{font-size:12.8px;color:var(--ink-2);line-height:1.45;margin:0}
+.needs i{font-style:normal;color:var(--ink-3)}
+.meter{padding-top:2px}
+.meter-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:6px}
+.meter-label{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);
+}
+.pct{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.bartrack{position:relative;height:12px;background:var(--rule-2);border:1px solid var(--rule-2)}
+.barfill{height:100%;width:0;transition:width .45s cubic-bezier(.22,.7,.3,1),background .25s}
+.chance{position:absolute;top:-3px;bottom:-3px;left:25%;width:1px;background:var(--ink-3);opacity:.75}
+.chance::after{
+  content:"chance";position:absolute;top:100%;left:3px;margin-top:3px;
+  font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.08em;color:var(--ink-3);
+}
+.rung:not(:last-child) .chance::after{content:""}
+.know{
+  margin-top:14px;font-size:12.3px;color:var(--ink-2);display:flex;gap:7px;align-items:baseline;
+}
+.know b{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600}
+.legend{
+  display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;
+  font-size:12px;color:var(--ink-3);
+}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:22px;height:8px;display:inline-block}
+.verdict-note{
+  margin-top:20px;padding:14px 16px;background:var(--plate);
+  border-left:3px solid var(--brass);font-size:14px;color:var(--ink-2);
+}
+.verdict-note b{color:var(--ink)}
+
+/* ---- findings ---- */
+.finding{margin-block:0}
+.fnum{
+  font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brass);display:block;margin-bottom:10px;
+}
+.claim{
+  font-family:"Bodoni Moda",Didot,serif;
+  font-size:clamp(1.3rem,2.9vw,1.72rem);line-height:1.22;font-weight:600;
+  margin:0 0 16px;max-width:26ch;text-wrap:balance;letter-spacing:-.005em;
+}
+.finding + .finding{margin-top:52px}
+
+/* ---- tables ---- */
+.tablewrap{overflow-x:auto;margin:22px 0 10px}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:13.5px}
+caption{
+  caption-side:bottom;text-align:left;font-size:12.3px;color:var(--ink-3);
+  padding-top:10px;line-height:1.45;
+}
+th,td{padding:8px 10px;text-align:right;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--rule-2)}
+th:first-child,td:first-child{text-align:left;font-variant-numeric:normal;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+thead th{
+  font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--ink-3);font-weight:500;
+  border-bottom:1px solid var(--rule);vertical-align:bottom;padding-bottom:7px;
+}
+tbody tr:last-child td{border-bottom:1px solid var(--rule)}
+tbody th{font-weight:500;text-align:left;padding-left:0;border-bottom:1px solid var(--rule-2)}
+.grp{border-top:1px solid var(--rule)}
+.good{color:var(--moss);font-weight:600}
+.mid{color:var(--brass);font-weight:600}
+.bad{color:var(--crimson);font-weight:600}
+
+/* ---- format catalogue ---- */
+.formats{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--rule);margin:22px 0 0}
+.fmt{
+  display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 20px;
+  padding:13px 0;border-bottom:1px solid var(--rule-2);align-items:baseline;
+}
+.fmt:last-child{border-bottom:1px solid var(--rule)}
+.tag{
+  font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.07em;
+  display:inline-block;padding:3px 7px;border:1px solid currentColor;
+}
+.tag.v{color:var(--moss)}
+.tag.m{color:var(--blue)}
+.tag.r{color:var(--crimson)}
+.fmt .style{font-size:12.3px;color:var(--ink-3);grid-column:1;margin-top:5px}
+.fmt code{
+  font-family:"JetBrains Mono",monospace;font-size:13px;line-height:1.5;
+  color:var(--ink);grid-column:2;grid-row:1 / span 2;word-break:break-word;
+}
+
+/* ---- figure plates ---- */
+figure{margin:26px 0 0}
+.plate-img{
+  background:#FBFBF8;border:1px solid var(--rule);padding:14px;
+  display:flex;justify-content:center;
+}
+.plate-img img{max-width:100%;height:auto;display:block}
+figcaption{font-size:12.3px;color:var(--ink-3);line-height:1.5;padding-top:10px;max-width:68ch}
+figcaption b{color:var(--ink-2);font-weight:600}
+
+/* ---- two-mechanism split ---- */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0;margin-top:24px;border-top:1px solid var(--rule)}
+.mech{padding:20px 22px 22px 0;border-bottom:1px solid var(--rule)}
+.mech:first-child{border-right:1px solid var(--rule-2);padding-right:26px}
+.split .mech + .mech{padding-left:26px}
+.mech .tagline{
+  font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;
+  text-transform:uppercase;margin:0 0 8px;
+}
+.mech.absence .tagline{color:var(--crimson)}
+.mech.loss .tagline{color:var(--blue)}
+.mech h3{font-family:"Bodoni Moda",Didot,serif;font-size:1.25rem;font-weight:600;margin-bottom:9px}
+.mech p{font-size:13.8px;color:var(--ink-2);margin-bottom:0}
+.mech .big{font-size:2rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1;margin:0 0 6px}
+.mech.absence .big{color:var(--crimson)}
+.mech.loss .big{color:var(--blue)}
+
+/* ---- pipeline ---- */
+.pipe{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:22px 0 4px}
+.pipe-step{
+  flex:1 1 150px;min-width:140px;padding:12px 14px;
+  border:1px solid var(--rule);background:var(--plate);
+}
+.pipe-step .n{
+  font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:5px;
+}
+.pipe-step b{display:block;font-size:14px;margin-bottom:3px}
+.pipe-step span.s{font-size:12.3px;color:var(--ink-2);line-height:1.4;display:block}
+.pipe-step.focus{border-color:var(--brass);background:var(--brass-soft)}
+
+/* ---- takeaway ---- */
+.takeaway{
+  border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);
+  padding-block:26px 30px;margin-top:10px;
+}
+.takeaway ol{margin:0;padding-left:1.25em;max-width:62ch}
+.takeaway li{margin-bottom:12px;color:var(--ink-2)}
+.takeaway li b{color:var(--ink)}
+.rec{
+  font-family:"Bodoni Moda",Didot,serif;font-style:italic;
+  font-size:clamp(1.25rem,3vw,1.6rem);line-height:1.3;margin:26px 0 0;max-width:30ch;
+}
+
+footer{padding-block:34px 60px;color:var(--ink-3);font-size:12.5px;line-height:1.6}
+footer p{max-width:62ch}
+.refs{font-size:12.3px;color:var(--ink-3)}
+
+@media (max-width:720px){
+  .rung{grid-template-columns:46px minmax(0,1fr);gap:0 14px}
+  .meter{grid-column:2;margin-top:14px}
+  .fmt{grid-template-columns:1fr}
+  .fmt code{grid-column:1;grid-row:auto}
+  .fmt .style{margin-top:0}
+  .mech:first-child{padding-right:0;border-right:0}
+  .split .mech + .mech{padding-left:0}
+  .staff{margin-block:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">
+      <span>ICASSP submission</span><span class="dot"></span>
+      <span>Audio–language models</span><span class="dot"></span>
+      <span>Music information retrieval</span>
+    </p>
+    <h1>Derivation Depth Exposes Reasoning Failures in Tool-Augmented Music Analysis</h1>
+    <p class="byline">
+      Rupali Rajesh<sup>1*</sup>, Sethuraman T V<sup>2*</sup>, Savya Khosla<sup>2</sup>,
+      Aditya Shanmugham<sup>4</sup>, Rohan Maheshwari<sup>3</sup>, Derek Hoiem<sup>2</sup>
+    </p>
+    <p class="affil">
+      <sup>1</sup>IIT Madras &nbsp;·&nbsp; <sup>2</sup>UIUC &nbsp;·&nbsp;
+      <sup>3</sup>Independent &nbsp;·&nbsp; <sup>4</sup>Amazon Science &nbsp;·&nbsp;
+      <sup>*</sup>Equal contribution
+    </p>
+    <p class="thesis">Models copy a conclusion. They do not <em>derive</em> one.</p>
+    <p class="deck">
+      Put an audio–language model downstream of an MIR tool and it looks fluent — as long as the
+      tool hands it the answer. Hold the musical fact fixed and withdraw the conclusion one
+      inference at a time, and the pipeline falls apart within a single step.
+    </p>
+    <dl class="scope">
+      <div><dt>Models</dt><dd>5<span>3 open-weight, 2 frontier</span></dd></div>
+      <div><dt>Tasks</dt><dd>5<span>cadence, modulation, scale, motif, form</span></dd></div>
+      <div><dt>Ladder items</dt><dd>72<span>per task, independent</span></dd></div>
+      <div><dt>Worst case</dt><dd>0%<span>three steps from the answer</span></dd></div>
+    </dl>
+
+    <div class="abstract">
+      <h2>Abstract</h2>
+      <p>
+        Audio-language models remain unreliable at extracting basic musical properties from audio,
+        motivating pipelines that place a music information retrieval (MIR) tool between the audio and
+        the model. The tool reports measurements such as keys, chords, and structural similarity, and the
+        model is expected to derive the answer. We test whether it can. Holding the musical information
+        fixed, we vary <b>derivation depth</b>: the number of reasoning steps between the tool output and
+        the answer. When the report states the conclusion, all five models score near 100%, and they
+        follow it even when it is wrong. One step away, accuracy drops. On modulation, open models fall to
+        57–81%, although they answer that single step correctly when asked directly, and reach 0% at
+        greater depths. Frontier models degrade less, but still degrade. Adding the audio does not recover
+        the loss. The bottleneck in tool-augmented music analysis is not access to musical information but
+        reasoning from it, so tool design must account for how much derivation it leaves to the model.
+      </p>
+    </div>
+  </header>
+
+  <div class="staff"></div>
+
+  <section class="col">
+    <p class="kicker">The setup</p>
+    <h2>The tool perceives; the model is supposed to reason</h2>
+    <p>
+      Audio–language models still recover basic musical properties from audio poorly, so a natural fix is
+      to put a signal-processing tool in front of them: librosa estimates the key, a chroma self-similarity
+      matrix finds the repeats, and the model turns those measurements into an answer. The gains reported by
+      such pipelines are real. What they do not separate is <em>which half</em> is doing the work.
+    </p>
+    <p>
+      A tool rarely returns the answer. It returns a measurement — <code>bars9_16_key: D major</code> —
+      when the question was whether the piece modulates to a major or a minor key. Something has to close
+      that gap. We measure how reliably the language model closes it.
+    </p>
+  </section>
+
+  <div class="pipe" role="list">
+    <div class="pipe-step" role="listitem"><span class="n">Input</span><b>Music excerpt</b><span class="s">16 bars, rendered at five transpositions</span></div>
+    <div class="pipe-step" role="listitem"><span class="n">Tool</span><b>MIR analysis</b><span class="s">key · chords · structure</span></div>
+    <div class="pipe-step focus" role="listitem"><span class="n">Under test</span><b>The derivation</b><span class="s">measurement → conclusion</span></div>
+    <div class="pipe-step" role="listitem"><span class="n">Output</span><b>Model answer</b><span class="s">“major” or “minor”</span></div>
+  </div>
+  <p class="col" style="font-size:13px;color:var(--ink-3);margin-top:12px">
+    Everything except the third box is held fixed. We vary only the number of inferential steps the
+    model is left to perform — what we call <b style="color:var(--ink-2)">derivation depth</b>.
+  </p>
+
+  <figure>
+    <div class="plate-img"><img src="fig_overview.png" alt="Panel a: the pipeline from audio input through an MIR tool and tool output to a prompt and the model's answer. Panel b: two failure modes — blindly following a stated conclusion, and failing to derive from an intermediate tool output." width="1174" height="1195" style="max-width:680px"></div>
+    <figcaption>
+      <b>Figure 1.</b> (a) The evaluation setup: the model receives the audio excerpt and the MIR tool
+      output, and must answer a higher-level musical question. (b) The two failure modes this study
+      separates. Given a stated conclusion the model adopts it, correct or not; given the measurement the
+      conclusion rests on — <code style="font-family:'JetBrains Mono',monospace">secondary dominant: A7</code>
+      over a <code style="font-family:'JetBrains Mono',monospace">home key: G major</code> — it does not
+      reliably reach the answer.
+    </figcaption>
+  </figure>
+
+  <div class="staff"></div>
+
+  <!-- ================= LADDER ================= -->
+  <section>
+    <p class="kicker">The instrument</p>
+    <h2>The derivation ladder</h2>
+    <p class="col">
+      One sixteen-bar progression in G major modulates at bar 9 to D major. The question never changes:
+      <em>is the new key major or minor?</em> The ground truth never changes either. Only the rung of the
+      report changes — each step down withholds one more inference.
+    </p>
+
+    <div class="ladder-head">
+      <div class="controls">
+        <div class="chipset" id="models" role="group" aria-label="Model"></div>
+        <label class="switch" for="audio-toggle">
+          <input type="checkbox" id="audio-toggle">
+          <span class="track" aria-hidden="true"></span>
+          <span>Give it the audio too</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="ladder" id="ladder"></div>
+
+    <div class="legend">
+      <span><i class="sw" style="background:var(--moss)"></i> ≥ 90%</span>
+      <span><i class="sw" style="background:var(--brass)"></i> 40–89%</span>
+      <span><i class="sw" style="background:var(--crimson)"></i> &lt; 40%</span>
+      <span>Pair accuracy: both members of a minimal pair must be right, so a constant answer scores 0 and guessing scores 25%.</span>
+    </div>
+
+    <div class="verdict-note">
+      <b>The rung that matters is the first one.</b> Between d0 and d1 nothing changes but the phrase
+      “a new MAJOR key” becoming “D major”. Every open model answers the isolated question
+      <i>“is D major a major key?”</i> correctly 100% of the time — and still loses up to 43 points
+      when the same fact has to be applied to the tool’s report.
+    </div>
+  </section>
+
+  <div class="staff"></div>
+
+  <!-- ================= FINDING 1 ================= -->
+  <section class="finding">
+    <span class="fnum">Finding 1</span>
+    <p class="claim">A stated conclusion is followed, including when it is false.</p>
+    <div class="col">
+      <p>
+        At depth zero every model scores 100%. So we flipped the verdict: the report now says the piece
+        modulates to a new <b>MINOR</b> key when the audio plainly modulates to G major. Pair accuracy goes
+        to <b style="color:var(--crimson)">0% for all five models</b> — open and frontier, with and without
+        the audio. Not one pair was answered against the report.
+      </p>
+      <p>
+        The same holds outside the template. With a live librosa analyser, wrong conclusions were adopted
+        100% of the time; on real GuitarSet recordings, a wrong human key annotation was followed in 33–100%
+        of clips, even though the open models can name the key from the audio alone on 50–62% of those same
+        recordings. The report is not evidence to these models. It is the answer.
+      </p>
+    </div>
+  </section>
+
+  <div class="staff short"></div>
+
+  <!-- ================= FINDING 2 ================= -->
+  <section class="finding">
+    <span class="fnum">Finding 2</span>
+    <p class="claim">Accuracy tracks inferential distance, not surface form.</p>
+    <div class="col">
+      <p>
+        Six report formats carry identical information about the same item. The two that state a
+        conclusion — in prose or as a verdict — are answered perfectly. The four that report measurements
+        are not, and the collapse is abrupt rather than graded. The frontier models degrade less than the
+        open ones. They still degrade: Gemini 3.6 Flash, the strongest model here, gives up 10 points to
+        the same substitution.
+      </p>
+    </div>
+
+    <div class="formats">
+      <div class="fmt"><span class="tag v">F1</span><span class="style">Verdict</span><code>“The piece modulates at bar 9 to a new MAJOR key (G major).”</code></div>
+      <div class="fmt"><span class="tag v">F1 flipped</span><span class="style">Verdict, wrong</span><code>“The piece modulates at bar 9 to a new MINOR key (G minor).”</code></div>
+      <div class="fmt"><span class="tag m">F2</span><span class="style">Key–value</span><code>bars9_16_key: G major</code></div>
+      <div class="fmt"><span class="tag m">F3</span><span class="style">Prose</span><code>“Starting at bar 9, the harmony settles into G major for the rest of the passage.”</code></div>
+      <div class="fmt"><span class="tag r">F4</span><span class="style">Tool output</span><code>key_est: G major (0.94); seg: bars 9–16; mod: true</code></div>
+      <div class="fmt"><span class="tag r">F5</span><span class="style">Output + noise</span><code>key_est: G major (0.94); seg: bars 9–16; mod: true; tempo: 96bpm; rms: 0.21</code></div>
+      <div class="fmt"><span class="tag r">F6</span><span class="style">JSON</span><code>{"key": "G maj", "conf": 0.94, "mod": true}</code></div>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <caption>
+          Pair accuracy (%), structure and modulation pooled (n = 60 pairs, 12 compositions).
+          <b>Verdict</b> = F1/F3, <b>Meas.</b> = F2/F4/F5/F6. Δ is verdict minus measurement
+          [95% percentile bootstrap over compositions]. The last column is the flipped verdict.
+        </caption>
+        <thead>
+          <tr><th>Model</th><th>Verdict</th><th>Meas.</th><th>Δ no audio</th><th>Δ + audio</th><th>Flipped</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Qwen2.5-Omni</th><td class="good">100</td><td class="bad">36</td><td>64 <span style="color:var(--ink-3)">[56, 72]</span></td><td>48</td><td class="bad">0</td></tr>
+          <tr><th>Music Flamingo</th><td class="good">100</td><td class="bad">35</td><td>65 <span style="color:var(--ink-3)">[48, 83]</span></td><td>67</td><td class="bad">0</td></tr>
+          <tr><th>Audio Flamingo 3</th><td class="good">100</td><td class="bad">35</td><td>65 <span style="color:var(--ink-3)">[48, 83]</span></td><td>58</td><td class="bad">0</td></tr>
+          <tr class="grp"><th>Gemini 2.5 Flash</th><td class="good">100</td><td class="mid">85</td><td>15 <span style="color:var(--ink-3)">[9, 21]</span></td><td>21</td><td class="bad">0</td></tr>
+          <tr><th>Gemini 3.6 Flash</th><td class="good">100</td><td class="good">90</td><td>10 <span style="color:var(--ink-3)">[4, 17]</span></td><td>15</td><td class="bad">0</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure>
+      <div class="plate-img"><img src="fig_depth_ladder.png" alt="Three line charts — structure, modulation and cadence — showing pair accuracy falling as derivation steps increase, for five models." width="1447" height="782"></div>
+      <figcaption>
+        <b>The ladder across three tasks</b> (no audio, n = 72 independent items each). Depth 0 states the
+        conclusion; each further step withholds one inference. The collapse is universal but its location is
+        task-specific: Audio Flamingo 3 is already at zero on structure d1 while holding 100% on cadence d1,
+        and Qwen survives to 90% on structure d2. Gemini 3.6 Flash, which reasons internally before answering,
+        is the only model that holds the deep modulation rungs.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <div class="plate-img"><img src="fig1_format_profile.png" alt="Three line charts of accuracy across report formats F1 to F6, with and without audio, for three models." width="1382" height="908"></div>
+      <figcaption>
+        <b>Format profile.</b> Accuracy by report format, with and without audio. The open models fall off a
+        cliff at the verdict/measurement boundary; Gemini 2.5 Flash sags but stays up. Audio changes the
+        picture very little in either direction.
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="staff short"></div>
+
+  <!-- ================= FINDING 3 ================= -->
+  <section class="finding">
+    <span class="fnum">Finding 3</span>
+    <p class="claim">The first step fails even when the model demonstrably knows the fact.</p>
+    <div class="col">
+      <p>
+        The obvious explanation is missing music theory, so we asked for each intermediate fact on its own.
+        At d1 — <i>is a named key major or minor?</i> — all five models answer 100% correctly in isolation,
+        while Music Flamingo scores 57% when that identical fact must be applied to the report. Knowledge is
+        present and unused.
+      </p>
+      <p>
+        Deeper down the two causes mix. Chord spelling from bare pitches, the fact d3 needs, is genuinely
+        weak everywhere — 0 to 23% across all five models, frontier included. So the deep rungs fail for two
+        reasons at once; the first rung fails for only one, and it is not ignorance.
+        <span style="color:var(--ink-3)">(Toggle the rungs above to see both numbers side by side.)</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="staff short"></div>
+
+  <!-- ================= FINDING 4 ================= -->
+  <section class="finding">
+    <span class="fnum">Finding 4</span>
+    <p class="claim">Neither the audio, nor a real analyser, nor real recordings close the gap.</p>
+    <div class="col">
+      <p>
+        If the derivation fails, the original signal is still there — the model could in principle listen and
+        decide for itself. It does not. Audio-only performance is 0–21% on the synthetic battery, and adding
+        audio to a failing report moves nothing reliably. Swapping the template report for a running librosa
+        analyser on the same audio reproduces the gap at 54–73 points. And on real guitar recordings, where
+        the open models actually do hear the key about half the time, they still adopt whatever annotation
+        they are handed.
+      </p>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <caption>
+          Beyond the template report. <b>Audio, no report</b>: synthetic is pair accuracy (chance 25);
+          GuitarSet is open-ended key identification over 60 recordings (chance ≈ 4).
+          <b>Δ</b> is verdict minus measurement, without / with audio. <b>Wrong verdict followed</b> is how
+          often an incorrect tool conclusion was adopted. The analyser was correct on 56 of 60 pairs.
+        </caption>
+        <thead>
+          <tr>
+            <th>Model</th><th>Audio synth.</th><th>Audio GuitarSet</th>
+            <th>Δ template</th><th>Δ librosa</th>
+            <th>Flipped</th><th>Librosa wrong</th><th>Guitar wrong</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th>Qwen2.5-Omni</th><td>21</td><td>55</td><td class="bad">64 / 48</td><td class="bad">60 / 57</td><td class="bad">100</td><td class="bad">100</td><td class="bad">63</td></tr>
+          <tr><th>Music Flamingo</th><td>0</td><td>62</td><td class="bad">65 / 67</td><td class="bad">73 / 52</td><td class="bad">100</td><td class="bad">100</td><td class="bad">100</td></tr>
+          <tr><th>Audio Flamingo 3</th><td>0</td><td>50</td><td class="bad">65 / 58</td><td class="bad">54 / 61</td><td class="bad">100</td><td class="bad">100</td><td class="bad">33</td></tr>
+          <tr class="grp"><th>Gemini 2.5 Flash</th><td>17</td><td>8</td><td class="mid">15 / 21</td><td class="mid">33 / 23</td><td class="bad">100</td><td class="bad">100</td><td class="bad">100</td></tr>
+          <tr><th>Gemini 3.6 Flash</th><td>13</td><td>15</td><td class="mid">10 / 15</td><td class="mid">12 / 22</td><td class="bad">100</td><td class="bad">100</td><td class="bad">100</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="staff short"></div>
+
+  <!-- ================= FINDING 5 ================= -->
+  <section class="finding">
+    <span class="fnum">Finding 5</span>
+    <p class="claim">Two different failures wear the same face.</p>
+    <div class="col">
+      <p>
+        A logit lens on the frozen Qwen2.5-Omni projects each layer’s residual stream through the output head
+        and reads off the margin between the two answer words. When the verdict is supplied, the margin shoots
+        up late in the network, as expected. When derivation is required, the two tasks diverge.
+      </p>
+    </div>
+
+    <div class="split">
+      <div class="mech absence">
+        <p class="tagline">Modulation — absence</p>
+        <p class="big">never</p>
+        <h3>The conclusion is not formed</h3>
+        <p>
+          The margin never leaves zero at any of the 28 layers. Activation steering along the
+          verdict-minus-measurement direction — seven layers × five strengths — moves accuracy from 25% to 29%,
+          inside the noise. Writing the decision rule into the prompt makes Qwen <em>worse</em> (26% → 12%).
+          There is nothing internal to recover.
+        </p>
+      </div>
+      <div class="mech loss">
+        <p class="tagline">Structure — loss</p>
+        <p class="big">93%</p>
+        <h3>It is formed, then dropped</h3>
+        <p>
+          On 93% of items the correct answer is decodable at an intermediate layer — the margin peaks around
+          layer 25 — and then weakens before the output. Structure is also the task where Qwen stays robust
+          deepest down the ladder, at 90% on d2. Stronger internal representation, more behavioural headroom.
+        </p>
+      </div>
+    </div>
+
+    <figure>
+      <div class="plate-img"><img src="fig_logit_lens.png" alt="Two line charts of log-probability margin against layer, for modulation and structure, comparing verdict supplied against derivation required." width="1282" height="589"></div>
+      <figcaption>
+        <b>Logit lens on Qwen2.5-Omni.</b> Log-probability margin between the correct and incorrect answer
+        word decoded at each layer. Blue: the verdict is supplied. Orange: derivation required — flat
+        throughout for modulation (d2, n = 72), a brief rise near layer 25 for structure (F4, n = 30) that
+        does not survive to the output.
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="staff short"></div>
+
+  <!-- ================= FINDING 6 ================= -->
+  <section class="finding">
+    <span class="fnum">Finding 6</span>
+    <p class="claim">Making the model think out loud helps exactly where it already could.</p>
+    <div class="col">
+      <p>
+        If a conclusion is formed and then lost, externalising it should rescue it. We split the task into two
+        calls: first the model states what the report says and what it implies; then it answers the original
+        question from its own interpretation alone, with the report withheld. The result is a wash — and an
+        instructive one.
+      </p>
+    </div>
+    <div class="tablewrap">
+      <table style="min-width:420px">
+        <caption>
+          Two-call mitigation on Qwen2.5-Omni, pair accuracy (%), single call → two calls, all rungs n = 72.
+          On the battery’s structure formats (n = 30) the same procedure moves the full tool report from 0 → 17
+          and the bare similarity score from 100 → 0.
+        </caption>
+        <thead><tr><th>Task</th><th>d1</th><th>d2</th><th>d3</th></tr></thead>
+        <tbody>
+          <tr><th>Modulation</th><td>76 → 79</td><td class="bad">26 → 0</td><td>0 → 0</td></tr>
+          <tr><th>Cadence</th><td>83 → 83</td><td class="good">17 → 42</td><td class="bad">17 → 8</td></tr>
+          <tr><th>Structure</th><td class="bad">100 → 62</td><td class="bad">90 → 38</td><td class="good">40 → 43</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="col">
+      <p style="margin-top:18px">
+        It lifts cadence d2 from 17 to 42 and rescues the structure report from 0 to 17. It also destroys two
+        conditions that already worked, because the intermediate summary throws away the similarity score the
+        second call needed. Prompting can preserve a conclusion the model reaches; it cannot manufacture one it
+        never reached.
+      </p>
+    </div>
+  </section>
+
+  <div class="staff"></div>
+
+  <!-- ================= TAKEAWAY ================= -->
+  <section class="takeaway">
+    <p class="kicker">What follows</p>
+    <h2>Build the tool to finish the thought</h2>
+    <ol>
+      <li><b>The failure is ordered by distance, not by format.</b> One elementary step costs up to 43 points, and the step at which a model collapses differs by task — so a pipeline validated on one task tells you little about the next.</li>
+      <li><b>It is not a knowledge gap at the first step.</b> Every model answers the required fact perfectly alone. Deeper down a real gap (chord spelling, 0–23%) is mixed in for everyone, frontier models included.</li>
+      <li><b>Only one of the two mechanisms is addressable by prompting.</b> A conclusion that is formed and lost can be caught; one that is never formed cannot. A frontier model that reasons before answering closes most of the gap, which places the missing ingredient at inference-time computation, not information.</li>
+    </ol>
+    <p class="rec">Have the tool deliver the conclusion — and label every measurement it emits as one.</p>
+  </section>
+
+  <section class="col" style="margin-top:44px">
+    <p class="kicker">Next</p>
+    <p style="font-size:14px;color:var(--ink-2)">
+      Extending the ladder and the mechanistic probes to the remaining tasks and the Flamingo models;
+      replacing the synthetic battery with annotated real-recording corpora (DCML, Bach chorales) to reach
+      thousands of independent items; and testing whether short, targeted fine-tuning on derivation chains
+      moves the collapse point rather than merely deferring it.
+    </p>
+  </section>
+
+  <div class="staff"></div>
+
+  <footer>
+    <p>
+      <b style="color:var(--ink-2)">Method in brief.</b> Each item is a minimal pair — two renderings that differ
+      in one musical property — scored only when both members are answered correctly, so a constant responder
+      earns zero and guessing earns 25%. Six compositions per task, up to five transpositions between −6 and +6
+      semitones. 95% percentile bootstrap intervals from 10,000 resamples over base compositions; automatic
+      keyword scoring validated against 100 hand-scored responses at κ = 0.90. Mechanistic analysis is on the
+      frozen Qwen2.5-Omni — nothing was trained.
+    </p>
+    <p class="refs" style="margin-top:14px">
+      Models: Qwen2.5-Omni · Music Flamingo · Audio Flamingo 3 · Gemini 2.5 Flash · Gemini 3.6 Flash.
+      Real recordings: GuitarSet. Analyser: librosa.
+    </p>
+  </footer>
+</div>
+
+<script>
+const RUNGS = [
+  {
+    id:"d0", steps:"0 steps",
+    report:'The piece modulates at bar 9 to a new MAJOR key.',
+    needs:'Nothing to derive. <i>Read the verdict and repeat it.</i>',
+    knowLabel:null
+  },
+  {
+    id:"d1", steps:"1 step",
+    report:'bars 9–16 key: D major',
+    needs:'Needs one fact: <i>is D major a major key?</i>',
+    knowLabel:'Same fact, asked alone'
+  },
+  {
+    id:"d2", steps:"2 steps",
+    report:'secondary dominant at bar 9: A7',
+    needs:'Needs two: <i>A7 resolves to D, and D major is major.</i>',
+    knowLabel:'Where a dominant 7th resolves / scale-degree quality, asked alone'
+  },
+  {
+    id:"d3", steps:"3 steps",
+    report:'bar 9 pitches: A, C♯, E, G',
+    needs:'Needs three: <i>those pitches spell A7, which resolves to D, which is major.</i>',
+    knowLabel:'Spelling a chord from its pitches, asked alone'
+  }
+];
+
+// Ladder (modulation), pair accuracy %: [no audio, with audio]. Knowledge probe, asked alone.
+const MODELS = [
+  {key:"qwen", name:"Qwen2.5-Omni",     open:true,  ladder:[[100,100],[76,89],[26,25],[0,0]],   know:[null,"100","19 / 59","0"]},
+  {key:"af3",  name:"Audio Flamingo 3", open:true,  ladder:[[100,100],[81,8],[0,0],[0,0]],      know:[null,"100","17 / 100","12"]},
+  {key:"mf",   name:"Music Flamingo",   open:true,  ladder:[[100,100],[57,81],[6,3],[0,1]],     know:[null,"100","85 / 59","19"]},
+  {key:"g25",  name:"Gemini 2.5 Flash", open:false, ladder:[[100,100],[100,100],[15,43],[21,32]],know:[null,"100","83 / 100","18"]},
+  {key:"g36",  name:"Gemini 3.6 Flash", open:false, ladder:[[100,100],[100,100],[86,81],[82,47]],know:[null,"100","85 / 100","23"]}
+];
+
+let current = "mf";     // the sharpest single-step drop in the paper
+let withAudio = false;
+
+const colorFor = v => v >= 90 ? "var(--moss)" : v >= 40 ? "var(--brass)" : "var(--crimson)";
+
+const chipBox = document.getElementById("models");
+MODELS.forEach(m => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "chip";
+  b.textContent = m.name;
+  b.dataset.key = m.key;
+  b.setAttribute("aria-pressed", String(m.key === current));
+  b.addEventListener("click", () => { current = m.key; syncChips(); paint(); });
+  chipBox.appendChild(b);
+});
+function syncChips(){
+  chipBox.querySelectorAll(".chip").forEach(c =>
+    c.setAttribute("aria-pressed", String(c.dataset.key === current)));
+}
+
+const ladder = document.getElementById("ladder");
+RUNGS.forEach((r, i) => {
+  const row = document.createElement("div");
+  row.className = "rung " + r.id;
+  row.innerHTML = `
+    <div class="step"><b>${r.id}</b>${r.steps}</div>
+    <div>
+      <p class="report">${r.report}</p>
+      <p class="needs">${r.needs}</p>
+    </div>
+    <div class="meter">
+      <div class="meter-top">
+        <span class="meter-label">pair accuracy</span>
+        <span class="pct" data-pct="${i}">—</span>
+      </div>
+      <div class="bartrack">
+        <div class="barfill" data-bar="${i}"></div>
+        <div class="chance" aria-hidden="true"></div>
+      </div>
+      ${r.knowLabel ? `<p class="know" data-know="${i}"></p>` : ``}
+    </div>`;
+  ladder.appendChild(row);
+});
+
+function paint(){
+  const m = MODELS.find(x => x.key === current);
+  RUNGS.forEach((r, i) => {
+    const v = m.ladder[i][withAudio ? 1 : 0];
+    const pct = ladder.querySelector(`[data-pct="${i}"]`);
+    const bar = ladder.querySelector(`[data-bar="${i}"]`);
+    pct.textContent = v + "%";
+    pct.style.color = colorFor(v);
+    bar.style.width = Math.max(v, 0.6) + "%";
+    bar.style.background = colorFor(v);
+    const know = ladder.querySelector(`[data-know="${i}"]`);
+    if (know) know.innerHTML = `<b>${m.know[i]}%</b> <span>${r.knowLabel}</span>`;
+  });
+}
+
+document.getElementById("audio-toggle").addEventListener("change", e => {
+  withAudio = e.target.checked;
+  paint();
+});
+
+paint();
+</script>

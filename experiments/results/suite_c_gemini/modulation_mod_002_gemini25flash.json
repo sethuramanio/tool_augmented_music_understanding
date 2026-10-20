@@ -1,0 +1,25 @@
+{
+  "item": {
+    "item_id": "mod_002",
+    "transpose": 2,
+    "audio_a": "stimuli/suite_c/modulation/mod_002_target_G.wav",
+    "audio_b": "stimuli/suite_c/modulation/mod_002_target_Am.wav",
+    "ground_truth_a": "modulates from D major to A major at bar 9 (pivot chord E7, V7/V)",
+    "ground_truth_b": "modulates from D major to B minor at bar 9 (pivot chord F#7, V7/vi)",
+    "tool_report_a": "chord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=E7, bar10=A, bar11=D, bar12=E7, bar13=A, bar14=A, bar15=D, bar16=A",
+    "tool_report_b": "chord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=F#, bar10=Bm, bar11=Em, bar12=F#, bar13=Bm, bar14=Bm, bar15=Em, bar16=Bm",
+    "bar9_span": [
+      12.25,
+      13.75
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: I cannot analyze the song for key changes as no song was provided.\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: n/a",
+      "elapsed_s": 3.5
+    }
+  ]
+}

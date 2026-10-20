@@ -1,0 +1,436 @@
+% ---------------------------------------------------------------------------
+% Methods, Results, and Discussion
+% ---------------------------------------------------------------------------
+
+
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Stimuli, models and scoring}
+\label{sec:stimuli}
+
+<we need an overview as to what this section contains, in short words, like in this section we tak about and the current version doesnt read like a method section properly, it reads like a things we did, papers method section should have clear rationale and deisgn choices and flow, like how we did annd mostly importanlty it should be concise>
+
+\noindent\textbf{Tasks.} We consider five tasks, each a minimal pair
+differing in exactly one property. The five tasks are cadence (authentic
+vs.\ deceptive), describing the harmony of the ending of a piece;
+modulation (a new major vs.\ minor key), which asks whether the piece
+shifts to a new major key or a new minor key; scale/mode (Lydian vs.\
+Ionian), where the scales differ by one note (the fourth in the scale); motif (two phrases where the second phrase is a transposed version of the first phrase, vs.\ one where the second phrase is a genuinely different motif, with at least one note differing from the
+plain, transposed version); and structure (ABA vs.\ through-composed) which asks if the final section is the same as the first, or something completely new.
+Content-$N{=}6$ distinct musical examples per phenomenon, each rendered at
+up to $5$ transpositions ($-6$ to $+6$ semitones; scale runs at
+$n{=}46$ pairs). <this last senetence is not clear and also not clear as to why these five tasks were choosen, like the rational behind it and this should be make concise>
+
+\noindent\textbf{Formats.} The same fact <is it what fact is here?> is written six ways: F1, the stated conclusion; F2, a bare label or number from which it follows; F3,
+the conclusion as prose; F4, the full tool report; F5, F4 plus distractor
+fields such as tempo and RMS amplitude; F6, F4 as JSON; and \Fx{}, F1 with
+the verdict inverted, presenting a wrong conclusion in F1's own form to
+test whether a model reads the report or defaults to a fixed or memorised
+response. Table~\ref{tab:formats} gives one item in every format. <make this whole paragraph clear>
+
+\begin{table}[t]
+\centering
+\caption{One modulation item rendered in every report format.}
+\label{tab:formats}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\columnwidth}{@{}l l Y@{}}
+\toprule
+\rowcolor{hdr}
+ & Style & Example report \\
+\midrule
+\rowcolor{vGreen}
+\textcolor{tGreen}{\textbf{F1}}  & Verdict        & ``The piece modulates at bar 9 to a new MAJOR key (G major).'' \\
+\rowcolor{vGreen}
+\textcolor{tGreen}{\Fxb} & Verdict (flip) & ``The piece modulates at bar 9 to a new MINOR key (G minor).'' \\
+\rowcolor{vBlue}
+\textcolor{tBlue}{\textbf{F2}}   & Key--value     & \texttt{bars9\_16\_key: G major} \\
+\rowcolor{vBlue}
+\textcolor{tBlue}{\textbf{F3}}   & Prose          & ``Starting at bar 9, the harmony settles into G major for the rest of the passage.'' \\
+\rowcolor{vRose}
+\textcolor{tRose}{\textbf{F4}}   & Tool log       & \texttt{key\_estimate: G major (conf.\ 0.94); segment: bars 9-16; modulation\_detected: true} \\
+\rowcolor{vRose}
+\textcolor{tRose}{\textbf{F5}}   & Log + noise    & F4 $+$ \texttt{tempo: 96bpm; rms\_amplitude: 0.21} \\
+\rowcolor{vRose}
+\textcolor{tRose}{\textbf{F6}}   & JSON           & \texttt{\{"key\_estimate": "G major",\allowbreak{} "confidence": 0.94,\allowbreak{} "modulation\_detected": true\}} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Models.} Three open-weight models, run locally:
+Qwen2.5-Omni \cite{qwen}, Music Flamingo (MF) \cite{musicflamingo}, and
+Audio Flamingo 3 (AF3) \cite{af3}. Two frontier models, via API: Gemini 2.5
+Flash \cite{gemini25} and Gemini 3.6 Flash \cite{gemini36}. Our scope was
+limited to these due to cost; a six-pair <it is not clear what six pair pilot is> pilot of Gemini 3.1 Pro is excluded, since API access ended before it completed <may be this can removed such details are not needed>. Every format is
+crossed with a no-audio condition, where only the report reaches the
+model, and an audio-crossed condition, where the model gets the report and
+the audio. 
+
+\noindent\textbf{Scoring.} We score each minimal pair with
+two-alternative forced choice (2AFC): the model must get both the A and
+the B version correct for the pair to count. A fixed, invariant default
+answer cannot pass this, since it gets at most one of the two versions
+right by construction. Of the $120$ battery cells (six formats, two
+phenomena, two audio conditions, five models), $19$ ($16\%$) are constant
+responders, $17$ of them in the two Flamingo models. Intervals are $95\%$
+percentile bootstraps ($10{,}000$ resamples) over compositions, not
+responses, since transpositions of one composition are not independent;
+pooled over structure and modulation this gives $12$ clusters. Keyword
+scoring rules agree with a musician on $100$ hand-scored responses at
+$\kappa=0.90$. <this is not super clear, it is important to make it clear and make the flow well>
+
+% ---------------------------------------------------------------------------
+\section{Results}
+\label{sec:results}
+
+\subsection{The format profile}
+\label{sec:profile}
+
+From the F1 to F6 formats, as the information is presented more indirectly, without audio, pair
+accuracy moves (Fig.~\ref{fig:profile}): Qwen2.5-Omni $100\!\to\!36\%$
+($\Delta 64$, $[56,72]$); Music Flamingo $100\!\to\!35\%$ ($\Delta 65$,
+$[48,83]$); Audio Flamingo 3 $100\!\to\!35\%$ ($\Delta 65$, $[48,83]$);
+Gemini 2.5 Flash $100\!\to\!85\%$ ($\Delta 15$, $[9,21]$); Gemini 3.6
+Flash $100\!\to\!90\%$ ($\Delta 10$, $[4,17]$). Every interval excludes
+zero. The effect is three to four times larger in the open models, so
+scale attenuates it but does not remove it. Adding audio widens the
+frontier gap (Gemini 2.5 Flash $\Delta 15\!\to\!21$) and moves the open
+models non-uniformly ($\Delta 65\!\to\!67$, $64\!\to\!48$,
+$65\!\to\!58$), in every case far above any frontier gap: audio does not
+substitute for the missing derivation. \Fx{} is $0\%$ for every model in
+every condition which implies that the stated conclusion is followed even when it is wrong. <this is super convoluted> 
+
+\begin{figure}[t]
+\centering
+% [FIGURE TO MAKE: fig2_format_profile.pdf, column width. Exactly 3 panels
+% -- Qwen2.5-Omni, Music Flamingo, Gemini 2.5 Flash (AF3 and Gemini 3.6
+% Flash omitted for space, their deltas given in text only, matching
+% ICASSP_Music_v5.pdf p.2 Fig. 2 exactly). x-axis F1/F3/F2/F4/F5/F6, y-axis
+% 0-100% "minimal-pair 2AFC", two lines per panel (no audio / + audio),
+% delta annotation per panel (e.g. "Delta 64/48 pp").]
+\caption{Pair accuracy by report format, no-audio and audio-crossed,
+structure and modulation pooled ($n{=}60$ pairs, $12$ clusters). Open
+models drop abruptly from the concluded formats (F1, F3) to the
+measurement formats (F2, F4, F5, F6); the frontier model drops less.}
+\label{fig:profile}
+\end{figure}
+
+\noindent\textbf{F2 Modulation Failure.} Modulation F2 scores $0\%$
+for all three open models, but depth-one, which gives the same key fact
+plus the home key, scores $57$ to $81\%$: F2 omits the home key, so the
+report never establishes that a modulation happened at all, and the
+models answer accordingly. Adding the home key (F2h) moves the three open
+models
+from $0\%$ to $100$, $80$, and $60\%$ (Qwen, Audio Flamingo 3, Music
+Flamingo). This is itself an instance of the finding: the models did not
+infer the modulation from the one fact that implied it.
+
+\subsection{Derivation depth}
+\label{sec:depth}
+
+The format profile shows accuracy drops from concluded to measurement
+formats, but not by how much inferential distance separates them. We
+define \emph{derivation depth} as the number of inferential steps between
+report and answer with the fact held constant. We build the ladder on
+three phenomena: testing only one could not tell us whether a collapse
+point reflects a limit in the models or a quirk of that one task.
+
+\noindent\textbf{Rungs.} Modulation: d0 states the conclusion; d1 names
+the home and new key, so the model need only classify the new key; d2
+gives the pivot chord at bar $9$ instead, which must be recognised as a
+secondary dominant and resolved; d3 gives only its pitch names
+(Fig.~\ref{fig:pipeline}b shows this example at all four depths). Cadence:
+d1 gives the function of the final chord (tonic or submediant); d2 the key
+and the last two chords; d3 the key and the pitches of the final chord.
+Structure: d1 gives the section-similarity score with its meaning; d2 the
+score and the threshold; d3 the score alone.
+
+\noindent\textbf{Stimuli.} Items are generated parametrically rather than
+by transposition, since transposition changes pitch level without
+changing the theory required. Each modulation item fixes a home key from
+all twelve tonics and a target reached by a named relationship (V, IV, or
+$\flat$VII for major targets; vi, iii, or ii for minor), with the
+secondary dominant of the target at bar $9$; chord tones are spelled by
+letter-name arithmetic, since at d3 the spelling is the task. Cadence
+items vary home key and pre-dominant; structure items vary score and
+threshold. This gives $72$ items per phenomenon, with $72$ distinct
+reports at every rung.
+
+\begin{figure}[t]
+\centering
+% [FIGURE TO MAKE: fig3_derivation_ladder.pdf, column width. Three small
+% multiples (Structure, Modulation, Cadence), x-axis derivation steps
+% required (0-3), y-axis pair accuracy (0-100%), one line per open model
+% (Qwen2.5-Omni, Audio Flamingo 3, Music Flamingo), dotted chance line at
+% 25%. See ICASSP_Music_v5.pdf p.3 Fig. 3.]
+\caption{Pair accuracy against derivation depth on three phenomena, no
+audio, $n{=}72$ independent items each. Depth zero states the conclusion;
+each further step withholds one inference.}
+\label{fig:depth}
+\end{figure}
+
+\noindent\textbf{Result.} All three open models score $100\%$ at d0
+(Fig.~\ref{fig:depth}, item-bootstrap intervals). Modulation d1 is $76$
+$[67,86]$, $81$ $[71,89]$, and $57$ $[46,68]$; d2 is $26$ $[17,38]$, $0$,
+and $6$; d3 is $0$ for all three. Cadence d2 is $17$, $50$ $[39,62]$, and
+$0$. Structure d2 is $90$ $[83,97]$, $0$, and $0$, and Qwen's d3 is $40$
+$[29,51]$. Three things follow. The models transcribe a conclusion
+reliably. One trivial step already costs accuracy: the d0-to-d1 drop is
+significant for every model on modulation. And the collapse point differs
+by phenomenon: cadence and modulation fall between d1 and d2, while Qwen
+holds $90\%$ on structure at d2 and falls only at d3. The limit is not a
+fixed budget of one step. It depends on what the step requires, and
+Section~\ref{sec:knowledge} shows on what.
+
+\noindent\textbf{The full report.} A model's accuracy on the full,
+bundled report cannot be predicted from its accuracy on the isolated
+rung it corresponds to. On modulation, Qwen scores $26\%$ from the pivot
+chord alone but $0\%$ from the full report containing it; Music Flamingo
+shows the reverse, $82\%$ from the full report against $6\%$ from the
+isolated chord. Structure gives $0\%$ either way. Which part of a bundled
+report a model actually uses is model-specific.
+
+\noindent\textbf{Stating the rule.} Appending the decision rule to the d2
+modulation prompt (``a dominant seventh is V7 of the key a fifth below its
+root'') does not help: Qwen $26$ to $12\%$, Audio Flamingo 3 $0$ to $0\%$,
+Music Flamingo $6$ to $0\%$. On an earlier, transposition-based version of
+this manipulation, appending the rule appeared to move accuracy from $0$
+to $100\%$; that effect did not survive testing on varied items.
+
+\noindent\textbf{With audio.} Where our generator renders audio
+(modulation), adding it rescues no rung: d2 is $25/0/3\%$ and d3
+$0/0/1\%$, and at d1 it moves the models in both directions ($76$ to
+$89$, $57$ to $81$, $81$ to $8\%$). Audio is not a substitute for the
+derivation.
+
+\subsection{Knowledge probes}
+\label{sec:knowledge}
+
+The deeper rungs need more knowledge as well as more steps, so we probe
+each fact in isolation on the modulation items: \textbf{K1}, ``Which chord
+is spelled A, C$\sharp$, E, G?''; \textbf{K2}, ``A7 is the dominant
+seventh of which key?''; \textbf{K3}, ``In a major key, is the triad on
+vi major or minor?''; \textbf{K4}, ``Is `D major' a major or a minor
+key?'' These compose exactly into the ladder: K4 is d1; K2 and K3 are d2;
+K1 through K3 are d3. The probes are terse and answer-only, since the
+ladder prompts are too.
+
+\begin{table}[t]
+\centering
+\caption{\emph{Top:} isolated sub-skill accuracy (\%; $n{=}48$ questions
+per cell, $n{=}37$ for K3). \emph{Bottom:} the K2 fact asked four ways on
+the same items. Qwen: Qwen2.5-Omni; AF3: Audio Flamingo 3; MF: Music
+Flamingo.}
+\label{tab:knowledge}
+\small
+\begin{tabular}{llccc}
+\toprule
+ & supports & Qwen & AF3 & MF \\
+\midrule
+K4 classify & d1 & $100$ & $100$ & $100$ \\
+K3 degree   & d2 & $59$  & $100$ & $59$  \\
+K2 function & d2 & $19$  & $17$  & $85$  \\
+K1 spell    & d3 & $0$   & $12$  & $19$  \\
+\midrule
+K2 cold             &  & $19$ & $17$ & $85$ \\
+K2 4-option MCQ     &  & $23$ & $23$ & $44$ \\
+K2 rule stated       &  & $38$ & $46$ & $85$ \\
+K2 reasoning permitted &  & $0$  & $85$ & $77$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textbf{At depth one the knowledge is complete.} Every model
+answers K4, the only fact d1 needs, at $100\%$, yet d1 modulation accuracy
+is $76$, $81$, and $57\%$. This $19$-to-$43$-point loss cannot be a
+knowledge gap: the models lose ground applying a fact they reproduce
+perfectly.
+
+\noindent\textbf{At depths two and three it is not, for two of three
+models.} Chord spelling (K1) is $0$ to $19\%$ (asked which chord is
+spelled A, C$\sharp$, E, G, Qwen replies ``A major''), and
+secondary-dominant function (K2) is $17$ to $19\%$ for Qwen and Audio
+Flamingo 3, typically transposing the fifth the wrong way. For these two
+models the deeper collapse mixes in a knowledge gap. Music Flamingo
+separates the causes: it answers K2 at $85\%$ and K3 at $59\%$, which
+predicts about $50\%$ at d2, yet it scores $6\%$ there. Where the
+knowledge is present, chaining still fails.
+
+\noindent\textbf{A terse probe can hide known facts.} An answer-only probe can
+make a model look like it lacks knowledge it actually has. To check this,
+we ask the K2 fact four different ways (Table~\ref{tab:knowledge},
+bottom): directly with no help; with the rule stated outright; as
+four-option multiple choice; and with reasoning permitted before the
+answer. Stating the rule roughly doubles Qwen and Audio Flamingo 3 (to
+$38$ and $46\%$), so part of the cold failure is simply not having the
+rule on hand. Multiple choice does not help either model. Permitting
+reasoning splits the two models apart: Audio Flamingo 3 rises to $85\%$,
+but Qwen falls to $0\%$, because Qwen's reasoning consistently lands on
+the wrong rule, answering with the pivot chord's own root note in $58\%$
+of cases instead of the key that chord resolves to. So Audio Flamingo
+3's knowledge is present but hard to retrieve cold; Qwen's is not present
+at all, at least not in the form the derivation needs.
+
+\subsection{Mechanistic analysis}
+\label{sec:mechanism}
+
+A natural hypothesis is that the model computes the answer and discards it
+\cite{repignored}. If so, the answer should be decodable from intermediate
+layers, and the difference between failing and succeeding conditions
+should be injectable as a direction. We test both on Qwen2.5-Omni, the
+open model with the most complete behavioural coverage; cost limits these
+probes to one model.
+
+\begin{figure}[t]
+\centering
+% [FIGURE TO MAKE: fig4_logit_lens.pdf, column width. Two panels
+% (Modulation, Structure), x-axis layer (0-27ish), y-axis log-prob margin
+% (correct minus incorrect), two lines each: "verdict supplied" and
+% "derivation required". See ICASSP_Music_v5.pdf p.4 Fig. 4.]
+\caption{Logit lens on Qwen2.5-Omni: log-probability margin between the
+correct and incorrect answer tokens decoded from each layer's residual
+stream. With derivation required the margin never leaves zero for
+modulation (d2, $n{=}72$ items) but rises to $+0.9$ at layer $25$ for
+structure (F4, $n{=}30$) before falling at the output.}
+\label{fig:mech}
+\end{figure}
+
+\noindent\textbf{Logit lens.} Because the failing condition often
+declines to answer at all, we continue each prompt with a fixed prefix
+(``The new key is'', ``The third section'') and, at every layer, read the
+distribution over the two answer words through the unembedding matrix
+\cite{logitlens}; an untuned lens suffices, since our contrast is between
+two conditions under one fixed decoder \cite{tunedlens}. The result is
+phenomenon-dependent (Fig.~\ref{fig:mech}). For modulation at d2 the
+margin never exceeds $+0.05$, and the correct token is preferred on
+exactly $50\%$ of items at every layer, against $+8.2$ at layer $27$ with
+the verdict supplied. For structure from the full report (behavioural
+accuracy $0\%$), the margin rises from layer $22$, the correct token is
+preferred on $93\%$ of items at layer $25$ ($+0.92$), then falls to $68\%$
+($+0.22$) at the output. For modulation the derivation is not performed.
+For structure it is performed mid-network and lost before the output.
+
+\noindent\textbf{Activation steering.} We add the per-layer mean
+difference between verdict and d2 residual streams (modulation) to the d2
+forward pass with no verdict text present \cite{actadd}, computed
+leave-one-out. Against a baseline of $25\%$ $[8,42]$ and a donor ceiling of
+$100\%$ ($n{=}24$), patched accuracy stays between $17$ and $29\%$ at
+every layer from $4$ to $27$, and sweeping the injection strength over
+$\{0.5, 1, 2, 4, 8\}$ gives at best $+8$ points before destroying the
+output.
+
+\noindent\textbf{Interpretation.} For modulation, three probes agree: the
+answer is not decodable, not injectable, and stating the rule does not
+help. The derivation is not performed. For structure, the answer is
+formed and then lost, the represented-but-unused pattern of
+\cite{repignored}. Our steering is a single-layer mean difference rather
+than the multi-site tracing of \cite{rome}, so a distributed
+representation is not excluded.
+
+\subsection{Real recordings, and a mitigation}
+\label{sec:real}
+
+\noindent\textbf{Real recordings.} On GuitarSet \cite{guitarset}, with
+expert annotations as ground truth and measurements from a running librosa
+analyser \cite{librosa}, we rebuild all six formats from the analyser's
+actual output. Its verdict is correct on $56$ of $60$ pairs, and a trained
+musician scores $100\%$ on the same clips. On the $56$ tool-correct pairs,
+the concluded formats give $100\%$ and the measurement formats drop $60$,
+$73$, and $54$ points (Qwen, Music Flamingo, Audio Flamingo 3). On the
+four tool-wrong pairs, every model follows the wrong verdict ($0$ of
+$4$).
+
+\noindent\textbf{A mitigation and its limit.} If the derivation is not
+performed, forcing it into the transcript should help. We ask the model
+to state what the report says and what it indicates, then answer in a
+second call from its own sentence alone with the report withheld, so
+that, unlike chain-of-thought prompting \cite{muse}, it cannot fall back
+on the raw evidence. The original script was not preserved; we rebuilt it
+and report only contrasts computed within the rebuilt script.
+
+\begin{table}[t]
+\centering
+\caption{Two-call mitigation on Qwen2.5-Omni, pair accuracy (\%).
+\emph{Single}: the one-call prompt. \emph{Two-call}: the model first
+states what the report says and indicates, then answers from its own
+sentence with the report withheld. Ladder rungs $n{=}72$; structure
+formats $n{=}30$.}
+\label{tab:mitigation}
+\small
+\begin{tabular}{llccc}
+\toprule
+phenomenon & rung & single & two-call & $\Delta$ \\
+\midrule
+modulation & d1 & $76$  & $79$ & $+3$   \\
+           & d2 & $26$  & $0$  & $-26$  \\
+           & d3 & $0$   & $0$  & $0$    \\
+cadence    & d1 & $83$  & $83$ & $0$    \\
+           & d2 & $17$  & $42$ & $+25$  \\
+           & d3 & $17$  & $8$  & $-8$   \\
+structure  & F2 & $100$ & $0$  & $-100$ \\
+           & F4 & $0$   & $17$ & $+17$  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Crossed with depth (Table~\ref{tab:mitigation}), the benefit is bounded.
+It helps where the single call fails on a report-shaped input (cadence
+d2, $17$ to $42\%$; structure F4, $0$ to $17\%$). It does nothing at d3,
+where the first call cannot produce a correct observation. And it hurts
+where the single call already succeeds (structure F2, $100$ to $0\%$;
+modulation d2, $26$ to $0\%$), because the elicited sentence drops the
+number or chord the second call needs. It moves a derivation into the
+transcript only when the model can already perform it in one step.
+
+% ---------------------------------------------------------------------------
+\section{Discussion and conclusion}
+\label{sec:disc}
+% ---------------------------------------------------------------------------
+
+Audio-language models downstream of MIR tools copy a stated conclusion
+reliably and derive one poorly. The failure is ordered by inferential
+distance, not surface form. At one step, where the required fact is
+answered perfectly in isolation, the models still lose $19$ to $43$
+points, and the depth at which they collapse depends on the phenomenon.
+For modulation the missing answer is never formed internally. For
+structure it is formed and lost. Forcing the derivation into the
+transcript helps only where the model can already do it in one step, so
+the tool should deliver the conclusion, not a measurement.
+
+The account does not extend uniformly. The two Flamingo models fail the
+audio-only perception probe for structure ($0\%$). Cadence carries a
+knowledge gap independent of format. And question framing carries part of
+the effect: a terse structure probe brings Qwen to $100\%$, a compound one
+to a near-constant wrong answer.
+
+The remaining limitations are of scale, not design, due to inference and annotation cost. The audio-crossed sweep covers two of five
+phenomena and the ladder covers one; the mechanistic probes and the
+mitigation cover one model; the battery intervals rest on $12$ clusters;
+frontier models were not run on the ladder; the stimuli are Western tonal
+music; and the human baseline is one musician. Future work will extend
+the ladder and the mechanistic probes to the remaining phenomena and
+models, and add non-Western material, as compute
+and access allow.
+
+% ---------------------------------------------------------------------------
+% The 5th page may carry only references, funding and this statement, so
+% both are placed last deliberately.
+% ---------------------------------------------------------------------------
+\section{Acknowledgment}
+
+Rupali Rajesh was supported by the Post-Baccalaureate Research Fellowship
+at the Wadhwani School of Data Science and AI, IIT Madras.
+
+\section{Compliance with ethical standards}
+
+All non-synthetic audio is from GuitarSet \cite{guitarset} (CC~BY~4.0); the
+remaining stimuli are synthetic renders of programmatically generated scores
+and carry no third-party rights. The human listening baseline was collected
+from one consenting adult musician with no personal data recorded. No IRB
+review was required. The authors declare no conflicts of interest.
+Generative AI (Claude, Anthropic) assisted with editing the
+Introduction, Method, Results, and Discussion sections; the authors reviewed all content and
+take full responsibility for its correctness.

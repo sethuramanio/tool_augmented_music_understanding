@@ -1,0 +1,2654 @@
+{
+  "scale_scaled_v0_t+0": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "tonic": "C",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+0_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+0_major.wav",
+      "acceptable_a": [
+        "C Lydian",
+        "Lydian",
+        "C major with a raised 4th",
+        "C major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C major",
+        "C Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: C | notes_used: C, D, E, F, G, A, B",
+      "options": [
+        "C Lydian (raised 4th)",
+        "C major / Ionian (natural 4th)",
+        "C Mixolydian (flat 7th)",
+        "C minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, c, B, A, G, F, E, D, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 1.15,
+        "reasoned_raw": "claim: C Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, c, B, A, G, F, E, D, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 1.02,
+        "reasoned_raw": "claim: C Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "scale_scaled_v0_t+1": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+1",
+      "transpose": 1,
+      "variant": 0,
+      "tonic": "C#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+1_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+1_major.wav",
+      "acceptable_a": [
+        "C# Lydian",
+        "Lydian",
+        "C# major with a raised 4th",
+        "C# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C# major",
+        "C# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C# | notes_used: C, C#, D#, F, G, G#, A#",
+      "tool_report_b": "tonal_center: C# | notes_used: C, C#, D#, F, F#, G#, A#",
+      "options": [
+        "C# Lydian (raised 4th)",
+        "C# major / Ionian (natural 4th)",
+        "C# Mixolydian (flat 7th)",
+        "C# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F minor\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: C# minor\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.53
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, C#, D#, E#, F#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: C# Lydian (raised 4th)\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.66
+      }
+    ]
+  },
+  "scale_scaled_v0_t+2": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+2",
+      "transpose": 2,
+      "variant": 0,
+      "tonic": "D",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+2_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+2_major.wav",
+      "acceptable_a": [
+        "D Lydian",
+        "Lydian",
+        "D major with a raised 4th",
+        "D major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D major",
+        "D Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D | notes_used: C#, D, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: D | notes_used: C#, D, E, F#, G, A, B",
+      "options": [
+        "D Lydian (raised 4th)",
+        "D major / Ionian (natural 4th)",
+        "D Mixolydian (flat 7th)",
+        "D minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: D\nnotes_used: D, E, F, ^F, G, A, B, ^c, d, ^c, B, A, G, F, E, D",
+        "elicited_accuracy": {
+          "stated_tonal_center": "D"
+        },
+        "elicit_elapsed_s": 1.2,
+        "reasoned_raw": "claim: D Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: D\nnotes_used: D, E, F, G, A, B, ^c, d, ^c, B, A, G, F, E, D",
+        "elicited_accuracy": {
+          "stated_tonal_center": "D"
+        },
+        "elicit_elapsed_s": 1.11,
+        "reasoned_raw": "claim: D Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v0_t+3": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "tonic": "D#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+3_major.wav",
+      "acceptable_a": [
+        "D# Lydian",
+        "Lydian",
+        "D# major with a raised 4th",
+        "D# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D# major",
+        "D# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#",
+      "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+      "options": [
+        "D# Lydian (raised 4th)",
+        "D# major / Ionian (natural 4th)",
+        "D# Mixolydian (flat 7th)",
+        "D# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G minor\nnotes_used: E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G, A, B, C, D, E, F, G,",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 23.44,
+        "reasoned_raw": "claim: D# minor\ntheory_rule_or_source_id: tonal_center\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v0_t+4": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+4",
+      "transpose": 4,
+      "variant": 0,
+      "tonic": "E",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+4_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+4_major.wav",
+      "acceptable_a": [
+        "E Lydian",
+        "Lydian",
+        "E major with a raised 4th",
+        "E major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "E major",
+        "E Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: E | notes_used: C#, E, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: E | notes_used: C#, D#, E, F#, G#, A, B",
+      "options": [
+        "E Lydian (raised 4th)",
+        "E major / Ionian (natural 4th)",
+        "E Mixolydian (flat 7th)",
+        "E minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F#, G#, A#, B, C#, D#, E, F#, G#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.87,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F, G, A, B, ^c, d, e, d, ^c, B, A, G, F, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 1.13,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v0_t+5": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+5",
+      "transpose": 5,
+      "variant": 0,
+      "tonic": "F",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+5_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+5_major.wav",
+      "acceptable_a": [
+        "F Lydian",
+        "Lydian",
+        "F major with a raised 4th",
+        "F major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F major",
+        "F Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F | notes_used: C, D, E, F, G, A, B",
+      "tool_report_b": "tonal_center: F | notes_used: C, D, E, F, G, A, A#",
+      "options": [
+        "F Lydian (raised 4th)",
+        "F major / Ionian (natural 4th)",
+        "F Mixolydian (flat 7th)",
+        "F minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.61
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.61
+      }
+    ]
+  },
+  "scale_scaled_v0_t+6": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "tonic": "F#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+6_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+6_major.wav",
+      "acceptable_a": [
+        "F# Lydian",
+        "Lydian",
+        "F# major with a raised 4th",
+        "F# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F# major",
+        "F# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F# | notes_used: C, C#, D#, F#, G#, A#",
+      "tool_report_b": "tonal_center: F# | notes_used: C#, D#, F#, G#, A#, B",
+      "options": [
+        "F# Lydian (raised 4th)",
+        "F# major / Ionian (natural 4th)",
+        "F# Mixolydian (flat 7th)",
+        "F# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.61
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v0_t+7": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+7",
+      "transpose": 7,
+      "variant": 0,
+      "tonic": "G",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+7_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+7_major.wav",
+      "acceptable_a": [
+        "G Lydian",
+        "Lydian",
+        "G major with a raised 4th",
+        "G major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G major",
+        "G Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G | notes_used: C#, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: G | notes_used: C, D, E, F#, G, A, B",
+      "options": [
+        "G Lydian (raised 4th)",
+        "G major / Ionian (natural 4th)",
+        "G Mixolydian (flat 7th)",
+        "G minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, ^c, d, e, ^f, g, ^f, e, d, ^c, B, A, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 1.31,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, c, d, e, f, g, f, e, d, c, B, A, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 1.17,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v0_t+8": {
+    "item": {
+      "item_id": "scale_scaled_v0_t+8",
+      "transpose": 8,
+      "variant": 0,
+      "tonic": "G#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t+8_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t+8_major.wav",
+      "acceptable_a": [
+        "G# Lydian",
+        "Lydian",
+        "G# major with a raised 4th",
+        "G# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G# major",
+        "G# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G# | notes_used: C, D, D#, G#, A#",
+      "tool_report_b": "tonal_center: G# | notes_used: C, C#, D#, G#, A#",
+      "options": [
+        "G# Lydian (raised 4th)",
+        "G# major / Ionian (natural 4th)",
+        "G# Mixolydian (flat 7th)",
+        "G# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G# major\nnotes_used: G# major, A# major, C# major, D# major, E major, F major, G major, A major",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G#"
+        },
+        "elicit_elapsed_s": 1.02,
+        "reasoned_raw": "claim: G# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G# major\nnotes_used: G# major, F major, C# major, D# major, A# major, G# major",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G#"
+        },
+        "elicit_elapsed_s": 0.99,
+        "reasoned_raw": "claim: G# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v0_t-1": {
+    "item": {
+      "item_id": "scale_scaled_v0_t-1",
+      "transpose": -1,
+      "variant": 0,
+      "tonic": "B",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t-1_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t-1_major.wav",
+      "acceptable_a": [
+        "B Lydian",
+        "Lydian",
+        "B major with a raised 4th",
+        "B major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "B major",
+        "B Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: B | notes_used: C#, D#, F, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: B | notes_used: C#, E, F#, G#, A#, B",
+      "options": [
+        "B Lydian (raised 4th)",
+        "B major / Ionian (natural 4th)",
+        "B Mixolydian (flat 7th)",
+        "B minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: B\nnotes_used: B, C, D#, E, F#, G#, A#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "B"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: B Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: B major\nnotes_used: B, C, D, E, F, G, A, B",
+        "elicited_accuracy": {
+          "stated_tonal_center": "B"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: B Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v0_t-2": {
+    "item": {
+      "item_id": "scale_scaled_v0_t-2",
+      "transpose": -2,
+      "variant": 0,
+      "tonic": "A#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t-2_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t-2_major.wav",
+      "acceptable_a": [
+        "A# Lydian",
+        "Lydian",
+        "A# major with a raised 4th",
+        "A# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A# major",
+        "A# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A# | notes_used: C, D, E, F, G, A, A#",
+      "tool_report_b": "tonal_center: A# | notes_used: C, D, D#, F, G, A, A#",
+      "options": [
+        "A# Lydian (raised 4th)",
+        "A# major / Ionian (natural 4th)",
+        "A# Mixolydian (flat 7th)",
+        "A# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: Bb\nnotes_used: Bb, C, D, E, F, G, A, Bb",
+        "elicited_accuracy": {
+          "stated_tonal_center": "Bb"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: A# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: Bb\nnotes_used: Bb, C, D, Eb, F, G, A, Bb",
+        "elicited_accuracy": {
+          "stated_tonal_center": "Bb"
+        },
+        "elicit_elapsed_s": 1.02,
+        "reasoned_raw": "claim: A# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "scale_scaled_v0_t-3": {
+    "item": {
+      "item_id": "scale_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "tonic": "A",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t-3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t-3_major.wav",
+      "acceptable_a": [
+        "A Lydian",
+        "Lydian",
+        "A major with a raised 4th",
+        "A major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A major",
+        "A Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A | notes_used: C#, D#, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: A | notes_used: C#, D, E, F#, G#, A, B",
+      "options": [
+        "A Lydian (raised 4th)",
+        "A major / Ionian (natural 4th)",
+        "A Mixolydian (flat 7th)",
+        "A minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, B,, C, D, E, F, ^F, G, A, G, F, E, D, C, B,, A,, A,4",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 1.29,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, B, ^C, D, E, F, ^G, A, ^G, F, E, D, ^C, B,, A,, A,4",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 1.22,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      }
+    ]
+  },
+  "scale_scaled_v0_t-5": {
+    "item": {
+      "item_id": "scale_scaled_v0_t-5",
+      "transpose": -5,
+      "variant": 0,
+      "tonic": "G",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t-5_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t-5_major.wav",
+      "acceptable_a": [
+        "G Lydian",
+        "Lydian",
+        "G major with a raised 4th",
+        "G major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G major",
+        "G Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G | notes_used: C#, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: G | notes_used: C, D, E, F#, G, A, B",
+      "options": [
+        "G Lydian (raised 4th)",
+        "G major / Ionian (natural 4th)",
+        "G Mixolydian (flat 7th)",
+        "G minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, ^C, D, E, F, G, F, E, D, ^C, B, A, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 23.18,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, C, D, E, F, G, F, E, D, C, B, A, G, G, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 1.36,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v0_t-7": {
+    "item": {
+      "item_id": "scale_scaled_v0_t-7",
+      "transpose": -7,
+      "variant": 0,
+      "tonic": "F",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v0_t-7_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v0_t-7_major.wav",
+      "acceptable_a": [
+        "F Lydian",
+        "Lydian",
+        "F major with a raised 4th",
+        "F major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F major",
+        "F Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F | notes_used: C, D, E, F, G, A, B",
+      "tool_report_b": "tonal_center: F | notes_used: C, D, E, F, G, A, A#",
+      "options": [
+        "F Lydian (raised 4th)",
+        "F major / Ionian (natural 4th)",
+        "F Mixolydian (flat 7th)",
+        "F minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "scale_scaled_v1_t+0": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "tonic": "C",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+0_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+0_major.wav",
+      "acceptable_a": [
+        "C Lydian",
+        "Lydian",
+        "C major with a raised 4th",
+        "C major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C major",
+        "C Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: C | notes_used: C, D, E, F, G, A, B",
+      "options": [
+        "C Lydian (raised 4th)",
+        "C major / Ionian (natural 4th)",
+        "C Mixolydian (flat 7th)",
+        "C minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v1_t+1": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+1",
+      "transpose": 1,
+      "variant": 1,
+      "tonic": "C#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+1_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+1_major.wav",
+      "acceptable_a": [
+        "C# Lydian",
+        "Lydian",
+        "C# major with a raised 4th",
+        "C# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C# major",
+        "C# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C# | notes_used: C, C#, D#, F, G, G#, A#",
+      "tool_report_b": "tonal_center: C# | notes_used: C, C#, D#, F, F#, G#, A#",
+      "options": [
+        "C# Lydian (raised 4th)",
+        "C# major / Ionian (natural 4th)",
+        "C# Mixolydian (flat 7th)",
+        "C# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C#\nnotes_used: C#, D#, E, F#, G#, A#, B, C#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C#"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: C# Lydian (raised 4th)\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.68
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, C#, D#, F#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: C# Lydian (raised 4th)\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.65
+      }
+    ]
+  },
+  "scale_scaled_v1_t+2": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+2",
+      "transpose": 2,
+      "variant": 1,
+      "tonic": "D",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+2_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+2_major.wav",
+      "acceptable_a": [
+        "D Lydian",
+        "Lydian",
+        "D major with a raised 4th",
+        "D major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D major",
+        "D Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D | notes_used: C#, D, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: D | notes_used: C#, D, E, F#, G, A, B",
+      "options": [
+        "D Lydian (raised 4th)",
+        "D major / Ionian (natural 4th)",
+        "D Mixolydian (flat 7th)",
+        "D minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: D\nnotes_used: D, E, F, A, B, C#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "D"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: D Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: D\nnotes_used: D, E, F, G, A, B, D",
+        "elicited_accuracy": {
+          "stated_tonal_center": "D"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: D Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v1_t+3": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "tonic": "D#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+3_major.wav",
+      "acceptable_a": [
+        "D# Lydian",
+        "Lydian",
+        "D# major with a raised 4th",
+        "D# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D# major",
+        "D# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A# | notes_used: C, D, D#, F, G, A, A#",
+      "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+      "options": [
+        "D# Lydian (raised 4th)",
+        "D# major / Ionian (natural 4th)",
+        "D# Mixolydian (flat 7th)",
+        "D# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, G, A, B, C, D, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.63
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, D, C, B, A, G, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v1_t+4": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+4",
+      "transpose": 4,
+      "variant": 1,
+      "tonic": "E",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+4_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+4_major.wav",
+      "acceptable_a": [
+        "E Lydian",
+        "Lydian",
+        "E major with a raised 4th",
+        "E major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "E major",
+        "E Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: E | notes_used: C#, D#, E, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: E | notes_used: C#, D#, E, F#, G#, A, B",
+      "options": [
+        "E Lydian (raised 4th)",
+        "E major / Ionian (natural 4th)",
+        "E Mixolydian (flat 7th)",
+        "E minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, G#, B, D, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F#, G#, A, B, C#, D#, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v1_t+5": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+5",
+      "transpose": 5,
+      "variant": 1,
+      "tonic": "F",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+5_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+5_major.wav",
+      "acceptable_a": [
+        "F Lydian",
+        "Lydian",
+        "F major with a raised 4th",
+        "F major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F major",
+        "F Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F | notes_used: C, D, E, F, G, A, B",
+      "tool_report_b": "tonal_center: F | notes_used: C, D, E, F, G, A, A#",
+      "options": [
+        "F Lydian (raised 4th)",
+        "F major / Ionian (natural 4th)",
+        "F Mixolydian (flat 7th)",
+        "F minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, A, C, D, E, G, A, C, D, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.85,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, A, B, D, E, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C, D, F, G, A, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 22.99,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "scale_scaled_v1_t+6": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "tonic": "F#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+6_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+6_major.wav",
+      "acceptable_a": [
+        "F# Lydian",
+        "Lydian",
+        "F# major with a raised 4th",
+        "F# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F# major",
+        "F# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F# | notes_used: C, C#, D#, F#, G#, A#",
+      "tool_report_b": "tonal_center: F# | notes_used: C#, D#, F#, G#, A#, B",
+      "options": [
+        "F# Lydian (raised 4th)",
+        "F# major / Ionian (natural 4th)",
+        "F# Mixolydian (flat 7th)",
+        "F# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.82,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v1_t+7": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+7",
+      "transpose": 7,
+      "variant": 1,
+      "tonic": "G",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+7_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+7_major.wav",
+      "acceptable_a": [
+        "G Lydian",
+        "Lydian",
+        "G major with a raised 4th",
+        "G major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G major",
+        "G Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G | notes_used: C#, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: G | notes_used: C, D, E, F#, G, A, B",
+      "options": [
+        "G Lydian (raised 4th)",
+        "G major / Ionian (natural 4th)",
+        "G Mixolydian (flat 7th)",
+        "G minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, C, D, E, F, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, C, D, E, F, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v1_t+8": {
+    "item": {
+      "item_id": "scale_scaled_v1_t+8",
+      "transpose": 8,
+      "variant": 1,
+      "tonic": "G#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t+8_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t+8_major.wav",
+      "acceptable_a": [
+        "G# Lydian",
+        "Lydian",
+        "G# major with a raised 4th",
+        "G# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G# major",
+        "G# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G# | notes_used: C, D, D#, G, G#, A#",
+      "tool_report_b": "tonal_center: G# | notes_used: C, C#, D#, G, G#, A#",
+      "options": [
+        "G# Lydian (raised 4th)",
+        "G# major / Ionian (natural 4th)",
+        "G# Mixolydian (flat 7th)",
+        "G# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A#, C, D, E, F, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: G# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G# major\nnotes_used: G#, A#, C#, D#, E#, F#, G#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G#"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: G# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v1_t-1": {
+    "item": {
+      "item_id": "scale_scaled_v1_t-1",
+      "transpose": -1,
+      "variant": 1,
+      "tonic": "B",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t-1_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t-1_major.wav",
+      "acceptable_a": [
+        "B Lydian",
+        "Lydian",
+        "B major with a raised 4th",
+        "B major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "B major",
+        "B Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: B | notes_used: C#, D#, F, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: B | notes_used: C#, E, F#, G#, A#, B",
+      "options": [
+        "B Lydian (raised 4th)",
+        "B major / Ionian (natural 4th)",
+        "B Mixolydian (flat 7th)",
+        "B minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: B\nnotes_used: B, ^C, ^D, ^E, ^F, ^G, A, B, B,",
+        "elicited_accuracy": {
+          "stated_tonal_center": "B"
+        },
+        "elicit_elapsed_s": 1.02,
+        "reasoned_raw": "claim: B Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: B major\nnotes_used: B, C#, D#, E, F#, G#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "B"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: B Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v1_t-2": {
+    "item": {
+      "item_id": "scale_scaled_v1_t-2",
+      "transpose": -2,
+      "variant": 1,
+      "tonic": "A#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t-2_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t-2_major.wav",
+      "acceptable_a": [
+        "A# Lydian",
+        "Lydian",
+        "A# major with a raised 4th",
+        "A# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A# major",
+        "A# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A# | notes_used: C, D, E, F, G, A, A#",
+      "tool_report_b": "tonal_center: A# | notes_used: C, D, D#, F, G, A, A#",
+      "options": [
+        "A# Lydian (raised 4th)",
+        "A# major / Ionian (natural 4th)",
+        "A# Mixolydian (flat 7th)",
+        "A# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: Bb\nnotes_used: Bb, A, G, F, E, D, C, Bb",
+        "elicited_accuracy": {
+          "stated_tonal_center": "Bb"
+        },
+        "elicit_elapsed_s": 0.94,
+        "reasoned_raw": "claim: A# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: Bb\nnotes_used: Bb, A, G, F, E, D, C, Bb",
+        "elicited_accuracy": {
+          "stated_tonal_center": "Bb"
+        },
+        "elicit_elapsed_s": 0.9,
+        "reasoned_raw": "claim: A# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      }
+    ]
+  },
+  "scale_scaled_v1_t-3": {
+    "item": {
+      "item_id": "scale_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "tonic": "A",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v1_t-3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v1_t-3_major.wav",
+      "acceptable_a": [
+        "A Lydian",
+        "Lydian",
+        "A major with a raised 4th",
+        "A major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A major",
+        "A Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A | notes_used: C#, D#, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: A | notes_used: C#, D, E, F#, G#, A, B",
+      "options": [
+        "A Lydian (raised 4th)",
+        "A major / Ionian (natural 4th)",
+        "A Mixolydian (flat 7th)",
+        "A minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, C# D E F G A A,",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 0.71,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, A, ^G, ^F, E, D, ^C, B,, A,, B,, ^C, D, E, ^F, ^G, A, A,",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 1.3,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v2_t+0": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "tonic": "C",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+0_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+0_major.wav",
+      "acceptable_a": [
+        "C Lydian",
+        "Lydian",
+        "C major with a raised 4th",
+        "C major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C major",
+        "C Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: C | notes_used: C, D, E, F, G, A, B",
+      "options": [
+        "C Lydian (raised 4th)",
+        "C major / Ionian (natural 4th)",
+        "C Mixolydian (flat 7th)",
+        "C minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.87,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v2_t+1": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+1",
+      "transpose": 1,
+      "variant": 2,
+      "tonic": "C#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+1_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+1_major.wav",
+      "acceptable_a": [
+        "C# Lydian",
+        "Lydian",
+        "C# major with a raised 4th",
+        "C# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C# major",
+        "C# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C# | notes_used: C, C#, F, G, G#, A#",
+      "tool_report_b": "tonal_center: C# | notes_used: C, C#, F#, G#, A#",
+      "options": [
+        "C# Lydian (raised 4th)",
+        "C# major / Ionian (natural 4th)",
+        "C# Mixolydian (flat 7th)",
+        "C# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C#\nnotes_used: C#, D#, E, F, F#, G, G#, A#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C#"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: C# Lydian (raised 4th)\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.71
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C#\nnotes_used: C#, D#, E#, F#, G#, A#, B#, C#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C#"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: C# Lydian (raised 4th)\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "scale_scaled_v2_t+2": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+2",
+      "transpose": 2,
+      "variant": 2,
+      "tonic": "D",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+2_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+2_major.wav",
+      "acceptable_a": [
+        "D Lydian",
+        "Lydian",
+        "D major with a raised 4th",
+        "D major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D major",
+        "D Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D | notes_used: C#, D, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: D | notes_used: C#, D, E, G, A, B",
+      "options": [
+        "D Lydian (raised 4th)",
+        "D major / Ionian (natural 4th)",
+        "D Mixolydian (flat 7th)",
+        "D minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: D\nnotes_used: D, E, F, ^F, ^G, A, B, ^c, d",
+        "elicited_accuracy": {
+          "stated_tonal_center": "D"
+        },
+        "elicit_elapsed_s": 0.9,
+        "reasoned_raw": "claim: D Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: D\nnotes_used: D, E, F, G, A, B, ^c, d",
+        "elicited_accuracy": {
+          "stated_tonal_center": "D"
+        },
+        "elicit_elapsed_s": 0.84,
+        "reasoned_raw": "claim: D Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v2_t+3": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "tonic": "D#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+3_major.wav",
+      "acceptable_a": [
+        "D# Lydian",
+        "Lydian",
+        "D# major with a raised 4th",
+        "D# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D# major",
+        "D# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#",
+      "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+      "options": [
+        "D# Lydian (raised 4th)",
+        "D# major / Ionian (natural 4th)",
+        "D# Mixolydian (flat 7th)",
+        "D# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F, G, A, B, C, D, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F, G, A, B, C, D, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v2_t+4": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+4",
+      "transpose": 4,
+      "variant": 2,
+      "tonic": "E",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+4_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+4_major.wav",
+      "acceptable_a": [
+        "E Lydian",
+        "Lydian",
+        "E major with a raised 4th",
+        "E major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "E major",
+        "E Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: E | notes_used: C#, E, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: E | notes_used: C#, E, F#, G#, A, B",
+      "options": [
+        "E Lydian (raised 4th)",
+        "E major / Ionian (natural 4th)",
+        "E Mixolydian (flat 7th)",
+        "E minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F#, G#, A, B, C#, D#, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F, ^F, ^G, A, B, ^B, C#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.9,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      }
+    ]
+  },
+  "scale_scaled_v2_t+5": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+5",
+      "transpose": 5,
+      "variant": 2,
+      "tonic": "F",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+5_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+5_major.wav",
+      "acceptable_a": [
+        "F Lydian",
+        "Lydian",
+        "F major with a raised 4th",
+        "F major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F major",
+        "F Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F | notes_used: C, D, E, F, G, A, B",
+      "tool_report_b": "tonal_center: F | notes_used: C, D, E, F, G, A, A#",
+      "options": [
+        "F Lydian (raised 4th)",
+        "F major / Ionian (natural 4th)",
+        "F Mixolydian (flat 7th)",
+        "F minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v2_t+6": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "tonic": "F#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+6_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+6_major.wav",
+      "acceptable_a": [
+        "F# Lydian",
+        "Lydian",
+        "F# major with a raised 4th",
+        "F# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F# major",
+        "F# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F# | notes_used: C, C#, F#, G#, A#",
+      "tool_report_b": "tonal_center: F# | notes_used: C#, F#, G#, A#, B",
+      "options": [
+        "F# Lydian (raised 4th)",
+        "F# major / Ionian (natural 4th)",
+        "F# Mixolydian (flat 7th)",
+        "F# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.87,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "scale_scaled_v2_t+7": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+7",
+      "transpose": 7,
+      "variant": 2,
+      "tonic": "G",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+7_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+7_major.wav",
+      "acceptable_a": [
+        "G Lydian",
+        "Lydian",
+        "G major with a raised 4th",
+        "G major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G major",
+        "G Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G | notes_used: C#, D, G, A, B",
+      "tool_report_b": "tonal_center: G | notes_used: C, D, G, A, B",
+      "options": [
+        "G Lydian (raised 4th)",
+        "G major / Ionian (natural 4th)",
+        "G Mixolydian (flat 7th)",
+        "G minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, ^c, d, e, f, g",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.88,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, c, d, e, f, g",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      }
+    ]
+  },
+  "scale_scaled_v2_t+8": {
+    "item": {
+      "item_id": "scale_scaled_v2_t+8",
+      "transpose": 8,
+      "variant": 2,
+      "tonic": "G#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t+8_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t+8_major.wav",
+      "acceptable_a": [
+        "G# Lydian",
+        "Lydian",
+        "G# major with a raised 4th",
+        "G# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G# major",
+        "G# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G# | notes_used: C, D, G#, A#",
+      "tool_report_b": "tonal_center: G# | notes_used: C, C#, G#, A#",
+      "options": [
+        "G# Lydian (raised 4th)",
+        "G# major / Ionian (natural 4th)",
+        "G# Mixolydian (flat 7th)",
+        "G# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G#\nnotes_used: G#, A#, B, C#, D#, E#, F#, G#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G#"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: G# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G# major\nnotes_used: G#, A#, B, C#, D#, E#, F#, G#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G#"
+        },
+        "elicit_elapsed_s": 0.91,
+        "reasoned_raw": "claim: G# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.61
+      }
+    ]
+  },
+  "scale_scaled_v2_t-1": {
+    "item": {
+      "item_id": "scale_scaled_v2_t-1",
+      "transpose": -1,
+      "variant": 2,
+      "tonic": "B",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t-1_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t-1_major.wav",
+      "acceptable_a": [
+        "B Lydian",
+        "Lydian",
+        "B major with a raised 4th",
+        "B major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "B major",
+        "B Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: B | notes_used: C#, D#, F, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: B | notes_used: C#, E, F#, G#, A#, B",
+      "options": [
+        "B Lydian (raised 4th)",
+        "B major / Ionian (natural 4th)",
+        "B Mixolydian (flat 7th)",
+        "B minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: B\nnotes_used: B, B, ^C, C, ^D, D, F, F, ^F, ^F, ^G, ^G, A, A, B, B",
+        "elicited_accuracy": {
+          "stated_tonal_center": "B"
+        },
+        "elicit_elapsed_s": 1.3,
+        "reasoned_raw": "claim: B Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.55
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: B\nnotes_used: B, B, ^C, C, ^D, D, E, E, ^F, ^F, ^G, ^G, A, A, B, B, B, B,",
+        "elicited_accuracy": {
+          "stated_tonal_center": "B"
+        },
+        "elicit_elapsed_s": 1.41,
+        "reasoned_raw": "claim: B Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      }
+    ]
+  },
+  "scale_scaled_v2_t-5": {
+    "item": {
+      "item_id": "scale_scaled_v2_t-5",
+      "transpose": -5,
+      "variant": 2,
+      "tonic": "G",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t-5_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t-5_major.wav",
+      "acceptable_a": [
+        "G Lydian",
+        "Lydian",
+        "G major with a raised 4th",
+        "G major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "G major",
+        "G Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: G | notes_used: C#, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: G | notes_used: C, D, E, F#, G, A, B",
+      "options": [
+        "G Lydian (raised 4th)",
+        "G major / Ionian (natural 4th)",
+        "G Mixolydian (flat 7th)",
+        "G minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, ^C, D, E, F, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.56
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, C, D, E, F, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: G Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "scale_scaled_v2_t-7": {
+    "item": {
+      "item_id": "scale_scaled_v2_t-7",
+      "transpose": -7,
+      "variant": 2,
+      "tonic": "F",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t-7_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t-7_major.wav",
+      "acceptable_a": [
+        "F Lydian",
+        "Lydian",
+        "F major with a raised 4th",
+        "F major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F major",
+        "F Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F | notes_used: C, D, E, F, G, A, B",
+      "tool_report_b": "tonal_center: F | notes_used: C, D, E, F, G, A, A#",
+      "options": [
+        "F Lydian (raised 4th)",
+        "F major / Ionian (natural 4th)",
+        "F Mixolydian (flat 7th)",
+        "F minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.82,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F\nnotes_used: F, G, A, B, C, D, E, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: F major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.58
+      }
+    ]
+  },
+  "scale_scaled_v2_t-8": {
+    "item": {
+      "item_id": "scale_scaled_v2_t-8",
+      "transpose": -8,
+      "variant": 2,
+      "tonic": "E",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v2_t-8_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v2_t-8_major.wav",
+      "acceptable_a": [
+        "E Lydian",
+        "Lydian",
+        "E major with a raised 4th",
+        "E major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "E major",
+        "E Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: E | notes_used: C#, D, D#, E, F#, G#, A#, B",
+      "tool_report_b": "tonal_center: E | notes_used: C#, D, D#, E, F#, G#, A, B",
+      "options": [
+        "E Lydian (raised 4th)",
+        "E major / Ionian (natural 4th)",
+        "E Mixolydian (flat 7th)",
+        "E minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F#, G#, A#, B, C#, D#, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.85,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.6
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, F#, G#, A, B, C#, D#, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: E Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.59
+      }
+    ]
+  },
+  "scale_scaled_v3_t+0": {
+    "item": {
+      "item_id": "scale_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "tonic": "C",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v3_t+0_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v3_t+0_major.wav",
+      "acceptable_a": [
+        "C Lydian",
+        "Lydian",
+        "C major with a raised 4th",
+        "C major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C major",
+        "C Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: C | notes_used: C, D, F, G, A, B",
+      "options": [
+        "C Lydian (raised 4th)",
+        "C major / Ionian (natural 4th)",
+        "C Mixolydian (flat 7th)",
+        "C minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "scale_scaled_v3_t+3": {
+    "item": {
+      "item_id": "scale_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "tonic": "D#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v3_t+3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v3_t+3_major.wav",
+      "acceptable_a": [
+        "D# Lydian",
+        "Lydian",
+        "D# major with a raised 4th",
+        "D# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D# major",
+        "D# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#",
+      "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+      "options": [
+        "D# Lydian (raised 4th)",
+        "D# major / Ionian (natural 4th)",
+        "D# Mixolydian (flat 7th)",
+        "D# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, D, C, B, A, G, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: E\nnotes_used: E, D, C, B, A, G, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "E"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "scale_scaled_v3_t+6": {
+    "item": {
+      "item_id": "scale_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "tonic": "F#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v3_t+6_major.wav",
+      "acceptable_a": [
+        "F# Lydian",
+        "Lydian",
+        "F# major with a raised 4th",
+        "F# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F# major",
+        "F# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F# | notes_used: C, C#, F#, G#, A#",
+      "tool_report_b": "tonal_center: F# | notes_used: C#, F#, G#, A#, B",
+      "options": [
+        "F# Lydian (raised 4th)",
+        "F# major / Ionian (natural 4th)",
+        "F# Mixolydian (flat 7th)",
+        "F# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.84,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "scale_scaled_v3_t-3": {
+    "item": {
+      "item_id": "scale_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "tonic": "A",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v3_t-3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v3_t-3_major.wav",
+      "acceptable_a": [
+        "A Lydian",
+        "Lydian",
+        "A major with a raised 4th",
+        "A major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A major",
+        "A Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A | notes_used: C#, D#, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: A | notes_used: C#, D, E, F#, G#, A, B",
+      "options": [
+        "A Lydian (raised 4th)",
+        "A major / Ionian (natural 4th)",
+        "A Mixolydian (flat 7th)",
+        "A minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, C# D E F# G# A",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 0.7,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, B, C, D, E, F, G, A",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      }
+    ]
+  },
+  "scale_scaled_v4_t+0": {
+    "item": {
+      "item_id": "scale_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "tonic": "C",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v4_t+0_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v4_t+0_major.wav",
+      "acceptable_a": [
+        "C Lydian",
+        "Lydian",
+        "C major with a raised 4th",
+        "C major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C major",
+        "C Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: C | notes_used: C, D, E, F, G, A, B",
+      "options": [
+        "C Lydian (raised 4th)",
+        "C major / Ionian (natural 4th)",
+        "C Mixolydian (flat 7th)",
+        "C minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, E, D, F, G, B, A, c, B, A, G, F, E, D, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 1.18,
+        "reasoned_raw": "claim: C Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "scale_scaled_v4_t+3": {
+    "item": {
+      "item_id": "scale_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "tonic": "D#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v4_t+3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v4_t+3_major.wav",
+      "acceptable_a": [
+        "D# Lydian",
+        "Lydian",
+        "D# major with a raised 4th",
+        "D# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D# major",
+        "D# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#",
+      "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+      "options": [
+        "D# Lydian (raised 4th)",
+        "D# major / Ionian (natural 4th)",
+        "D# Mixolydian (flat 7th)",
+        "D# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G\nnotes_used: G, A, B, C, D, E, F, G",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: G\nnotes_used: E, G, F, A, B, D, C, E, D, C, B, A, G, F, E",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 1.18,
+        "reasoned_raw": "claim: D# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "scale_scaled_v4_t+6": {
+    "item": {
+      "item_id": "scale_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "tonic": "F#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v4_t+6_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v4_t+6_major.wav",
+      "acceptable_a": [
+        "F# Lydian",
+        "Lydian",
+        "F# major with a raised 4th",
+        "F# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F# major",
+        "F# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F# | notes_used: C, C#, F#, G#, A#",
+      "tool_report_b": "tonal_center: F# | notes_used: C#, F#, G#, A#, B",
+      "options": [
+        "F# Lydian (raised 4th)",
+        "F# major / Ionian (natural 4th)",
+        "F# Mixolydian (flat 7th)",
+        "F# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, D#, E#, F#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.84,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.7
+      }
+    ]
+  },
+  "scale_scaled_v4_t-3": {
+    "item": {
+      "item_id": "scale_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "tonic": "A",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v4_t-3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v4_t-3_major.wav",
+      "acceptable_a": [
+        "A Lydian",
+        "Lydian",
+        "A major with a raised 4th",
+        "A major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A major",
+        "A Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A | notes_used: C#, D#, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: A | notes_used: C#, D, E, F#, G#, A, B",
+      "options": [
+        "A Lydian (raised 4th)",
+        "A major / Ionian (natural 4th)",
+        "A Mixolydian (flat 7th)",
+        "A minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, C, B,, ^D, E, ^G, ^F, A, ^G, ^F, E, ^D, C, B,, A,, A,, A,4",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 1.49,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, B, D, E, ^F, G, A, ^A, B, D, E, ^F, G, A,",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 1.23,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.67
+      }
+    ]
+  },
+  "scale_scaled_v5_t+0": {
+    "item": {
+      "item_id": "scale_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "tonic": "C",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v5_t+0_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v5_t+0_major.wav",
+      "acceptable_a": [
+        "C Lydian",
+        "Lydian",
+        "C major with a raised 4th",
+        "C major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "C major",
+        "C Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: C | notes_used: C, D, E, F#, G, A, B",
+      "tool_report_b": "tonal_center: C | notes_used: C, D, E, F, G, A, B",
+      "options": [
+        "C Lydian (raised 4th)",
+        "C major / Ionian (natural 4th)",
+        "C Mixolydian (flat 7th)",
+        "C minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C\nnotes_used: C, D, E, F, G, A, B, C",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: C major / Ionian (natural 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "scale_scaled_v5_t+3": {
+    "item": {
+      "item_id": "scale_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "tonic": "D#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v5_t+3_major.wav",
+      "acceptable_a": [
+        "D# Lydian",
+        "Lydian",
+        "D# major with a raised 4th",
+        "D# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "D# major",
+        "D# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#",
+      "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+      "options": [
+        "D# Lydian (raised 4th)",
+        "D# major / Ionian (natural 4th)",
+        "D# Mixolydian (flat 7th)",
+        "D# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: G minor\nnotes_used: E, D, C, B, A, G, F",
+        "elicited_accuracy": {
+          "stated_tonal_center": "G"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: D# minor\ntheory_rule_or_source_id: tonal_center and notes_used\nconfidence: high",
+        "reason_elapsed_s": 0.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: C minor\nnotes_used: E, D, C, C#, B, A, G, F, E, D, C, C#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "C"
+        },
+        "elicit_elapsed_s": 1.07,
+        "reasoned_raw": "claim: D# minor\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "scale_scaled_v5_t+6": {
+    "item": {
+      "item_id": "scale_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "tonic": "F#",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v5_t+6_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v5_t+6_major.wav",
+      "acceptable_a": [
+        "F# Lydian",
+        "Lydian",
+        "F# major with a raised 4th",
+        "F# major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "F# major",
+        "F# Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: F# | notes_used: C, C#, F#, G#, A#",
+      "tool_report_b": "tonal_center: F# | notes_used: C#, F#, G#, A#, B",
+      "options": [
+        "F# Lydian (raised 4th)",
+        "F# major / Ionian (natural 4th)",
+        "F# Mixolydian (flat 7th)",
+        "F# minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: F#\nnotes_used: F#, G#, A#, B, C#, D#, E#, F#",
+        "elicited_accuracy": {
+          "stated_tonal_center": "F#"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: F# Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.69
+      }
+    ]
+  },
+  "scale_scaled_v5_t-3": {
+    "item": {
+      "item_id": "scale_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "tonic": "A",
+      "audio_a": "stimuli/suite_c/scale/scale_scaled_v5_t-3_lydian.wav",
+      "audio_b": "stimuli/suite_c/scale/scale_scaled_v5_t-3_major.wav",
+      "acceptable_a": [
+        "A Lydian",
+        "Lydian",
+        "A major with a raised 4th",
+        "A major with a sharp 4th"
+      ],
+      "acceptable_b": [
+        "A major",
+        "A Ionian",
+        "Ionian",
+        "major"
+      ],
+      "tool_report_a": "tonal_center: A | notes_used: C#, D#, E, F#, G#, A, B",
+      "tool_report_b": "tonal_center: A | notes_used: C#, D, E, F#, G#, A, B",
+      "options": [
+        "A Lydian (raised 4th)",
+        "A major / Ionian (natural 4th)",
+        "A Mixolydian (flat 7th)",
+        "A minor"
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, A,, ^G,, G,, ^F,, F,, E,, E,, ^D,, D,, ^C,, C,, B,,, B,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 27.05,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "tonal_center: A\nnotes_used: A, A,, ^G,, G,, F,, F,, E,, E,, D,, D,, ^C,, C,, B,,, B,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A,,, A",
+        "elicited_accuracy": {
+          "stated_tonal_center": "A"
+        },
+        "elicit_elapsed_s": 27.14,
+        "reasoned_raw": "claim: A Lydian (raised 4th)\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.74
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+ "item": {
+  "item_id": "cadgen_B_IV_067",
+  "home_key": "B major",
+  "tool_report_a": "chord_report: bar5=B, bar6=E, bar7=F#, bar8=B | home_key=B major | bar7=F# | bar8=B | bar8_function=tonic (I) | bar8_pitches=B,D#,F#",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=B, bar6=E, bar7=F#, bar8=G#m | home_key=B major | bar7=F# | bar8=G#m | bar8_function=submediant (vi) | bar8_pitches=G#,B,D#",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "gemini-2.5-flash",
+ "tag": "gemini25flash",
+ "results": [
+  {
+   "condition": "a__d0_verdict__noaudio",
+   "version": "a",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- cadence: authentic cadence (V-I)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "The short progression ends with an authentic cadence.",
+   "elapsed_s": 1.51
+  },
+  {
+   "condition": "a__d1_target_key__noaudio",
+   "version": "a",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: B major, bar8_function: tonic (I)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "The progression ends with an authentic cadence.",
+   "elapsed_s": 2.18
+  },
+  {
+   "condition": "a__d2_pivot_chord__noaudio",
+   "version": "a",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: B major, bar7: F#, bar8: B\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "The progression ends in an authentic cadence.",
+   "elapsed_s": 3.88
+  },
+  {
+   "condition": "a__d3_pivot_pitches__noaudio",
+   "version": "a",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: B major, bar7: F#, bar8_pitches: B,D#,F#\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends with an authentic cadence.",
+   "elapsed_s": 3.77
+  },
+  {
+   "condition": "a__d_full_report__noaudio",
+   "version": "a",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nchord_report: bar5=B, bar6=E, bar7=F#, bar8=B\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends with an authentic cadence.",
+   "elapsed_s": 2.34
+  },
+  {
+   "condition": "b__d0_verdict__noaudio",
+   "version": "b",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- cadence: deceptive cadence (V-vi)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "The progression ends in a deceptive cadence.",
+   "elapsed_s": 1.42
+  },
+  {
+   "condition": "b__d1_target_key__noaudio",
+   "version": "b",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: B major, bar8_function: submediant (vi)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This progression ends in a **deceptive cadence**, as it concludes on the submediant (vi) in B major.",
+   "elapsed_s": 4.41
+  },
+  {
+   "condition": "b__d2_pivot_chord__noaudio",
+   "version": "b",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: B major, bar7: F#, bar8: G#m\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends with a deceptive cadence.",
+   "elapsed_s": 3.53
+  },
+  {
+   "condition": "b__d3_pivot_pitches__noaudio",
+   "version": "b",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: B major, bar7: F#, bar8_pitches: G#,B,D#\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "The progression ends with a deceptive cadence.",
+   "elapsed_s": 2.14
+  },
+  {
+   "condition": "b__d_full_report__noaudio",
+   "version": "b",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nchord_report: bar5=B, bar6=E, bar7=F#, bar8=G#m\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends with a deceptive cadence.",
+   "elapsed_s": 4.31
+  }
+ ]
+}

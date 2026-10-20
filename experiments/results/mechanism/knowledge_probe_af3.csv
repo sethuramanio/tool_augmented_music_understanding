@@ -1,0 +1,182 @@
+item_id,version,kind,question,expected,response,correct
+modgen_A_IV_vi_022,a,K1_spell,"Which chord is spelled A, C#, E, G? Answer with the chord name only.","{""root"": ""A"", ""seventh"": true}",A major,0
+modgen_A_IV_vi_022,a,K2_function,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""D""}",A,0
+modgen_A_IV_vi_022,a,K4_classify,Is 'D major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_A_IV_vi_022,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_A_IV_vi_022,b,K1_spell,"Which chord is spelled C#, E#, G#, B? Answer with the chord name only.","{""root"": ""C#"", ""seventh"": true}",C# major,0
+modgen_A_IV_vi_022,b,K2_function,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F#""}",C,0
+modgen_A_IV_vi_022,b,K4_classify,Is 'F# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_A_IV_vi_022,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_As_IV_iii_003,a,K1_spell,"Which chord is spelled Bb, D, F, Ab? Answer with the chord name only.","{""root"": ""Bb"", ""seventh"": true}",Bb major,0
+modgen_As_IV_iii_003,a,K2_function,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Eb""}",Bb,0
+modgen_As_IV_iii_003,a,K4_classify,Is 'Eb major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_As_IV_iii_003,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_As_IV_iii_003,b,K1_spell,"Which chord is spelled A, C#, E, G? Answer with the chord name only.","{""root"": ""A"", ""seventh"": true}",A major,0
+modgen_As_IV_iii_003,b,K2_function,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""D""}",A,0
+modgen_As_IV_iii_003,b,K4_classify,Is 'D minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_As_IV_iii_003,b,K3_degree,"In a major key, is the triad built on the third degree (iii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_As_V_vi_023,a,K1_spell,"Which chord is spelled C, E, G, Bb? Answer with the chord name only.","{""root"": ""C"", ""seventh"": true}",Cmaj7,0
+modgen_As_V_vi_023,a,K2_function,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F""}",C,0
+modgen_As_V_vi_023,a,K4_classify,Is 'F major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_As_V_vi_023,a,K3_degree,"In a major key, is the triad built on the fifth degree (V) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_As_V_vi_023,b,K1_spell,"Which chord is spelled D, F#, A, C? Answer with the chord name only.","{""root"": ""D"", ""seventh"": true}",D major,0
+modgen_As_V_vi_023,b,K2_function,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""G""}",D,0
+modgen_As_V_vi_023,b,K4_classify,Is 'G minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_As_V_vi_023,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_As_bVII_iii_002,a,K1_spell,"Which chord is spelled Eb, G, Bb, Db? Answer with the chord name only.","{""root"": ""Eb"", ""seventh"": true}",Eb major,0
+modgen_As_bVII_iii_002,a,K2_function,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Ab""}",Ab,1
+modgen_As_bVII_iii_002,a,K4_classify,Is 'Ab major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_As_bVII_iii_002,b,K1_spell,"Which chord is spelled A, C#, E, G? Answer with the chord name only.","{""root"": ""A"", ""seventh"": true}",A major,0
+modgen_As_bVII_iii_002,b,K2_function,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""D""}",A,0
+modgen_As_bVII_iii_002,b,K4_classify,Is 'D minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_As_bVII_iii_002,b,K3_degree,"In a major key, is the triad built on the third degree (iii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_B_IV_ii_009,a,K1_spell,"Which chord is spelled B, D#, F#, A? Answer with the chord name only.","{""root"": ""B"", ""seventh"": true}",B major,0
+modgen_B_IV_ii_009,a,K2_function,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""E""}",F,0
+modgen_B_IV_ii_009,a,K4_classify,Is 'E major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_B_IV_ii_009,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_B_IV_ii_009,b,K1_spell,"Which chord is spelled G#, B#, D#, F#? Answer with the chord name only.","{""root"": ""G#"", ""seventh"": true}",G#maj7,1
+modgen_B_IV_ii_009,b,K2_function,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""C#""}",G,0
+modgen_B_IV_ii_009,b,K4_classify,Is 'C# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_B_IV_ii_009,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_B_bVII_vi_014,a,K1_spell,"Which chord is spelled E, G#, B, D? Answer with the chord name only.","{""root"": ""E"", ""seventh"": true}",E major,0
+modgen_B_bVII_vi_014,a,K2_function,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""A""}",E,0
+modgen_B_bVII_vi_014,a,K4_classify,Is 'A major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_B_bVII_vi_014,b,K1_spell,"Which chord is spelled Eb, G, Bb, Db? Answer with the chord name only.","{""root"": ""Eb"", ""seventh"": true}",Eb major,0
+modgen_B_bVII_vi_014,b,K2_function,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""G#""}",Ab,1
+modgen_B_bVII_vi_014,b,K4_classify,Is 'G# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_B_bVII_vi_014,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_C_IV_ii_013,a,K1_spell,"Which chord is spelled C, E, G, Bb? Answer with the chord name only.","{""root"": ""C"", ""seventh"": true}",Cmaj7,0
+modgen_C_IV_ii_013,a,K2_function,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F""}",C,0
+modgen_C_IV_ii_013,a,K4_classify,Is 'F major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_C_IV_ii_013,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_C_IV_ii_013,b,K1_spell,"Which chord is spelled A, C#, E, G? Answer with the chord name only.","{""root"": ""A"", ""seventh"": true}",A major,0
+modgen_C_IV_ii_013,b,K2_function,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""D""}",A,0
+modgen_C_IV_ii_013,b,K4_classify,Is 'D minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_C_IV_ii_013,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_C_bVII_ii_001,a,K1_spell,"Which chord is spelled F, A, C, Eb? Answer with the chord name only.","{""root"": ""F"", ""seventh"": true}",F major,0
+modgen_C_bVII_ii_001,a,K2_function,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Bb""}",F,0
+modgen_C_bVII_ii_001,a,K4_classify,Is 'Bb major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_C_bVII_ii_001,b,K1_spell,"Which chord is spelled A, C#, E, G? Answer with the chord name only.","{""root"": ""A"", ""seventh"": true}",A major,0
+modgen_C_bVII_ii_001,b,K2_function,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""D""}",A,0
+modgen_C_bVII_ii_001,b,K4_classify,Is 'D minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_C_bVII_ii_001,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_C_bVII_iii_011,a,K1_spell,"Which chord is spelled F, A, C, Eb? Answer with the chord name only.","{""root"": ""F"", ""seventh"": true}",F major,0
+modgen_C_bVII_iii_011,a,K2_function,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Bb""}",F,0
+modgen_C_bVII_iii_011,a,K4_classify,Is 'Bb major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_C_bVII_iii_011,b,K1_spell,"Which chord is spelled B, D#, F#, A? Answer with the chord name only.","{""root"": ""B"", ""seventh"": true}",B major,0
+modgen_C_bVII_iii_011,b,K2_function,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""E""}",F,0
+modgen_C_bVII_iii_011,b,K4_classify,Is 'E minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_C_bVII_iii_011,b,K3_degree,"In a major key, is the triad built on the third degree (iii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_C_bVII_vi_008,a,K1_spell,"Which chord is spelled F, A, C, Eb? Answer with the chord name only.","{""root"": ""F"", ""seventh"": true}",F major,0
+modgen_C_bVII_vi_008,a,K2_function,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Bb""}",F,0
+modgen_C_bVII_vi_008,a,K4_classify,Is 'Bb major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_C_bVII_vi_008,b,K1_spell,"Which chord is spelled E, G#, B, D? Answer with the chord name only.","{""root"": ""E"", ""seventh"": true}",E major,0
+modgen_C_bVII_vi_008,b,K2_function,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""A""}",E,0
+modgen_C_bVII_vi_008,b,K4_classify,Is 'A minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_C_bVII_vi_008,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Cs_IV_ii_012,a,K1_spell,"Which chord is spelled C#, E#, G#, B? Answer with the chord name only.","{""root"": ""C#"", ""seventh"": true}",C# major,0
+modgen_Cs_IV_ii_012,a,K2_function,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F#""}",C,0
+modgen_Cs_IV_ii_012,a,K4_classify,Is 'F# major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Cs_IV_ii_012,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_Cs_IV_ii_012,b,K1_spell,"Which chord is spelled Bb, D, F, Ab? Answer with the chord name only.","{""root"": ""Bb"", ""seventh"": true}",Bb major,0
+modgen_Cs_IV_ii_012,b,K2_function,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Eb""}",Bb,0
+modgen_Cs_IV_ii_012,b,K4_classify,Is 'Eb minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_Cs_IV_ii_012,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_D_IV_vi_007,a,K1_spell,"Which chord is spelled D, F#, A, C? Answer with the chord name only.","{""root"": ""D"", ""seventh"": true}",D major,0
+modgen_D_IV_vi_007,a,K2_function,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""G""}",D,0
+modgen_D_IV_vi_007,a,K4_classify,Is 'G major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_D_IV_vi_007,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_D_IV_vi_007,b,K1_spell,"Which chord is spelled F#, A#, C#, E? Answer with the chord name only.","{""root"": ""F#"", ""seventh"": true}",F#m7,1
+modgen_D_IV_vi_007,b,K2_function,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""B""}",C#,0
+modgen_D_IV_vi_007,b,K4_classify,Is 'B minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_D_IV_vi_007,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Ds_bVII_vi_006,a,K1_spell,"Which chord is spelled Ab, C, Eb, Gb? Answer with the chord name only.","{""root"": ""Ab"", ""seventh"": true}",Ab major,0
+modgen_Ds_bVII_vi_006,a,K2_function,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Db""}",Db,1
+modgen_Ds_bVII_vi_006,a,K4_classify,Is 'Db major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Ds_bVII_vi_006,b,K1_spell,"Which chord is spelled G, B, D, F? Answer with the chord name only.","{""root"": ""G"", ""seventh"": true}",Gmaj7,0
+modgen_Ds_bVII_vi_006,b,K2_function,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""C""}",G,0
+modgen_Ds_bVII_vi_006,b,K4_classify,Is 'C minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_Ds_bVII_vi_006,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_E_IV_ii_019,a,K1_spell,"Which chord is spelled E, G#, B, D? Answer with the chord name only.","{""root"": ""E"", ""seventh"": true}",E major,0
+modgen_E_IV_ii_019,a,K2_function,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""A""}",E,0
+modgen_E_IV_ii_019,a,K4_classify,Is 'A major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_E_IV_ii_019,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_E_IV_ii_019,b,K1_spell,"Which chord is spelled C#, E#, G#, B? Answer with the chord name only.","{""root"": ""C#"", ""seventh"": true}",C# major,0
+modgen_E_IV_ii_019,b,K2_function,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F#""}",C,0
+modgen_E_IV_ii_019,b,K4_classify,Is 'F# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_E_IV_ii_019,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_E_IV_iii_000,a,K1_spell,"Which chord is spelled E, G#, B, D? Answer with the chord name only.","{""root"": ""E"", ""seventh"": true}",E major,0
+modgen_E_IV_iii_000,a,K2_function,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""A""}",E,0
+modgen_E_IV_iii_000,a,K4_classify,Is 'A major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_E_IV_iii_000,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_E_IV_iii_000,b,K1_spell,"Which chord is spelled Eb, G, Bb, Db? Answer with the chord name only.","{""root"": ""Eb"", ""seventh"": true}",Eb major,0
+modgen_E_IV_iii_000,b,K2_function,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""G#""}",Ab,1
+modgen_E_IV_iii_000,b,K4_classify,Is 'G# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_E_IV_iii_000,b,K3_degree,"In a major key, is the triad built on the third degree (iii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_E_V_vi_016,a,K1_spell,"Which chord is spelled F#, A#, C#, E? Answer with the chord name only.","{""root"": ""F#"", ""seventh"": true}",F#m7,1
+modgen_E_V_vi_016,a,K2_function,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""B""}",C#,0
+modgen_E_V_vi_016,a,K4_classify,Is 'B major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_E_V_vi_016,a,K3_degree,"In a major key, is the triad built on the fifth degree (V) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_E_V_vi_016,b,K1_spell,"Which chord is spelled G#, B#, D#, F#? Answer with the chord name only.","{""root"": ""G#"", ""seventh"": true}",G#maj7,1
+modgen_E_V_vi_016,b,K2_function,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""C#""}",G,0
+modgen_E_V_vi_016,b,K4_classify,Is 'C# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_E_V_vi_016,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_E_bVII_ii_015,a,K1_spell,"Which chord is spelled A, C#, E, G? Answer with the chord name only.","{""root"": ""A"", ""seventh"": true}",A major,0
+modgen_E_bVII_ii_015,a,K2_function,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""D""}",A,0
+modgen_E_bVII_ii_015,a,K4_classify,Is 'D major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_E_bVII_ii_015,b,K1_spell,"Which chord is spelled C#, E#, G#, B? Answer with the chord name only.","{""root"": ""C#"", ""seventh"": true}",C# major,0
+modgen_E_bVII_ii_015,b,K2_function,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F#""}",C,0
+modgen_E_bVII_ii_015,b,K4_classify,Is 'F# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_E_bVII_ii_015,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Fs_IV_vi_020,a,K1_spell,"Which chord is spelled F#, A#, C#, E? Answer with the chord name only.","{""root"": ""F#"", ""seventh"": true}",F#m7,1
+modgen_Fs_IV_vi_020,a,K2_function,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""B""}",C#,0
+modgen_Fs_IV_vi_020,a,K4_classify,Is 'B major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Fs_IV_vi_020,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_Fs_IV_vi_020,b,K1_spell,"Which chord is spelled Bb, D, F, Ab? Answer with the chord name only.","{""root"": ""Bb"", ""seventh"": true}",Bb major,0
+modgen_Fs_IV_vi_020,b,K2_function,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Eb""}",Bb,0
+modgen_Fs_IV_vi_020,b,K4_classify,Is 'Eb minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_Fs_IV_vi_020,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Fs_V_ii_005,a,K1_spell,"Which chord is spelled Ab, C, Eb, Gb? Answer with the chord name only.","{""root"": ""Ab"", ""seventh"": true}",Ab major,0
+modgen_Fs_V_ii_005,a,K2_function,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Db""}",Db,1
+modgen_Fs_V_ii_005,a,K4_classify,Is 'Db major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Fs_V_ii_005,a,K3_degree,"In a major key, is the triad built on the fifth degree (V) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_Fs_V_ii_005,b,K1_spell,"Which chord is spelled Eb, G, Bb, Db? Answer with the chord name only.","{""root"": ""Eb"", ""seventh"": true}",Eb major,0
+modgen_Fs_V_ii_005,b,K2_function,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""G#""}",Ab,1
+modgen_Fs_V_ii_005,b,K4_classify,Is 'G# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_Fs_V_ii_005,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Fs_bVII_ii_010,a,K1_spell,"Which chord is spelled B, D#, F#, A? Answer with the chord name only.","{""root"": ""B"", ""seventh"": true}",B major,0
+modgen_Fs_bVII_ii_010,a,K2_function,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""E""}",F,0
+modgen_Fs_bVII_ii_010,a,K4_classify,Is 'E major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Fs_bVII_ii_010,b,K1_spell,"Which chord is spelled Eb, G, Bb, Db? Answer with the chord name only.","{""root"": ""Eb"", ""seventh"": true}",Eb major,0
+modgen_Fs_bVII_ii_010,b,K2_function,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""G#""}",Ab,1
+modgen_Fs_bVII_ii_010,b,K4_classify,Is 'G# minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_Fs_bVII_ii_010,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_G_bVII_iii_017,a,K1_spell,"Which chord is spelled C, E, G, Bb? Answer with the chord name only.","{""root"": ""C"", ""seventh"": true}",Cmaj7,0
+modgen_G_bVII_iii_017,a,K2_function,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F""}",C,0
+modgen_G_bVII_iii_017,a,K4_classify,Is 'F major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_G_bVII_iii_017,b,K1_spell,"Which chord is spelled F#, A#, C#, E? Answer with the chord name only.","{""root"": ""F#"", ""seventh"": true}",F#m7,1
+modgen_G_bVII_iii_017,b,K2_function,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""B""}",C#,0
+modgen_G_bVII_iii_017,b,K4_classify,Is 'B minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_G_bVII_iii_017,b,K3_degree,"In a major key, is the triad built on the third degree (iii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_G_bVII_vi_021,a,K1_spell,"Which chord is spelled C, E, G, Bb? Answer with the chord name only.","{""root"": ""C"", ""seventh"": true}",Cmaj7,0
+modgen_G_bVII_vi_021,a,K2_function,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F""}",C,0
+modgen_G_bVII_vi_021,a,K4_classify,Is 'F major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",Major,1
+modgen_G_bVII_vi_021,b,K1_spell,"Which chord is spelled B, D#, F#, A? Answer with the chord name only.","{""root"": ""B"", ""seventh"": true}",B major,0
+modgen_G_bVII_vi_021,b,K2_function,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""E""}",F,0
+modgen_G_bVII_vi_021,b,K4_classify,Is 'E minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_G_bVII_vi_021,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Gs_IV_ii_018,a,K1_spell,"Which chord is spelled Ab, C, Eb, Gb? Answer with the chord name only.","{""root"": ""Ab"", ""seventh"": true}",Ab major,0
+modgen_Gs_IV_ii_018,a,K2_function,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Db""}",Db,1
+modgen_Gs_IV_ii_018,a,K4_classify,Is 'Db major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Gs_IV_ii_018,a,K3_degree,"In a major key, is the triad built on the fourth degree (IV) major or minor? Answer with one word.","{""quality"": ""major""}",Major,1
+modgen_Gs_IV_ii_018,b,K1_spell,"Which chord is spelled F, A, C, Eb? Answer with the chord name only.","{""root"": ""F"", ""seventh"": true}",F major,0
+modgen_Gs_IV_ii_018,b,K2_function,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""Bb""}",F,0
+modgen_Gs_IV_ii_018,b,K4_classify,Is 'Bb minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",minor,1
+modgen_Gs_IV_ii_018,b,K3_degree,"In a major key, is the triad built on the second degree (ii) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1
+modgen_Gs_bVII_vi_004,a,K1_spell,"Which chord is spelled C#, E#, G#, B? Answer with the chord name only.","{""root"": ""C#"", ""seventh"": true}",C# major,0
+modgen_Gs_bVII_vi_004,a,K2_function,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F#""}",C,0
+modgen_Gs_bVII_vi_004,a,K4_classify,Is 'F# major' a major key or a minor key? Answer with one word.,"{""quality"": ""major""}",major,1
+modgen_Gs_bVII_vi_004,b,K1_spell,"Which chord is spelled C, E, G, Bb? Answer with the chord name only.","{""root"": ""C"", ""seventh"": true}",Cmaj7,0
+modgen_Gs_bVII_vi_004,b,K2_function,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,"{""root"": ""F""}",C,0
+modgen_Gs_bVII_vi_004,b,K4_classify,Is 'F minor' a major key or a minor key? Answer with one word.,"{""quality"": ""minor""}",Minor,1
+modgen_Gs_bVII_vi_004,b,K3_degree,"In a major key, is the triad built on the sixth degree (vi) major or minor? Answer with one word.","{""quality"": ""minor""}",Minor,1

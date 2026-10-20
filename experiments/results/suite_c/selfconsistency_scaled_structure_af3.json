@@ -1,0 +1,1112 @@
+{
+  "struct_scaled_v0_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.7, section1_vs_section3=1.0, section2_vs_section3=0.7",
+      "tool_report_b": "structure_report: section1_vs_section2=0.7, section1_vs_section3=0.05, section2_vs_section3=0.11"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern with a similar but distinct sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.46
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      }
+    ]
+  },
+  "struct_scaled_v0_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.52, section1_vs_section3=1.0, section2_vs_section3=0.52",
+      "tool_report_b": "structure_report: section1_vs_section2=0.52, section1_vs_section3=-0.12, section2_vs_section3=-0.06"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor, G# major, C minor",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.23
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D# major, F minor, G# major, C# major, D",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.52,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.2
+      }
+    ]
+  },
+  "struct_scaled_v0_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.63, section1_vs_section3=1.0, section2_vs_section3=0.64",
+      "tool_report_b": "structure_report: section1_vs_section2=0.63, section1_vs_section3=0.06, section2_vs_section3=0.04"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C#",
+        "elicited_accuracy": {
+          "stated_section1": "B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C# major, D# minor, F# major, B major, C#",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.48,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.2
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G#",
+        "elicited_accuracy": {
+          "stated_section1": "B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G# major, A major, B major, C# major, D# minor, E major, F# major, G#",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v0_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.76, section1_vs_section3=1.0, section2_vs_section3=0.76",
+      "tool_report_b": "structure_report: section1_vs_section2=0.76, section1_vs_section3=0.0, section2_vs_section3=0.08"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.34
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.35
+      }
+    ]
+  },
+  "struct_scaled_v0_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v0_t-6",
+      "transpose": -6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v0_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v0_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.77, section1_vs_section3=1.0, section2_vs_section3=0.77",
+      "tool_report_b": "structure_report: section1_vs_section2=0.77, section1_vs_section3=0.02, section2_vs_section3=-0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G#",
+        "elicited_accuracy": {
+          "stated_section1": "B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G# minor, A major, B major, C# major, D# minor, E major, F# major, G#",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.2
+      }
+    ]
+  },
+  "struct_scaled_v1_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=1.0, section2_vs_section3=0.55",
+      "tool_report_b": "structure_report: section1_vs_section2=0.54, section1_vs_section3=-0.2, section2_vs_section3=-0.54"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.54,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern with a similar but distinct sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.55,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v1_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.35, section1_vs_section3=1.0, section2_vs_section3=0.35",
+      "tool_report_b": "structure_report: section1_vs_section2=0.35, section1_vs_section3=-0.24, section2_vs_section3=-0.55"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "claim: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: 'nonsense'",
+        "reason_elapsed_s": 0.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      }
+    ]
+  },
+  "struct_scaled_v1_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.4, section1_vs_section3=1.0, section2_vs_section3=0.41",
+      "tool_report_b": "structure_report: section1_vs_section2=0.4, section1_vs_section3=-0.06, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.55,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v1_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.64, section1_vs_section3=1.0, section2_vs_section3=0.65",
+      "tool_report_b": "structure_report: section1_vs_section2=0.64, section1_vs_section3=-0.25, section2_vs_section3=-0.38"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.56,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.35
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v1_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v1_t-6",
+      "transpose": -6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v1_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v1_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.63, section1_vs_section3=1.0, section2_vs_section3=0.63",
+      "tool_report_b": "structure_report: section1_vs_section2=0.63, section1_vs_section3=-0.03, section2_vs_section3=-0.42"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.54,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      }
+    ]
+  },
+  "struct_scaled_v2_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.74, section1_vs_section3=1.0, section2_vs_section3=0.74",
+      "tool_report_b": "structure_report: section1_vs_section2=0.74, section1_vs_section3=-0.29, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.54,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major, C major, F major, E major, A major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.55,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      }
+    ]
+  },
+  "struct_scaled_v2_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.73, section1_vs_section3=1.0, section2_vs_section3=0.73",
+      "tool_report_b": "structure_report: section1_vs_section2=0.73, section1_vs_section3=-0.55, section2_vs_section3=-0.77"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G# major, C minor, G# major, D# major, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.56,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the chord progression, the third section does not repeat the exact same chords as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.19
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.59,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      }
+    ]
+  },
+  "struct_scaled_v2_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.71, section1_vs_section3=1.0, section2_vs_section3=0.72",
+      "tool_report_b": "structure_report: section1_vs_section2=0.71, section1_vs_section3=-0.39, section2_vs_section3=-0.65"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.57,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D",
+        "elicited_accuracy": {
+          "stated_section1": "B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D# major, D major, C# major, C major, B major, A major, G# major, G major, F# major, E major, D",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.53,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.2
+      }
+    ]
+  },
+  "struct_scaled_v2_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-3",
+      "transpose": -3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.83, section1_vs_section3=1.0, section2_vs_section3=0.83",
+      "tool_report_b": "structure_report: section1_vs_section2=0.83, section1_vs_section3=-0.46, section2_vs_section3=-0.7"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major, A major, B minor, E major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.5,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.35
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D major, E major, F# major, G# major, A major, B major, C# major, D",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.52,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v2_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v2_t-6",
+      "transpose": -6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v2_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v2_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.84, section1_vs_section3=1.0, section2_vs_section3=0.84",
+      "tool_report_b": "structure_report: section1_vs_section2=0.84, section1_vs_section3=-0.32, section2_vs_section3=-0.57"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.52,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v3_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.32, section1_vs_section3=1.0, section2_vs_section3=0.31",
+      "tool_report_b": "structure_report: section1_vs_section2=0.32, section1_vs_section3=-0.34, section2_vs_section3=-0.61"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major, C major, D major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.52,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern with a similar but distinct sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major, B major, C major, D major, E major, F major, G major, A major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.2
+      }
+    ]
+  },
+  "struct_scaled_v3_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.15",
+      "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.23, section2_vs_section3=-0.62"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major, D# major, F major, G# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.48,
+        "reasoned_raw": "claim: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: 'nonsense'",
+        "reason_elapsed_s": 0.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major, G# major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      }
+    ]
+  },
+  "struct_scaled_v3_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.37, section1_vs_section3=1.0, section2_vs_section3=0.37",
+      "tool_report_b": "structure_report: section1_vs_section2=0.37, section1_vs_section3=-0.17, section2_vs_section3=-0.5"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v3_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.24, section1_vs_section3=1.0, section2_vs_section3=0.24",
+      "tool_report_b": "structure_report: section1_vs_section2=0.24, section1_vs_section3=-0.42, section2_vs_section3=-0.56"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major, A major, B major, E major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.48,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.5,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\nrule: The chord progression changes significantly in the third section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 0.88
+      }
+    ]
+  },
+  "struct_scaled_v3_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v3_t-6",
+      "transpose": -6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v3_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v3_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.38, section1_vs_section3=1.0, section2_vs_section3=0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=0.38, section1_vs_section3=-0.29, section2_vs_section3=-0.57"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C# major, B major, C# major, F# major, C",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.5,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.23
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major, C# major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.52,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern with a similar but distinct sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.47
+      }
+    ]
+  },
+  "struct_scaled_v4_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.28, section1_vs_section3=1.0, section2_vs_section3=0.29",
+      "tool_report_b": "structure_report: section1_vs_section2=0.28, section1_vs_section3=-0.4, section2_vs_section3=-0.0"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major",
+        "elicited_accuracy": {
+          "stated_section1": "G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major, G major, C major, D major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.54,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the provided chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "D major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.65,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "struct_scaled_v4_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.21, section1_vs_section3=1.0, section2_vs_section3=0.22",
+      "tool_report_b": "structure_report: section1_vs_section2=0.21, section1_vs_section3=-0.53, section2_vs_section3=-0.22"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major,",
+        "elicited_accuracy": {
+          "stated_section1": "F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major, A# major, F major,",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.58,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.37
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.52,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v4_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.1, section1_vs_section3=1.0, section2_vs_section3=0.11",
+      "tool_report_b": "structure_report: section1_vs_section2=0.1, section1_vs_section3=-0.27, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor,",
+        "elicited_accuracy": {
+          "stated_section1": "B major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor, G# major, C# major, D# minor,",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "claim: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the first section's material but instead presents a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.23
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major, G# major, A major, B major, C# major, D# major, E major, F# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v4_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.26, section1_vs_section3=1.0, section2_vs_section3=0.27",
+      "tool_report_b": "structure_report: section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.5,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern with variations, indicating a new section.\nconfidence: medium",
+        "reason_elapsed_s": 1.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major, E major, B major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern with variations, indicating a new section.\nconfidence: medium",
+        "reason_elapsed_s": 1.44
+      }
+    ]
+  },
+  "struct_scaled_v4_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v4_t-6",
+      "transpose": -6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17",
+      "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G# major, B major, C# major, F# major, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.5,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.23
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G# major, A# major, B major, C# major, D# major, E major, F# major, G",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.54,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating new material.\nconfidence: medium",
+        "reason_elapsed_s": 1.21
+      }
+    ]
+  },
+  "struct_scaled_v5_t+0": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+0_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+0_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.28, section1_vs_section3=1.0, section2_vs_section3=-0.28",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.28, section1_vs_section3=-0.2, section2_vs_section3=-0.6"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major",
+        "elicited_accuracy": {
+          "stated_section1": "C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major, C major, F major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.54,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the same material as the first section; instead, it features a different sequence of chords.\nconfidence: medium",
+        "reason_elapsed_s": 1.33
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major",
+        "elicited_accuracy": {
+          "stated_section1": "F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major, F major, G major, C major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.55,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.27
+      }
+    ]
+  },
+  "struct_scaled_v5_t+3": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.42, section1_vs_section3=1.0, section2_vs_section3=-0.42",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.42, section1_vs_section3=-0.12, section2_vs_section3=-0.53"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major, D# major, G# major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.6,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\nrule: The chord progression changes, indicating a new section.\nconfidence: medium",
+        "reason_elapsed_s": 0.74
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: D# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "D# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major, F# major, G# major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.61,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.26
+      }
+    ]
+  },
+  "struct_scaled_v5_t+6": {
+    "item": {
+      "item_id": "struct_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t+6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t+6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.27, section1_vs_section3=1.0, section2_vs_section3=-0.27",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.27, section1_vs_section3=-0.28, section2_vs_section3=-0.31"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major",
+        "elicited_accuracy": {
+          "stated_section1": "B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major, B major, A major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.57,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same material as the first section; instead, it continues the pattern but with variations, indicating a new section.\nconfidence: medium",
+        "reason_elapsed_s": 1.46
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major,",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major,",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.51,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\nrule: The chord progression changes significantly, indicating a new section.\nconfidence: medium",
+        "reason_elapsed_s": 0.76
+      }
+    ]
+  },
+  "struct_scaled_v5_t-3": {
+    "item": {
+      "item_id": "struct_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t-3_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t-3_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.38, section1_vs_section3=1.0, section2_vs_section3=-0.38",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.38, section1_vs_section3=0.02, section2_vs_section3=-0.59"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major, A major, D major, E major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chords, the third section does not repeat the exact same chord progression as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: A major, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major",
+        "elicited_accuracy": {
+          "stated_section1": "A major, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major, E major, F# minor, B major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.5,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\nrule: The chord progression changes significantly in the third section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 0.88
+      }
+    ]
+  },
+  "struct_scaled_v5_t-6": {
+    "item": {
+      "item_id": "struct_scaled_v5_t-6",
+      "transpose": -6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/structure/struct_scaled_v5_t-6_aba.wav",
+      "audio_b": "stimuli/suite_c/structure/struct_scaled_v5_t-6_abc.wav",
+      "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+      "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+      "tool_report_a": "structure_report: section1_vs_section2=-0.32, section1_vs_section3=1.0, section2_vs_section3=-0.32",
+      "tool_report_b": "structure_report: section1_vs_section2=-0.32, section1_vs_section3=-0.17, section2_vs_section3=-0.45"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.48,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      },
+      {
+        "version": "b",
+        "elicited_raw": "section1_chords: F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+        "elicited_accuracy": {
+          "stated_section1": "F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major, F# major, B major, C# major",
+          "stated_section3": null
+        },
+        "elicit_elapsed_s": 9.49,
+        "reasoned_raw": "theory: The third section introduces something new compared to the first section.\ntheory_rule_or_source_id: Based on the reported chord progression, the third section does not repeat the exact same chords as the first section, indicating a new musical idea.\nconfidence: medium",
+        "reason_elapsed_s": 1.25
+      }
+    ]
+  }
+}

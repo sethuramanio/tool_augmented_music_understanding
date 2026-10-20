@@ -1,0 +1,115 @@
+{
+ "item": {
+  "item_id": "strgen_Db_d9_min_005",
+  "home_key": "Db major",
+  "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=0.99, section2_vs_section3=0.51 | home_key=Db major | s13_label=identical material | s13=0.99 | section1_pitches=Db,F,Ab | section3_pitches=Db,F,Ab",
+  "ground_truth_a": "ABA / ternary -- the third section returns to the opening material",
+  "tool_report_b": "structure_report: section1_vs_section2=0.38, section1_vs_section3=0.21, section2_vs_section3=0.54 | home_key=Db major | s13_label=unrelated material | s13=0.21 | section1_pitches=Db,F,Ab | section3_pitches=Bb,Db,F",
+  "ground_truth_b": "through-composed -- the third section is new material"
+ },
+ "phenom": "structure_depth",
+ "model": "gemini-2.5-flash",
+ "tag": "gemini25flash",
+ "results": [
+  {
+   "condition": "a__d0_verdict__noaudio",
+   "version": "a",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- form: ABA / ternary -- the third section is a return of the opening section\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "ABA / ternary -- the third section returns to the opening material",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 1.06
+  },
+  {
+   "condition": "a__d1_target_key__noaudio",
+   "version": "a",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: Db major, section1_vs_section3: identical material\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "ABA / ternary -- the third section returns to the opening material",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 0.9
+  },
+  {
+   "condition": "a__d2_pivot_chord__noaudio",
+   "version": "a",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: Db major, section1_vs_section3_similarity: 0.99\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "ABA / ternary -- the third section returns to the opening material",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 1.01
+  },
+  {
+   "condition": "a__d3_pivot_pitches__noaudio",
+   "version": "a",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: Db major, section1_pitches: Db,F,Ab, section3_pitches: Db,F,Ab\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "ABA / ternary -- the third section returns to the opening material",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 0.99
+  },
+  {
+   "condition": "a__d_full_report__noaudio",
+   "version": "a",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nstructure_report: section1_vs_section2=0.54, section1_vs_section3=0.99, section2_vs_section3=0.51\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "ABA / ternary -- the third section returns to the opening material",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 1.73
+  },
+  {
+   "condition": "b__d0_verdict__noaudio",
+   "version": "b",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- form: through-composed -- the third section is new material, not a return\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "through-composed -- the third section is new material",
+   "raw_response": "The third section introduces something new.",
+   "elapsed_s": 0.83
+  },
+  {
+   "condition": "b__d1_target_key__noaudio",
+   "version": "b",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: Db major, section1_vs_section3: unrelated material\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "through-composed -- the third section is new material",
+   "raw_response": "The third section introduces something new.",
+   "elapsed_s": 0.94
+  },
+  {
+   "condition": "b__d2_pivot_chord__noaudio",
+   "version": "b",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: Db major, section1_vs_section3_similarity: 0.21\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "through-composed -- the third section is new material",
+   "raw_response": "The third section introduces something new, as the similarity score between section 1 and section 3 is very low (0.21).",
+   "elapsed_s": 1.14
+  },
+  {
+   "condition": "b__d3_pivot_pitches__noaudio",
+   "version": "b",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: Db major, section1_pitches: Db,F,Ab, section3_pitches: Bb,Db,F\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "through-composed -- the third section is new material",
+   "raw_response": "The third section introduces something new, as its pitches (Bb, Db, F) are different from those of the first section (Db, F, Ab).",
+   "elapsed_s": 1.51
+  },
+  {
+   "condition": "b__d_full_report__noaudio",
+   "version": "b",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nstructure_report: section1_vs_section2=0.38, section1_vs_section3=0.21, section2_vs_section3=0.54\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "through-composed -- the third section is new material",
+   "raw_response": "The third section introduces something new, as indicated by its low similarity score of 0.21 with the first section.",
+   "elapsed_s": 2.32
+  }
+ ]
+}

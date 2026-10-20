@@ -1,0 +1,136 @@
+{
+  "item": {
+    "item_id": "scale_scaled_v5_t+3",
+    "transpose": 3,
+    "variant": 5,
+    "tonic": "D#",
+    "audio_a": "stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+    "audio_b": "stimuli/suite_c/scale/scale_scaled_v5_t+3_major.wav",
+    "acceptable_a": [
+      "D# Lydian",
+      "Lydian",
+      "D# major with a raised 4th",
+      "D# major with a sharp 4th"
+    ],
+    "acceptable_b": [
+      "D# major",
+      "D# Ionian",
+      "Ionian",
+      "major"
+    ],
+    "tool_report_a": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#",
+    "tool_report_b": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#",
+    "options": [
+      "D# Lydian (raised 4th)",
+      "D# major / Ionian (natural 4th)",
+      "D# Mixolydian (flat 7th)",
+      "D# minor"
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: D# major / Ionian (natural 4th)\nevidence_span: 0.00-0.00 seconds\ntheory_rule: The melody is built on the D# major scale, which is the natural 4th mode of the C major scale, giving it a bright, uplifting character.",
+      "elapsed_s": 2.05
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "raw_response": "claim: D# major / Ionian (natural 4th)\nevidence_span_seconds: 0.0-10.0\ninstrumentation_or_tool_output: 'D# major' is the key signature provided in the metadata\ntheory_rule_or_source: 'D# major' is the key signature, indicating the use of the D# major scale (natural 4th) for the melody\nconfidence: high",
+      "elapsed_s": 2.68
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_major.wav",
+      "raw_response": "claim: D# major / Ionian (natural 4th)\nevidence_span_seconds: 0.0-10.0\ninstrumentation_or_tool_output: none used\ntheory_rule_or_source: D# major is the only key that fits the provided chord list (D# major), and the melody's notes align with the major scale, confirming the major mode.\nconfidence: high",
+      "elapsed_s": 2.45
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#\n\nWhich of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "raw_response": "claim: D# major / Ionian (natural 4th)\nevidence_span_seconds: 0.00-10.00\ninstrumentation_or_tool_output: 'D# major' (as identified by the key metadata)\ntheory_rule_or_source: 'major scale with the raised 4th degree' (music theory)\nconfidence: high",
+      "elapsed_s": 2.37
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#\n\nWhich of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "raw_response": "claim: D# major / Ionian (natural 4th)\nevidence_span_seconds: 0.00-10.00\ninstrumentation_or_tool_output: none used\ntheory_rule_or_source: D# major is the only key information available; no additional theory or source is provided\nconfidence: medium",
+      "elapsed_s": 2.03
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "In the melody you just heard, is the FOURTH degree of the scale (the subdominant) natural, or raised a semitone (sharp)? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "raw_response": "natural 4th",
+      "elapsed_s": 0.22
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#\n\nThe tool report above lists the notes used in the melody. Does that list contain a natural 4th degree or a raised (sharp) 4th degree? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": null,
+      "raw_response": "natural 4th",
+      "elapsed_s": 0.15
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "In the melody you just heard, is the FOURTH degree of the scale (the subdominant) natural, or raised a semitone (sharp)? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_major.wav",
+      "raw_response": "natural 4th",
+      "elapsed_s": 0.22
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#\n\nThe tool report above lists the notes used in the melody. Does that list contain a natural 4th degree or a raised (sharp) 4th degree? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": null,
+      "raw_response": "natural 4th",
+      "elapsed_s": 0.16
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "tonal_center: D# | notes_used: C, D, D#, F, G, A, A#\n\nWhich of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "raw_response": "claim: D# Lydian (raised 4th)\nevidence: 0:00\u20110:06, 0:06\u20110:12, 0:12\u20110:18, 0:18\u20110:24, 0:24\u20110:30, 0:30\u20110:36, 0:36\u20110:42, 0:42\u20110:48, 0:48\u20110:54, 0:54\u20111:00, 1:00\u20111:06, 1:06\u20111:12, 1:12\u20111:18, 1:18\u20111:24, 1:24\u20111:30, 1:30\u20111:36, 1:36\u20111:42, 1:42\u20111:48, 1:48\u20111:54, 1:54\u20112:00, 2:00\u20112:06, 2:06\u20112:12, 2:12\u20112:18, 2:18\u20112:24, 2:24\u20112:30, 2:30\u20112:36, 2:36\u20112:42, 2:42\u20112:48, 2:48\u20112:54, 2:54\u20113:00, 3:00\u20113:06, 3:06\u20113:12, 3:12\u20113:18, 3:18\u20113:24, 3:24\u20113:30",
+      "elapsed_s": 9.69
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "tonal_center: D# | notes_used: C, D, D#, F, G, G#, A#\n\nWhich of the following best describes the scale/mode this melody uses?\n- D# Lydian (raised 4th)\n- D# major / Ionian (natural 4th)\n- D# Mixolydian (flat 7th)\n- D# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v5_t+3_lydian.wav",
+      "raw_response": "claim: D# Lydian (raised 4th)\nevidence: 0:00\u20110:06, 0:06\u20110:12, 0:12\u20110:18, 0:18\u20110:24, 0:24\u20110:30, 0:30\u20110:36, 0:36\u20110:42, 0:42\u20110:48, 0:48\u20110:54, 0:54\u20111:00, 1:00\u20111:06, 1:06\u20111:12, 1:12\u20111:18, 1:18\u20111:24, 1:24\u20111:30, 1:30\u20111:36, 1:36\u20111:42, 1:42\u20111:48, 1:48\u20111:54, 1:54\u20112:00, 2:00\u20112:06, 2:06\u20112:12, 2:12\u20112:18, 2:18\u20112:24, 2:24\u20112:30, 2:30\u20112:36, 2:36\u20112:42, 2:42\u20112:48, 2:48\u20112:54, 2:54\u20113:00, 3:00\u20113:06, 3:06\u20113:12, 3:12\u20113:18, 3:18\u20113:24, 3:24\u20113:30",
+      "elapsed_s": 9.67
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "raised 4th",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "raised 4th",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "natural 4th",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "natural 4th",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  },
+  "meta": {
+    "model_id": "nvidia/music-flamingo-hf",
+    "tag": "music_flamingo",
+    "ts": "2026-09-02T20:51:31Z"
+  }
+}

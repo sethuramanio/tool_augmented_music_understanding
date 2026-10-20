@@ -1,0 +1,142 @@
+\section{Introduction}
+\label{sec:intro}
+
+Audio-language models offer a natural interface for music analysis, but recovering basic musical properties directly from audio remains difficult \cite{muse,mmau}. A promising alternative is to augment them with music information retrieval (MIR) tools. Rather than asking the language model to recognize everything from audio, an MIR system can provide keys, chords, structural similarity, or other measurements, which the model then uses to answer higher-level musical questions. Classical MIR methods already provide
+many such measurements \cite{foote,krumhansl,librosa}, and recent
+tool-augmented audio systems report substantial gains from incorporating external evidence \cite{echoagent,msef}.
+
+However, obtaining the right tool output is only part of the problem. MIR tools often return intermediate measurements rather than the answer itself. For example, a tool may return ``new key: D major'', while the user's question asks whether the modulation is to a major or minor key. Even this requires the language model to interpret the tool output and apply a simple musical fact. More complex outputs may require several such steps. Existing tool-augmented evaluations largely measure final task performance, making it difficult to separate failures of the tool from failures to reason over what the tool returned. We therefore ask: \emph{once the relevant musical information is available, how reliably can an audio-language model derive the answer from it?}
+
+\begin{figure}[t]
+    \centering
+    \captionsetup{font=small}
+    \includegraphics[width=\columnwidth]{figures/music_intro_figure_2_cropped.png}
+    \caption{\textbf{Overview.} We hold the musical question and underlying
+    information fixed while varying how much reasoning is required between
+    the MIR tool output and the answer.}
+    \label{fig:teaser}
+\end{figure}
+
+To isolate this capability, we introduce \textbf{derivation depth}: the number of reasoning steps between the supplied tool output and the answer. At depth zero, the conclusion is stated directly; at increasing depths, the same answer must be recovered from progressively lower-level tool outputs. We evaluate five audio-language models across five music-analysis tasks, using controlled stimuli and real recordings. We additionally test whether the original audio can compensate for failed derivation, probe the musical knowledge required at each depth, and deliberately corrupt tool conclusions to measure whether models verify or simply follow them.
+
+The results expose a sharp reliability gap. When the tool states the
+conclusion directly, models are nearly perfect; when that conclusion is deliberately flipped, they follow the incorrect statement. More importantly, even one elementary reasoning step is enough to substantially reduce accuracy. On modulation, replacing ``the new key is major'' with ``new key: D major'' drops the three open models from $100\%$ to $57$--$81\%$, despite all three identifying the same major/minor fact with $100\%$ accuracy when asked directly. Providing the chord instead drops accuracy to $0$--$26\%$, and providing only its pitches reduces it to $0\%$. Thus, the difficulty arises before long reasoning chains are needed: models can possess the required musical knowledge yet fail to apply it to
+the tool output.
+
+The effect is not removed by access to audio and persists on real GuitarSet recordings. Mechanistic probes on Qwen2.5-Omni further reveal two distinct failure modes. For modulation, the required conclusion never becomes reliably decodable inside the network; for structure, it appears at an intermediate layer but weakens before the final prediction. This distinction also limits a natural workaround: explicitly writing out an intermediate interpretation helps some cases where useful information can be formed, but
+does not rescue deeper derivations and can discard information needed for the final answer.
+
+Together, these results identify a missing capability in tool-augmented music analysis: reliable reasoning over tool outputs. Improving the MIR tool alone is therefore insufficient when the downstream model cannot reliably transform its measurements into the requested conclusion. Our results motivate evaluating tool-augmented audio systems not only by whether they retrieve the right information, but also by how much derivation they leave to the language model.
+
+In summary, Our contributions are a controlled framework for measuring derivation depth in tool-augmented music analysis, evidence that even elementary derivations fail despite available musical knowledge, and mechanistic evidence distinguishing conclusions that are never formed from those that are formed
+but lost.
+
+% \section{Introduction}
+% \label{sec:intro}
+
+% A musical recording invites many kinds of theoretical questions. Does a piece modulate to a major or minor key? Does a phrase resolve with an authentic or a deceptive cadence? Does an opening section return unchanged at the end? Music analysis, in general, requires three skills: perceiving the audio,
+% knowing the relevant music theory, and deriving the answer from the two. 
+% Classical music information retrieval (MIR) answers task-specific questions like ones about the key or modulation of a piece with dedicated signal-processing tools. Chroma self-similarity measures how
+% alike two passages are in the notes they use, so a repeated section shows
+% up as a high-similarity pair \cite{foote}; key-finding algorithms compare
+% the notes heard in a window against a template for each key and report the
+% closest matching key estimate \cite{krumhansl}. These tools are precise, but each one only
+% solves the task it was built for, and returns measurement labels.
+
+% Audio-language models offer free-form explanations rather than returning a fixed label \cite{qwen,af3,musicflamingo}. But
+% their perception is weak on audio. Benchmarks put them near
+% chance on music perception and reasoning \cite{muse,mmau}, and a low
+% aggregate score does not say which of the three skills failed. When audio
+% and text disagree, they lean on the text: one study finds the answer flips
+% toward the text in $64.1\%$ of such cases \cite{btf}, and a second finds
+% that how a transcript is framed changes how much a model relies on it,
+% though only for speech, not report format in general \cite{billa}. Pairing
+% a model with an MIR tool targets the perception gap directly: the tool does
+% the perceiving, and its output becomes text the model reasons over
+% alongside the audio. Recent pipelines built this way report real gains
+% \cite{echoagent,msef}, though it stays open whether the gain comes from the
+% information supplied or from its presentation; our results below point to
+% the latter.
+
+% \begin{figure}[H]
+%     \centering
+%     \captionsetup{font=small}
+%     \includegraphics[width=\columnwidth]{figures/music_intro_figure_2_cropped.png}
+% \caption{\textbf{Overview.} Holding the musical fact fixed while varying
+% only how directly the tool's report states it, from a full verdict to a
+% bare measurement.}
+% \label{fig:teaser}
+% \end{figure}
+
+% This pipeline assumes that a measurement placed in the context window, in
+% any format, gets converted into an answer by whatever domain rule applies.
+% However, a separate line of text-only research suggests this assumption
+% does not hold. Prompt format alone moves accuracy by a lot: label and phrasing choices
+% shift performance by up to $30$ points \cite{zhao2021}, demonstration order
+% alone can drop a model to near-chance \cite{lu2022}, and even
+% meaning-preserving changes, to separators, casing, and whitespace rather
+% than the labels or the wording, move it by as much as $76$ points
+% \cite{sclar}, though these dimensions are varied all at once, with no
+% ordering that would say which one matters most. Separately, models can
+% answer every sub-question of a multi-step problem correctly and still fail
+% to combine them into a final answer, a compositionality gap that does not
+% close with scale \cite{press2023}. Neither literature has been tested on
+% tool-augmented music analysis, and neither varies its dimensions one at a
+% time, in order.
+
+% We test this directly. We hold the musical fact constant and vary only the
+% number of inferential steps between the tool's report and the answer,
+% ordered from a full verdict down to a bare measurement, across five
+% audio-language models, five music-theory tasks, and real recordings. Music
+% analysis is also a good setting for this test as an MIR tool supplies ground truth
+% that does not depend on the model, the rule that turns a measurement into
+% an answer is unambiguous and can be checked by an expert, and the tasks are
+% simple enough that a classical algorithm solves them, so a model's failure
+% cannot be blamed on the task being too hard.
+
+% As a concrete case, a sixteen-bar progression modulates at bar $9$, and we
+% ask whether the new key is major or minor. Handed the correct conclusion that it modulates
+% to a major key, with nothing left to infer, every model answers correctly.
+% Move one reasoning step away, and open-model accuracy falls to as low as
+% $57\%$, even though the same models answer the single fact behind that step
+% correctly $100\%$ of the time when asked directly. At greater depths,
+% accuracy falls to chance, or to zero.
+
+% Audio does not make up for this loss: on our synthetic audio-only
+% evaluation, models score only $0$--$23\%$, and on real recordings they stay
+% near chance at key and chord recognition. When the audio and the tool's
+% text disagree, models follow the text, just as that literature predicts:
+% the audio rarely corrects a wrong conclusion.
+
+% Models sometimes fail even when knowledge probes show they can answer the
+% required facts on their own, so the gap is not always missing knowledge. The missing conclusion is also not reliably present in the model's
+% internal, layer-by-layer answer estimate before the final output. That
+% differs from a comparable gap found in speech prosody, where the same kind
+% of information does sit internally without reaching the output
+% \cite{repignored}. Here, the derivation looks like it was never computed in
+% the first place. Asking the model to
+% state its interpretation explicitly, in a separate call, recovers some
+% shallow failures. It does not rescue deeper derivations, and it can hurt
+% cases that already worked.
+
+% Format sensitivity in a tool-augmented pipeline is a missing computation,
+% not a prompting problem, and no amount of explicit reasoning reliably
+% restores it. Reliable tool augmentation needs more than calling the right
+% tool: the downstream model has to reliably interpret and reason over what
+% the tool returns. Our main contributions are that we:
+
+% \begin{enumerate}
+%     \item run a six-format sweep, across five models and five tasks,
+%     showing models are correct $100\%$ of the time on a stated conclusion,
+%     even a wrong one, but drop sharply one derivation step away
+%     (Section~\ref{sec:stimuli});
+%     \item build a derivation-depth ladder isolating inferential distance
+%     as the cause, with accuracy falling to chance by the third step
+%     (Section~\ref{sec:depth});
+%     \item run sub-skill probes showing models often know the required
+%     facts individually, so the failure is not always a knowledge gap
+%     (Section~\ref{sec:knowledge});
+%     \item run mechanistic and elicitation probes showing the derivation is
+%     not computed internally, and that asking for it explicitly only
+%     partly recovers it (Section~\ref{sec:mechanism}).
+% \end{enumerate}

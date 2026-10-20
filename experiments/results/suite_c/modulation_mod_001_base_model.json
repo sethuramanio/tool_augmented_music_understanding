@@ -1,0 +1,52 @@
+{
+  "item": {
+    "item_id": "mod_001",
+    "audio_a": "stimuli/suite_c/modulation/mod_001_target_G.wav",
+    "audio_b": "stimuli/suite_c/modulation/mod_001_target_Am.wav",
+    "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+    "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+    "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+    "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+    "bar9_span": [
+      12.25,
+      13.75
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: Yes, the song changes key partway through.\nevidence_span_seconds: 180.0 - 185.0\nmeasurement_or_tool_output: \"The song transitions from C major to G major at the 3-minute mark.\"\ntheory_rule_or_source_id: \"Modulation in music theory.\"\nconfidence: high",
+      "elapsed_s": 2.1
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_001_target_G.wav",
+      "raw_response": "claim: No\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 1.87
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_001_target_Am.wav",
+      "raw_response": "claim: No\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 1.07
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_001_target_G.wav",
+      "raw_response": "claim: Yes, the song changes key partway through.\nevidence_span_seconds: 10.00 to 15.00\nmeasurement_or_tool_output: chord_report\ntheory_rule_or_source_id: key_change\nconfidence: high",
+      "elapsed_s": 1.23
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_001_target_G.wav",
+      "raw_response": "claim: Yes, the song changes key partway through.\nevidence_span_seconds: 11.95 to 16.95\nmeasurement_or_tool_output: chord_report\ntheory_rule_or_source_id: key_change\nconfidence: high",
+      "elapsed_s": 1.23
+    }
+  ]
+}

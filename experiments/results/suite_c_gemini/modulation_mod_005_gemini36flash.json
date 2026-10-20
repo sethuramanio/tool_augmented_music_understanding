@@ -1,0 +1,30 @@
+{
+  "item": {
+    "item_id": "mod_005",
+    "transpose": 9,
+    "audio_a": "stimuli/suite_c/modulation/mod_005_target_G.wav",
+    "audio_b": "stimuli/suite_c/modulation/mod_005_target_Am.wav",
+    "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+    "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+    "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E, bar5=A, bar6=D, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=C#aug, bar12=D#aug, bar13=E, bar14=E, bar15=C#aug, bar16=E",
+    "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E, bar5=A, bar6=D, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=G, bar12=C#7, bar13=F#m, bar14=F#m, bar15=G, bar16=F#m",
+    "bar9_span": [
+      12.25,
+      13.75
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: No song or audio file was provided to analyze for key changes.\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 6.61
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-3.6-flash",
+    "tag": "gemini36flash",
+    "ts": "2026-09-09T17:43:34Z"
+  }
+}

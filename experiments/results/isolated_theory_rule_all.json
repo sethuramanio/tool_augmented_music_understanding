@@ -1,0 +1,112 @@
+{
+  "modulation": {
+    "direct_application": {
+      "question": "A progression is in the key of C major. At the end, a D7 chord (the V7 of G) resolves to a G major chord. What has happened harmonically, and what new key has been established? Answer in one or two sentences.",
+      "response": "The progression has moved to the key of G major, as the D7 chord resolves to a G major chord, establishing G major as the new key."
+    },
+    "multiple_choice": {
+      "question": "In the key of C major, a D7 chord resolving to G major is best described as:\nA) a V7/V (secondary dominant) modulating to the dominant key\nB) a deceptive cadence\nC) a plagal cadence\nD) no modulation, D7 is diatonic to C major\nAnswer with just the letter and a one-sentence justification.",
+      "response": "A) A D7 chord resolving to G major in the key of C major is best described as a V7/V (secondary dominant) modulating to the dominant key."
+    },
+    "reverse_direction": {
+      "question": "What chord, and what its function, would you expect to see immediately before a modulation from C major to its relative minor (A minor), and why does that chord specifically signal a move to A minor rather than to G major? Answer in one or two sentences.",
+      "response": "The chord you would expect to see immediately before a modulation from C major to its relative minor (A minor) is typically a ii-V-I progression, specifically a D minor (ii) to G major (V) to C major (I). This progression functions as a strong harmonic bridge, signaling a move to A minor because it creates a sense of resolution and tension that naturally leads to the relative minor key. The ii-V-I progression is a common device in jazz and other styles to modulate smoothly between keys, and in this case, it specifically points to A minor as the next key."
+    },
+    "general_knowledge": {
+      "question": "In music theory, what is a 'secondary dominant' and how is it used to modulate to a new key? Answer in two to three sentences.",
+      "response": "A secondary dominant is a chord that functions as a dominant chord in a key other than the tonic. It is used to modulate to a new key by leading the listener's ear to a new tonic through a series of chords that create a sense of tension and release."
+    },
+    "direct_application_alt": {
+      "question": "A progression is in the key of C major. At the end, an E7 chord resolves to an A minor chord. What has happened harmonically, and what new key has been established? Answer in one or two sentences.",
+      "response": "The progression has moved to the key of A minor, which is the relative minor of C major."
+    }
+  },
+  "cadence": {
+    "direct_application": {
+      "question": "A chord progression's final two chords are a G7 chord followed by an A minor chord (in the key of C major). What kind of cadence is this called? Answer in one word or short phrase, then briefly explain why.",
+      "response": "This is called a \"half cadence.\" A half cadence occurs when a chord progression ends with a dominant seventh chord (in this case, G7) followed by a minor chord (A minor). This combination creates a sense of tension and resolution, often used to create a feeling of anticipation or a moment of pause before moving to a more definitive chord."
+    },
+    "multiple_choice": {
+      "question": "In the key of C major, a G7 chord resolving to A minor (instead of to C major) is:\nA) an authentic (perfect) cadence\nB) a deceptive cadence\nC) a half cadence\nD) a plagal cadence\nAnswer with just the letter and the cadence name.",
+      "response": "B) a deceptive cadence"
+    },
+    "reverse_direction": {
+      "question": "What is the single defining difference between an authentic (perfect) cadence and a deceptive cadence, in terms of which chord the dominant resolves to? Answer in one sentence.",
+      "response": "An authentic cadence resolves the dominant chord to the tonic chord, while a deceptive cadence resolves the dominant chord to a chord other than the tonic, typically the submediant or dominant itself."
+    },
+    "general_knowledge": {
+      "question": "In music theory, what does it mean when a dominant (V) chord resolves to the submediant (vi) instead of the tonic (I)? Answer in one sentence.",
+      "response": "In music theory, when a dominant (V) chord resolves to the submediant (vi) instead of the tonic (I), it is known as a secondary dominant or a secondary leading tone, which creates a sense of tension and movement to the submediant chord."
+    },
+    "direct_application_alt": {
+      "question": "A chord progression's final two chords are a C#7 chord followed by a D# minor chord (in the key of F# major). What kind of cadence is this called? Answer in one word or short phrase, then briefly explain why.",
+      "response": "This is called a deceptive cadence. In a deceptive cadence, the final chord is a secondary dominant of the tonic, which in this case is a C#7 chord, which is the dominant of the tonic F# major. However, instead of resolving to the tonic, the chord resolves to a secondary subdominant, which in this case is a D# minor chord. This creates a sense of surprise and tension, as the listener expects the chord to resolve to the tonic, but instead it resolves to a different chord."
+    }
+  },
+  "structure": {
+    "direct_application": {
+      "question": "A piece has three sections. Section 3 is musically identical to Section 1 (they match at similarity 1.0), while Section 2 is clearly different from both (similarity ~0.1). What formal term describes this structure, and does Section 3 count as a 'return' to the opening material? Answer in one or two sentences.",
+      "response": "This structure is known as a \"rondo\" form, where Section 3 is a return to the opening material (Section 1)."
+    },
+    "multiple_choice": {
+      "question": "A piece with sections A-B-A (the third section is identical to the first) is in what form?\nA) ternary (ABA) form, ends with a return\nB) through-composed, ends with new material\nC) strophic form\nD) rondo form\nAnswer with just the letter and a one-sentence justification.",
+      "response": "A) ternary (ABA) form, ends with a return"
+    },
+    "reverse_direction": {
+      "question": "What distinguishes 'ternary/ABA form' from 'through-composed' form, specifically regarding the piece's final section? Answer in one sentence.",
+      "response": "In ternary form, the final section typically returns to the first theme or motif, often with variations, whereas in through-composed form, the final section is a new and distinct theme that does not repeat the initial material."
+    },
+    "general_knowledge": {
+      "question": "In music theory, what does it mean for a piece's closing section to 'return' to earlier material, versus being 'through-composed'? Answer in one to two sentences.",
+      "response": "In music theory, a piece's closing section 'returns' to earlier material when it revisits themes or motifs that were previously developed, often bringing a sense of resolution or closure. Conversely, a piece is considered 'through-composed' when it does not repeat earlier material in the closing section, instead presenting new material that contributes to the overall structure and development of the piece."
+    },
+    "direct_application_alt": {
+      "question": "A piece has three sections. Section 3 is clearly different from Section 1 (similarity ~0.05), while Section 1 and Section 2 are moderately similar (~0.7). Does Section 3 count as a 'return' to the opening material, or is this through-composed? Answer in one or two sentences.",
+      "response": "Section 3 does not count as a 'return' to the opening material because it has a low similarity (~0.05) with Section 1, indicating a significant difference. Instead, the moderate similarity (~0.7) between Section 1 and Section 2 suggests that the piece is through-composed, with each section maintaining a connection to the others."
+    }
+  },
+  "style": {
+    "direct_application": {
+      "question": "A 12-bar chord progression uses these chords: bars 1-4 are C7, bars 5-6 are F7, bars 7-8 are C7, bar 9 is G, bar 10 is F7, bars 11-12 are C7 -- all dominant-seventh chords over a 12-bar cycle. What style/genre does this progression signature indicate? Answer in one word or short phrase, then briefly explain why.",
+      "response": "Blues\n\nThis progression is characteristic of the 12-bar blues structure, which is a fundamental element in the blues genre. The use of dominant-seventh chords (C7, F7, G7) and the specific sequence of chords (C7-F7-C7-G-F7-C7) are hallmarks of the blues style. The 12-bar format, with its emphasis on the I (C), IV (F), and V (G) chords, is a staple of blues music, providing a rich harmonic foundation for improvisation and expressive storytelling."
+    },
+    "multiple_choice": {
+      "question": "A 12-bar progression built entirely from dominant-seventh (7th) chords in a I7-IV7-I7-V7-IV7-I7 pattern is the harmonic signature of:\nA) 12-bar blues\nB) generic pop/folk progression\nC) classical cadential progression\nD) jazz ii-V-I turnaround\nAnswer with just the letter.",
+      "response": "A"
+    },
+    "reverse_direction": {
+      "question": "What is the single harmonic feature that distinguishes a 12-bar blues progression from a generic pop/folk progression using the same I-IV-V chord functions? Answer in one sentence.",
+      "response": "The single harmonic feature that distinguishes a 12-bar blues progression from a generic pop/folk progression using the same I-IV-V chord functions is the use of a blues scale in the melody and the presence of a blues bend or slide on the guitar."
+    },
+    "general_knowledge": {
+      "question": "In music theory, why do dominant-seventh (7th) chords, rather than plain major triads, signal a blues idiom? Answer in one to two sentences.",
+      "response": "Dominant-seventh chords, with their added minor seventh interval, create a sense of tension and release that is characteristic of the blues, providing a rich harmonic foundation that complements the blues scale and its expressive, often melancholic mood."
+    },
+    "direct_application_alt": {
+      "question": "A 12-bar chord progression uses the same bars 1-12 pattern (I-IV-I-V-IV-I) but every chord is a plain major triad, not a dominant seventh. What style/genre does this indicate, as opposed to blues? Answer in one word or short phrase, then briefly explain why.",
+      "response": "Jazz\n\nThis chord progression is characteristic of jazz music, particularly in genres like bebop and cool jazz. The use of major triads instead of dominant sevenths creates a smoother, more consonant sound compared to the blues, which often features more complex and dissonant chord progressions. The I-IV-I-V-IV-I pattern is a common progression in jazz, providing a steady and predictable harmonic framework that allows for improvisation and exploration of different melodic and harmonic ideas."
+    }
+  },
+  "motif": {
+    "direct_application": {
+      "question": "A melodic phrase has the interval pattern +4, +3, -3 semitones between its notes. A second phrase, starting on a different note, has the exact same interval pattern: +4, +3, -3 semitones. Is the second phrase the same motif, just transposed, or a different musical idea? Answer in one sentence, then briefly explain why.",
+      "response": "The second phrase is the same motif, just transposed. This is because the interval pattern between the notes remains identical (+4, +3, -3 semitones), indicating that the notes are simply shifted up or down the scale, which is the definition of transposition."
+    },
+    "multiple_choice": {
+      "question": "Two melodic phrases share the exact same sequence of intervals between notes, but start on different pitches. This is called:\nA) transposition -- the same motif at a different pitch level\nB) a different, unrelated motif\nC) inversion\nD) augmentation\nAnswer with just the letter.",
+      "response": "A"
+    },
+    "reverse_direction": {
+      "question": "What has to be true about two melodic phrases' interval patterns for them to count as 'the same motif, transposed' rather than 'a different motif'? Answer in one sentence.",
+      "response": "Two melodic phrases count as 'the same motif, transposed' if their interval patterns are identical, regardless of the starting pitch."
+    },
+    "general_knowledge": {
+      "question": "In music theory, why does transposing a motif (shifting every note by the same amount) preserve its identity as 'the same motif', while changing even one interval does not? Answer in one to two sentences.",
+      "response": "Transposing a motif in music theory preserves its identity because it maintains the relative intervals between the notes, thus keeping the motif's structure and function intact. Changing even one interval alters the harmonic and melodic relationships, thereby transforming the motif's character and function."
+    },
+    "direct_application_alt": {
+      "question": "A melodic phrase has the interval pattern +4, +3, -3 semitones. A second phrase, starting on a different note, has the pattern +4, +2, -2 semitones -- one interval is different. Is the second phrase the same motif, transposed, or a different musical idea? Answer in one sentence, then briefly explain why.",
+      "response": "The second phrase is a different musical idea because the interval pattern differs by one semitone, indicating a change in the melodic structure."
+    }
+  }
+}

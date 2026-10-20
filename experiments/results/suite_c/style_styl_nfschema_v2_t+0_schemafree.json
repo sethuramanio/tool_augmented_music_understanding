@@ -1,0 +1,66 @@
+{
+  "item": {
+    "item_id": "styl_nfschema_v2_t+0",
+    "transpose": 0,
+    "variant": 2,
+    "audio_a": "stimuli/suite_c/style/styl_nfschema_v2_t+0_blues.wav",
+    "audio_b": "stimuli/suite_c/style/styl_nfschema_v2_t+0_pop.wav",
+    "acceptable_a": [
+      "blues",
+      "12-bar blues",
+      "blues progression"
+    ],
+    "acceptable_b": [
+      "pop",
+      "not blues",
+      "generic pop/folk progression",
+      "simple pop progression"
+    ],
+    "tool_report_a": "chord_report: bar1=C7, bar2=C7, bar3=C7, bar4=C7, bar5=F7, bar6=F7, bar7=C7, bar8=C7, bar9=G, bar10=F7, bar11=C7, bar12=C7 | estimated_tempo_bpm: 54.4",
+    "tool_report_b": "chord_report: bar1=C, bar2=C, bar3=C, bar4=C, bar5=F, bar6=F, bar7=C, bar8=C, bar9=Em7, bar10=F, bar11=C, bar12=C | estimated_tempo_bpm: 172.3",
+    "options": [
+      "12-bar blues",
+      "generic pop/folk progression",
+      "classical cadential progression",
+      "jazz ii-V-I turnaround"
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "What style or idiom does this chord progression sound like? Answer in a sentence.",
+      "audio": null,
+      "raw_response": "The chord progression sounds like a bluesy, soulful style with a hint of jazz.",
+      "elapsed_s": 0.65
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "What style or idiom does this chord progression sound like? Answer in a sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/styl_nfschema_v2_t+0_blues.wav",
+      "raw_response": "This chord progression sounds like a jazzy style.",
+      "elapsed_s": 2.43
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "What style or idiom does this chord progression sound like? Answer in a sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/styl_nfschema_v2_t+0_pop.wav",
+      "raw_response": "This chord progression sounds like a jingle.",
+      "elapsed_s": 2.12
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=C7, bar2=C7, bar3=C7, bar4=C7, bar5=F7, bar6=F7, bar7=C7, bar8=C7, bar9=G, bar10=F7, bar11=C7, bar12=C7 | estimated_tempo_bpm: 54.4\n\nWhat style or idiom does this chord progression sound like? Answer in a sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/styl_nfschema_v2_t+0_blues.wav",
+      "raw_response": "This chord progression sounds like a Gospel style.",
+      "elapsed_s": 2.13
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=C, bar2=C, bar3=C, bar4=C, bar5=F, bar6=F, bar7=C, bar8=C, bar9=Em7, bar10=F, bar11=C, bar12=C | estimated_tempo_bpm: 172.3\n\nWhat style or idiom does this chord progression sound like? Answer in a sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/styl_nfschema_v2_t+0_blues.wav",
+      "raw_response": "This chord progression sounds like a Gospel style.",
+      "elapsed_s": 2.3
+    }
+  ],
+  "schema_free": true
+}

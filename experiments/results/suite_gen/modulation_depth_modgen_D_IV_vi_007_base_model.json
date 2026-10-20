@@ -1,0 +1,16 @@
+{
+ "item": {
+  "item_id": "modgen_D_IV_vi_007",
+  "home_key": "D major",
+  "tool_report_a": "chord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=D7, bar10=G, bar11=C, bar12=D, bar13=G, bar14=C, bar15=G, bar16=D | target_key=G major | pivot_bar9=D7 | pivot_pitches=D,F#,A,C | home_key=D major | relationship=IV",
+  "ground_truth_a": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+  "audio_a": "stimuli/suite_gen/modgen_D_IV_vi_007_a.wav",
+  "tool_report_b": "chord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=F#7, bar10=Bm, bar11=Em, bar12=F#, bar13=Bm, bar14=Em, bar15=Bm, bar16=F# | target_key=B minor | pivot_bar9=F#7 | pivot_pitches=F#,A#,C#,E | home_key=D major | relationship=vi",
+  "ground_truth_b": "modulates from D major to B minor at bar 9 (pivot F#7 = V7/vi)",
+  "audio_b": "stimuli/suite_gen/modgen_D_IV_vi_007_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

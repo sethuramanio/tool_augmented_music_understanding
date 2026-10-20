@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "scale_scaled_v5_t-3",
+    "transpose": -3,
+    "variant": 5,
+    "tonic": "A",
+    "audio_a": "stimuli/suite_c/scale/scale_scaled_v5_t-3_lydian.wav",
+    "audio_b": "stimuli/suite_c/scale/scale_scaled_v5_t-3_major.wav",
+    "acceptable_a": [
+      "A Lydian",
+      "Lydian",
+      "A major with a raised 4th",
+      "A major with a sharp 4th"
+    ],
+    "acceptable_b": [
+      "A major",
+      "A Ionian",
+      "Ionian",
+      "major"
+    ],
+    "tool_report_a": "tonal_center: A | notes_used: C#, D#, E, F#, G#, A, B",
+    "tool_report_b": "tonal_center: A | notes_used: C#, D, E, F#, G#, A, B",
+    "options": [
+      "A Lydian (raised 4th)",
+      "A major / Ionian (natural 4th)",
+      "A Mixolydian (flat 7th)",
+      "A minor"
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- A Lydian (raised 4th)\n- A major / Ionian (natural 4th)\n- A Mixolydian (flat 7th)\n- A minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: A major / Ionian (natural 4th)\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or",
+      "elapsed_s": 5.04
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-3.6-flash",
+    "tag": "gemini36flash",
+    "ts": "2026-09-24T02:15:16Z"
+  }
+}

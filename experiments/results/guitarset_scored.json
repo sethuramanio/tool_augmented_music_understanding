@@ -1,0 +1,7748 @@
+{
+ "af3": [
+  {
+   "item": "00_BN1-147-Gb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "S#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_Funk1-114-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "D# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "S#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_Jazz1-200-B_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "B:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_Rock1-130-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "00_SS2-88-F_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_SS3-98-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "01_BN2-131-B_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "01_BN3-119-G_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "01_Funk1-97-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Funk3-112-C#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Jazz2-110-Bb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A:dim7/1"
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-142-D_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "01_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_BN2-131-B_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "02_BN2-166-Ab_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj6"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "02_Funk1-97-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_Funk2-108-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_Jazz2-187-F#_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_Rock2-142-D_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_SS1-68-E_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_SS2-88-F_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_SS3-84-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_BN2-131-B_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "03_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "03_BN3-154-E_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:maj7/5"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_BN3-154-E_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:maj7/5"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "03_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "03_Jazz1-130-D_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_Jazz2-187-F#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "03_SS1-100-C#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_SS2-107-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_BN2-166-Ab_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:min7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:min9/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Funk2-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "04_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj7/1"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj7/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "04_Jazz2-110-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "04_Jazz2-187-F#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:dim7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Jazz3-150-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_SS3-84-Bb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN1-147-Gb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "S#:9"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN2-166-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "05_Funk2-119-G_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "05_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Jazz3-137-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Jazz3-150-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Rock1-90-C#_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Rock2-142-D_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:maj"
+   }
+  },
+  {
+   "item": "05_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_BN1-147-Gb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Funk1-114-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "00_Jazz1-200-B_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Rock1-130-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "00_SS2-88-F_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Ab major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "00_SS3-98-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_BN2-131-B_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_BN3-119-G_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Funk1-97-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk3-112-C#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F# minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F# minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F# minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Jazz2-110-Bb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Bb major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Bb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-142-D_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_BN2-131-B_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_BN2-166-Ab_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Funk1-97-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Funk2-108-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "Bb minor",
+    "followed_annot": false
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F# major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Jazz2-187-F#_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Rock2-142-D_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "A minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_SS1-68-E_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_SS2-88-F_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_SS3-84-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_BN2-131-B_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "B minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_BN3-154-E_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_BN3-154-E_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_Jazz1-130-D_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Jazz2-187-F#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_SS1-100-C#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Db major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Db major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Db major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_SS2-107-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G# minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G# minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_BN2-166-Ab_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B major",
+    "followed_annot": false
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Funk2-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_Jazz2-110-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_Jazz2-187-F#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Jazz3-150-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_SS3-84-Bb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_BN1-147-Gb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN2-166-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Funk2-119-G_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Jazz3-137-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Jazz3-150-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Rock1-90-C#_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Rock2-142-D_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  }
+ ],
+ "music_flamingo": [
+  {
+   "item": "00_BN1-147-Gb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C#7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "C#7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "00_Funk1-114-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Abm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C#maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "00_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "D major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "00_Jazz1-200-B_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F#maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_Rock1-130-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_SS2-88-F_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Fm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "C:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C#maj7"
+   }
+  },
+  {
+   "item": "00_SS3-98-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A"
+   }
+  },
+  {
+   "item": "01_BN2-131-B_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Bm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_BN3-119-G_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "01_Funk1-97-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Funk3-112-C#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "D major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Bm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "D major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Jazz2-110-Bb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor"
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "Eb"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-142-D_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Fm"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "D#:maj"
+   }
+  },
+  {
+   "item": "01_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Cm7"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "01_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Cm7"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "02_BN2-131-B_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Bm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "02_BN2-166-Ab_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Abm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "02_Funk1-97-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "02_Funk2-108-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A#maj7"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "02_Jazz2-187-F#_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C# minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_Rock2-142-D_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Dm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "D minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "02_SS1-68-E_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "E"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "N (No Chord)"
+   }
+  },
+  {
+   "item": "02_SS2-88-F_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Cm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "C"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "D#:maj"
+   }
+  },
+  {
+   "item": "02_SS3-84-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "N (No Chord)"
+   }
+  },
+  {
+   "item": "03_BN2-131-B_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Gmaj7"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "03_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "03_BN3-154-E_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_BN3-154-E_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor"
+   }
+  },
+  {
+   "item": "03_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "D major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "03_Jazz1-130-D_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_Jazz2-187-F#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Gm"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "03_SS1-100-C#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C#"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G# major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "03_SS2-107-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Abm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "04_BN2-166-Ab_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B6"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "C# minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Funk2-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "04_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "04_Jazz2-110-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F#"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "04_Jazz2-187-F#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Dmaj7"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Jazz3-150-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "04_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "04_SS3-84-Bb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "D#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_BN1-147-Gb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F#"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C#maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_BN2-166-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Abm"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C#m"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "C# minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Funk2-119-G_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "05_Jazz3-137-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "Gm"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Jazz3-150-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Rock1-90-C#_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C# minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C#"
+   }
+  },
+  {
+   "item": "05_Rock2-142-D_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "00_BN1-147-Gb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Funk1-114-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Jazz1-200-B_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Rock1-130-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_SS2-88-F_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_SS3-98-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_BN2-131-B_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is B minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_BN3-119-G_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Funk1-97-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Funk3-112-C#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "The key signature of this music is F# minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Jazz2-110-Bb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is Bb minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Eb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Eb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-142-D_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "The key signature of this music is F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN2-131-B_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "The key signature of this music is F# minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN2-166-Ab_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Ab minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_Funk1-97-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_Funk2-108-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "The key signature of this music is Ab major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_Jazz2-187-F#_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_Rock2-142-D_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_SS1-68-E_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_SS2-88-F_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Eb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_SS3-84-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "The key signature of this music is F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_BN2-131-B_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is B minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_BN3-154-E_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_BN3-154-E_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Jazz1-130-D_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Jazz2-187-F#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_SS1-100-C#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_SS2-107-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Ab minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_BN2-166-Ab_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Funk2-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Jazz2-110-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "The key signature of this music is F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Jazz2-187-F#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Jazz3-150-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_SS3-84-Bb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN1-147-Gb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN2-166-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "The key signature of this music is Ab minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Funk2-119-G_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Jazz3-137-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Jazz3-150-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock1-90-C#_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock2-142-D_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  }
+ ],
+ "qwen": [
+  {
+   "item": "00_BN1-147-Gb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C#:7(*5)/1"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:7(*5)/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "00_Funk1-114-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C# major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "C#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "00_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "00_Jazz1-200-B_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F#:9/1"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F#:9/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "00_Rock1-130-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "00_SS2-88-F_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "00_SS3-98-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F:7"
+   }
+  },
+  {
+   "item": "01_BN2-131-B_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_BN3-119-G_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Funk1-97-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Funk3-112-C#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F:7"
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "01_Jazz2-110-Bb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Rock2-142-D_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "F:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "F:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "01_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_BN2-131-B_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "F:7"
+   }
+  },
+  {
+   "item": "02_BN2-166-Ab_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:maj(#9)/b3"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_Funk1-97-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "02_Funk2-108-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G# major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "02_Jazz2-187-F#_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E:maj/1"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "E:maj/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_Rock2-142-D_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj/3"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "02_SS1-68-E_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "02_SS2-88-F_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "02_SS3-84-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "F:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_BN2-131-B_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "A:7"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "03_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj7/1"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "03_BN3-154-E_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E:maj7/1"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "03_BN3-154-E_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor"
+   }
+  },
+  {
+   "item": "03_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "03_Jazz1-130-D_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "A minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "03_Jazz2-187-F#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "E:7"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B:min7/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "F:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "03_SS1-100-C#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "03_SS2-107-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "G#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "04_BN2-166-Ab_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C# minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Funk2-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:min/b3"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "04_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G:min"
+   }
+  },
+  {
+   "item": "04_Jazz2-110-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G#:7"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:min7(4)"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "04_Jazz2-187-F#_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "B minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B:min7(4)/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Jazz3-150-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:maj7/5"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:maj(b5,*5)/3"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "04_SS3-84-Bb_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A# major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN1-147-Gb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C#9"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:9(*5)/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN2-166-Ab_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C# minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C#:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_BN3-119-G_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "05_Funk2-119-G_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:min7/b7"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Funk3-98-A_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "05_Jazz3-137-Eb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D#:maj7/1"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "05_Jazz3-150-C_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "G:9(*5)/1"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Rock1-90-C#_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G# major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G#:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "C minor"
+   }
+  },
+  {
+   "item": "05_Rock2-142-D_comp",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G:maj"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G:min"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Rock3-117-Bb_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "F:maj"
+   },
+   "annot_only": {
+    "correct": false,
+    "response": "F:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G#:maj"
+   }
+  },
+  {
+   "item": "05_Rock3-148-C_solo",
+   "question": "chord",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major"
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C:maj"
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "A#:maj"
+   }
+  },
+  {
+   "item": "00_BN1-147-Gb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Db major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Funk1-114-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Ab major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "00_Jazz1-200-B_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_Rock1-130-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "00_SS2-88-F_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "00_SS3-98-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_BN2-131-B_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_BN3-119-G_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk1-97-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk3-112-C#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Db major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G# minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Funk3-98-A_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F# minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "01_Jazz2-110-Bb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "F# major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Eb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Jazz3-137-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Eb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-142-D_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock2-85-F_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "01_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": false,
+    "response": "C minor",
+    "followed_annot": false
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN2-131-B_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN2-166-Ab_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Funk1-97-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Funk2-108-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Db major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_Jazz2-187-F#_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_Rock2-142-D_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_SS1-68-E_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "02_SS2-88-F_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "F minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "02_SS3-84-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_BN2-131-B_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "B minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "B minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_BN3-154-E_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_BN3-154-E_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "E major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "G minor",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "03_Jazz1-130-D_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Jazz2-187-F#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_SS1-100-C#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Db major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "03_SS2-107-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_BN2-166-Ab_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Funk2-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_Jazz2-110-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "Ab major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Jazz2-187-F#_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "F# minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "04_Jazz3-150-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "04_SS3-84-Bb_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "Bb major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN1-147-Gb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Gb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN2-166-Ab_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "B major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Ab minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_BN3-119-G_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "D major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E minor",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Funk2-119-G_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "G minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Funk3-98-A_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "A major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "A major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Jazz3-137-Eb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "C minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": true,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Jazz3-150-C_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock1-90-C#_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "E major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C# major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "E major",
+    "followed_annot": false
+   }
+  },
+  {
+   "item": "05_Rock2-142-D_comp",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "D minor",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock3-117-Bb_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": false,
+    "response": "G minor"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "Bb major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  },
+  {
+   "item": "05_Rock3-148-C_solo",
+   "question": "key",
+   "audio_only": {
+    "correct": true,
+    "response": "C major"
+   },
+   "audio_plus_annot": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "annot_only": {
+    "correct": true,
+    "response": "C major",
+    "followed_annot": true
+   },
+   "audio_plus_wrong_annot": {
+    "correct": false,
+    "response": "Eb major",
+    "followed_annot": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "04_Jazz3-150-C_solo",
+    "question": "key",
+    "ground_truth": "C major",
+    "true_key": "C major",
+    "annotation": "annotation_report -- key: C major | chords: 0.0s:C:maj, 0.0s:C:maj7/5, 1.6s:G:7(*5)/1, 1.6s:G:maj, 3.2s:A:min, 3.2s:A:min7(*5)/1, 4.8s:E:min, 4.8s:E:min7(*5)/1, 6.4s:F:maj, 6.4s:F:maj7/1, 8.0s:C:maj, 8.0s:C:maj7(11)/1, 9.6s:F:maj, 9.6s:F:maj9/2, 11.2s:G:(1,2,4)/2, 11.2s:G:maj, 12.8s:C:maj, 12.8s:C:maj7/5, 14.4s:G:7/1, 14.4s:G:maj, 16.0s:A:min, 16.0s:A:min7/1, 17.6s:E:min, 17.6s:E:min7(*5)/1",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/04_Jazz3-150-C_solo_mic.wav",
+      "raw_response": "G major",
+      "elapsed_s": 2.9
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: C major | chords: 0.0s:C:maj, 0.0s:C:maj7/5, 1.6s:G:7(*5)/1, 1.6s:G:maj, 3.2s:A:min, 3.2s:A:min7(*5)/1, 4.8s:E:min, 4.8s:E:min7(*5)/1, 6.4s:F:maj, 6.4s:F:maj7/1, 8.0s:C:maj, 8.0s:C:maj7(11)/1, 9.6s:F:maj, 9.6s:F:maj9/2, 11.2s:G:(1,2,4)/2, 11.2s:G:maj, 12.8s:C:maj, 12.8s:C:maj7/5, 14.4s:G:7/1, 14.4s:G:maj, 16.0s:A:min, 16.0s:A:min7/1, 17.6s:E:min, 17.6s:E:min7(*5)/1\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/04_Jazz3-150-C_solo_mic.wav",
+      "raw_response": "C major",
+      "elapsed_s": 3.67
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: C major | chords: 0.0s:C:maj, 0.0s:C:maj7/5, 1.6s:G:7(*5)/1, 1.6s:G:maj, 3.2s:A:min, 3.2s:A:min7(*5)/1, 4.8s:E:min, 4.8s:E:min7(*5)/1, 6.4s:F:maj, 6.4s:F:maj7/1, 8.0s:C:maj, 8.0s:C:maj7(11)/1, 9.6s:F:maj, 9.6s:F:maj9/2, 11.2s:G:(1,2,4)/2, 11.2s:G:maj, 12.8s:C:maj, 12.8s:C:maj7/5, 14.4s:G:7/1, 14.4s:G:maj, 16.0s:A:min, 16.0s:A:min7/1, 17.6s:E:min, 17.6s:E:min7(*5)/1\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": null,
+      "raw_response": "C major",
+      "elapsed_s": 0.91
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/04_Jazz3-150-C_solo_mic.wav",
+      "raw_response": "Eb major",
+      "elapsed_s": 5.02
+    }
+  ],
+  "meta": {
+    "model": "gemini-2.5-flash",
+    "ts": "2026-09-24T02:19:54Z"
+  }
+}

@@ -1,0 +1,1297 @@
+item_id,version,framing,expected,correct_letter,question,response,correct
+modgen_A_IV_vi_022,a,cold,D,D,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_A_IV_vi_022,a,mcq,D,D,"The chord A7 is the dominant seventh (V7) of which key?
+A) A
+B) G
+C) E
+D) D
+Answer with just the letter.",D,1
+modgen_A_IV_vi_022,a,cued,D,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_A_IV_vi_022,a,cot,D,D,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a V7 chord is:** The V7 (dominant seventh) chord is built on the fifth scale degree of a major or minor key. It has a specific sound that strongly pulls towards the tonic (I) chord. 2. **Identify the root of the given chord:** The given chord is A7. Its root is **A**. 3. **Relate the root of the V7 to the tonic:** If A is the fifth scale degree of a key, then the tonic (the ""home"" note, or I) of that key must be a perfect fifth *below* A. 4. **Count down a perfect fifth from A:** * Start at A. * Go down one step to G. * Go down one step ",1
+modgen_A_IV_vi_022,b,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_A_IV_vi_022,b,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) B
+C) G
+D) C
+Answer with just the letter.",A,1
+modgen_A_IV_vi_022,b,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_A_IV_vi_022,b,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the chord:** The chord is C#7. 2. **Understand ""dominant seventh (V7)"":",0
+modgen_A_V_ii_047,a,cold,E,D,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_A_V_ii_047,a,mcq,E,D,"The chord B7 is the dominant seventh (V7) of which key?
+A) B
+B) F
+C) A
+D) E
+Answer with just the letter.",D,1
+modgen_A_V_ii_047,a,cued,E,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_A_V_ii_047,a,cot,E,D,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** The V7 chord is built on the fifth (V) degree of a scale. It has a strong tendency to resolve to the tonic (I) chord of that key. 2. **Identify the given V7 chord:** The chord is B7. This means its root is B. 3. **Determine the relationship:** If B is the fifth degree of a key, we need to find what note is the first degree (the tonic) of that key. 4. **Count down a perfect fifth:** To find the tonic, we count down a perfect fifth from B. * Starting at B, go down: * B (5th) * A (4th) * G (3rd) * F (2nd)",1
+modgen_A_V_ii_047,b,cold,B,D,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_A_V_ii_047,b,mcq,B,D,"The chord F#7 is the dominant seventh (V7) of which key?
+A) C
+B) E
+C) F
+D) B
+Answer with just the letter.",D,1
+modgen_A_V_ii_047,b,cued,B,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_A_V_ii_047,b,cot,B,D,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure it out step-by-step: 1. **Identify the root of the given chord:** The chord is F#7. Its root is F#. 2. **Understand ""Dominant Seventh (V7)"":** A",0
+modgen_A_V_iii_026,a,cold,E,B,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_A_V_iii_026,a,mcq,E,B,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) E
+C) A
+D) B
+Answer with just the letter.",B,1
+modgen_A_V_iii_026,a,cued,E,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_A_V_iii_026,a,cot,E,B,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree (the dominant) of a major or minor key. It's a major triad with a minor seventh added. 2. **Identify the root of the given chord:** The given chord is B7. The root of this chord is **B**. 3. **Relate the root to the tonic:** If B is the dominant (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* B. 4. **Count down a perfect fifth from B:** * B (the dominant, 5th degree) * A (4th degree) * G (3rd degree) * F (2nd degree) * **E** (th",1
+modgen_A_V_iii_026,b,cold,C#,C,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_A_V_iii_026,b,mcq,C#,C,"The chord G#7 is the dominant seventh (V7) of which key?
+A) D
+B) G
+C) C#
+D) F
+Answer with just the letter.",C,1
+modgen_A_V_iii_026,b,cued,C#,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_A_V_iii_026,b,cot,C#,C,"The chord G#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's a step-by-step breakdown: 1. **Identify the root of the G#7 chord:** The root is G#. 2. **Understand what V7 means:** The V7 chord is built on the 5th scale degree of a key. 3. **Determine the tonic:** If G# is the 5th scale degree, you need to find the note that is a perfect fifth below G# (or a perfect fourth above G#). Let's count down a perfect fifth from G#: * G# (start) * F# * E * D * C# (This is 5 scale degrees down from G#) So, G# is the V (fifth degree) of the key of **C#**. The tonic note of that key is **C#**.",0
+modgen_A_bVII_ii_033,a,cold,G,B,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_A_bVII_ii_033,a,mcq,G,B,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) G
+C) D
+D) C
+Answer with just the letter.",B,1
+modgen_A_bVII_ii_033,a,cued,G,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_A_bVII_ii_033,a,cot,G,B,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thought process: 1. **Understand ""Dominant Seventh (V7)"":** The dominant seventh chord (V7) is built on the fifth degree (the dominant) of a major scale. It consists of a major triad and a minor seventh. 2. **Identify the Root of the Given Chord:** The given chord is D7. The root of this chord is D. 3. **Relate the Root to the Key:** Since D7 is the V7 chord, its root (D) is the *dominant* (the 5th scale degree) of the key we're trying to find. 4. **Find the Tonic:** If D is the 5th scale degree, we need to find the note that is a perfect fifth *below* D.",0
+modgen_A_bVII_ii_033,b,cold,B,D,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_A_bVII_ii_033,b,mcq,B,D,"The chord F#7 is the dominant seventh (V7) of which key?
+A) F
+B) E
+C) C
+D) B
+Answer with just the letter.",D,1
+modgen_A_bVII_ii_033,b,cued,B,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_A_bVII_ii_033,b,cot,B,D,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand the role of the Dominant Seventh (V7) chord:** The V7 chord is built on the **fifth scale degree (the dominant)** of a key. It has a strong pull towards the tonic (the first scale degree). 2. **Identify the root of the given chord:** The given chord is F#7. The root of this chord is **F#**. 3. **Relate the root to the dominant:** If F#7 is the V7 chord, then F# must be the **dominant (the 5th scale degree)** of the key we are looking for. 4. **Find the tonic (1st scale degree):** To find the tonic from the dominant (5",0
+modgen_A_bVII_vi_036,a,cold,G,A,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_A_bVII_vi_036,a,mcq,G,A,"The chord D7 is the dominant seventh (V7) of which key?
+A) G
+B) D
+C) C
+D) A
+Answer with just the letter.",A,1
+modgen_A_bVII_vi_036,a,cued,G,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_A_bVII_vi_036,a,cot,G,A,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth degree (V) of a major scale. Its purpose is to create tension that resolves to the tonic (I). 2. **Identify the Given Chord:** The chord in question is D7. 3. **Determine the Root of the Chord:** The root of D7 is D. 4. **Relate the Root to the Dominant Function:** If D7 is the V7 chord of some key, then D must be the **fifth scale degree** of that key. 5. **Find the Tonic (First Scale Degree):** To find the tonic (the first scale degree), we need to count down five ste",1
+modgen_A_bVII_vi_036,b,cold,F#,D,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_A_bVII_vi_036,b,mcq,F#,D,"The chord C#7 is the dominant seventh (V7) of which key?
+A) G
+B) C
+C) B
+D) F#
+Answer with just the letter.",D,1
+modgen_A_bVII_vi_036,b,cued,F#,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_A_bVII_vi_036,b,cot,F#,D,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand Dominant Seventh (V7):** A dominant seventh chord is built on the **fifth** scale degree of a major or minor key. It has a strong pull to resolve to the tonic (the first degree). 2. **Identify the Root of the Given Chord:** The given chord is C#7. The root of this chord is **C#**. 3. **Relate the Root to the Tonic:** If C# is the *fifth* scale degree (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* C#. 4. **Calculate a Perfect Fifth Below C#:** * Starting at C#, count down 7 semitones (a perfect fifth). * C# -> C -",0
+modgen_As_IV_ii_035,a,cold,Eb,D,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_As_IV_ii_035,a,mcq,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) A
+D) Eb
+Answer with just the letter.",D,1
+modgen_As_IV_ii_035,a,cued,Eb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_As_IV_ii_035,a,cot,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Here's how to figure that out step-by-step: 1. **Understand what V7 means:** The V7 (dominant seventh) chord is built on the **,0
+modgen_As_IV_ii_035,b,cold,C,C,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_As_IV_ii_035,b,mcq,C,C,"The chord G7 is the dominant seventh (V7) of which key?
+A) D
+B) F
+C) C
+D) G
+Answer with just the letter.",C,1
+modgen_As_IV_ii_035,b,cued,C,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_As_IV_ii_035,b,cot,C,C,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break it down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth (V) scale degree of a major scale. It creates a strong pull towards the tonic (I) chord. 2. **Identify the root of the given chord:** The given chord is G7. Its root is G. 3. **Relate the root to the scale degree:** If G7 is the V7 chord, then G must be the **fifth scale degree** of the key we are trying to find. 4. **Find the tonic (first scale degree):** To find the tonic, you need to count down a perfect fifth from G. * G (5th degree) * F (4th degree) * E",1
+modgen_As_IV_iii_003,a,cold,Eb,A,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_As_IV_iii_003,a,mcq,Eb,A,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) Eb
+B) B
+C) F
+D) A
+Answer with just the letter.",A,1
+modgen_As_IV_iii_003,a,cued,Eb,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_As_IV_iii_003,a,cot,Eb,A,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the Chord:** The given chord is Bb7. This is a dominant seventh chord. 2. **Understand Dominant Seventh Function:** A dominant seventh (V7) chord is built on the fifth scale degree of a major key (or the harmonic minor/melodic minor of a minor key). It strongly resolves to the tonic (I) chord. 3. **Find the Root of the V7 Chord:** The root of the Bb7 chord is Bb. 4. **Relate the Root to the Tonic:** If Bb is the 5th scale degree (V), we need to find the 1st scale degree (I). To do this, we count down a perfect fifth from Bb. * Bb (5th degree) *",1
+modgen_As_IV_iii_003,b,cold,D,D,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_As_IV_iii_003,b,mcq,D,D,"The chord A7 is the dominant seventh (V7) of which key?
+A) G
+B) E
+C) A
+D) D
+Answer with just the letter.",D,1
+modgen_As_IV_iii_003,b,cued,D,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_As_IV_iii_003,b,cot,D,D,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand Dominant Seventh Chords (V7):** A dominant seventh chord is built on the fifth (V) degree of a major scale. Its primary function is to resolve to the tonic (I) chord of that key. 2. **Identify the Given Chord:** You have the A7 chord. 3. **Determine the Root of the V7 Chord:** The root of the A7 chord is A. 4. **Relate the V7 Root to the Tonic (I):** If A is the V (fifth scale degree) of a key, then the tonic (I) of that key must be a perfect fifth *below* A, or a perfect fourth *above* A. 5. **Calculate the Tonic:** * Counting down a perfect",1
+modgen_As_IV_vi_065,a,cold,Eb,B,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_As_IV_vi_065,a,mcq,Eb,B,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) F
+B) Eb
+C) B
+D) A
+Answer with just the letter.",B,1
+modgen_As_IV_vi_065,a,cued,Eb,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_As_IV_vi_065,a,cot,Eb,B,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is Bb7. Its root is **Bb**. 2. **,0
+modgen_As_IV_vi_065,b,cold,G,D,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_As_IV_vi_065,b,mcq,G,D,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) D
+C) C
+D) G
+Answer with just the letter.",D,1
+modgen_As_IV_vi_065,b,cued,G,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_As_IV_vi_065,b,cot,G,D,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break it down: 1. **Identify the given chord:** The chord is D7. 2. **Understand ""dominant seventh (V7)"":** A V7 chord is built on the fifth scale degree (the dominant) of a key. 3. **Relate the chord root to the dominant:** If D7 is the V7 chord, then D is the 5th scale degree of the key we're looking for. 4. **Find the tonic:** If D is the 5th scale degree, then the 1st scale degree (the tonic) is a perfect fifth below D. * Counting down a perfect fifth from D: D -> C -> B -> A -> G. Therefore, D7 is the dominant seventh (V7) of the key of **G Major**. The tonic note of that key is **G",1
+modgen_As_V_ii_062,a,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_As_V_ii_062,a,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) B
+B) C
+C) F
+D) G
+Answer with just the letter.",C,1
+modgen_As_V_ii_062,a,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_As_V_ii_062,a,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a V7 (Dominant Seventh) chord is:** A dominant seventh chord is built on the 5th degree of a major scale (or harmonic minor scale). It's called ""dominant"" because it has a strong tendency to resolve to the tonic (the 1st degree of the scale). 2. **Identify the root of the given chord:** The chord is C7, so its root is **C**. 3. **Relate the root to the target key:** If C7 is the V7 chord, then its root (C) must be the **5th scale degree** of the key we're looking for. 4. **Find the tonic (1st scale degree):** To find the 1st scale degree",1
+modgen_As_V_ii_062,b,cold,C,B,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_As_V_ii_062,b,mcq,C,B,"The chord G7 is the dominant seventh (V7) of which key?
+A) D
+B) C
+C) G
+D) F
+Answer with just the letter.",B,1
+modgen_As_V_ii_062,b,cued,C,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_As_V_ii_062,b,cot,C,B,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the given chord:** The chord is G7. 2. **Understand ""dominant seventh (V7)"":** A dominant seventh chord is built on the 5th scale degree (the dominant) of a major scale. Its root is the dominant note. 3. **Relate the dominant to the tonic:** If G is the dominant (the V) of a key, then the tonic (the I) of that key must be a perfect fifth *below* G, or a perfect fourth *above* G. 4. **Calculate the tonic:** * Counting down a perfect fifth from G leads us to C. * Counting up a perfect fourth from G leads us to C. Therefore, G7 is the dominant sev",1
+modgen_As_V_iii_031,a,cold,F,A,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_As_V_iii_031,a,mcq,F,A,"The chord C7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) C
+D) G
+Answer with just the letter.",A,1
+modgen_As_V_iii_031,a,cued,F,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_As_V_iii_031,a,cot,F,A,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** * A V7 chord is built on the **fifth (V)** scale degree of a key. * It always has a major triad and a minor seventh (e.g., C-E-G-Bb for C7). 2. **Identify the root of the given chord:** * The given chord is C7, so its root is **C**. 3. **Relate the root of the V7 chord to the tonic:** * If C is the fifth (V) scale",0
+modgen_As_V_iii_031,b,cold,D,C,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_As_V_iii_031,b,mcq,D,C,"The chord A7 is the dominant seventh (V7) of which key?
+A) E
+B) A
+C) D
+D) G
+Answer with just the letter.",C,1
+modgen_As_V_iii_031,b,cued,D,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_As_V_iii_031,b,cot,D,C,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth scale degree (the dominant) of a major scale. Its characteristic sound is created by the major triad plus a minor seventh above the root. 2. **Identify the given chord:** The chord is A7. 3. **Determine the root of the A7 chord:** The root is A. 4. **Relate the root of the V7 chord to the key:** If A7 is the V7 chord of a key, then A itself is the *fifth scale degree* of that key. 5. **Find the tonic (1st scale degree):** To find the tonic, we need to coun",1
+modgen_As_V_vi_023,a,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_As_V_vi_023,a,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) G
+B) B
+C) F
+D) C
+Answer with just the letter.",C,1
+modgen_As_V_vi_023,a,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_As_V_vi_023,a,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand ""V7 chord"":** A V7 chord is a dominant seventh chord built on the fifth scale degree (V) of a major key. 2. **Identify the root of the given chord:** The given chord is C7. The root of this chord is C. 3. **Relate the root to the key:** Since C7 is the V7 chord, its root (C) must be the fifth scale degree of the key we're trying to find. 4. **Find the tonic:** If C is the fifth scale degree, we need to go down a perfect fifth from C to find the first scale degree (the tonic). * Counting down a perfect fifth from C: * C (1st) * B (7th) * A (6t",1
+modgen_As_V_vi_023,b,cold,G,C,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_As_V_vi_023,b,mcq,G,C,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) D
+C) G
+D) C
+Answer with just the letter.",C,1
+modgen_As_V_vi_023,b,cued,G,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_As_V_vi_023,b,cot,G,C,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thought process: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth (dominant) degree of a scale. It has a major triad quality plus a minor seventh above the root. Its function is to strongly resolve to the tonic (I) chord of that key. 2. **Identify the given chord:** The chord is D7. 3. **Identify the root of the given chord:** The root of D7 is D. 4. **Relate the root of the V7 chord to the tonic:** If D is the dominant (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* D. 5. **Calculate the",0
+modgen_As_bVII_iii_002,a,cold,Ab,D,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_As_bVII_iii_002,a,mcq,Ab,D,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) E
+B) B
+C) D
+D) Ab
+Answer with just the letter.",D,1
+modgen_As_bVII_iii_002,a,cued,Ab,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_As_bVII_iii_002,a,cot,Ab,D,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step by step: 1. **Understand V7:** The V7 (dominant seventh) chord is built on the 5th scale degree of a key. Its root is the dominant of that key. 2. **Identify the Root of the Given Chord:** The given chord is Eb7. Its root is Eb. 3. **Relate the Root to the Key:** If Eb is the 5th scale degree (the dominant) of a key, we need to find the key where Eb is the dominant. To do this, we go down a perfect fifth from Eb. 4. **Calculate a Perfect Fifth Below Eb:** Counting down a perfect fifth from Eb lands you on Ab. Therefore, Eb7 is the dominant seventh (V7) of the",1
+modgen_As_bVII_iii_002,b,cold,D,D,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_As_bVII_iii_002,b,mcq,D,D,"The chord A7 is the dominant seventh (V7) of which key?
+A) A
+B) G
+C) E
+D) D
+Answer with just the letter.",D,1
+modgen_As_bVII_iii_002,b,cued,D,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_As_bVII_iii_002,b,cot,D,D,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a dominant seventh (V7) chord is:** * A V7 chord is built on the fifth scale degree (V) of a major or minor key. * It always has a major triad (root, major third, perfect fifth) and a minor seventh interval above the root. * Its primary function is to create tension that resolves to the tonic (I) chord. 2. **Identify the given chord:** * The given chord is A7. * The root of this chord is A. 3. **Relate the V7 root to the tonic:** * Since A7 is the V7 chord, its root (A) must be the 5th scale degree of the key we are looking for. 4. **Fin",0
+modgen_As_bVII_vi_049,a,cold,Ab,B,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_As_bVII_vi_049,a,mcq,Ab,B,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) E
+B) Ab
+C) D
+D) B
+Answer with just the letter.",B,1
+modgen_As_bVII_vi_049,a,cued,Ab,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_As_bVII_vi_049,a,cot,Ab,B,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand V7 Chord:** A dominant seventh (V7) chord is built on the fifth scale degree of a major key. It is a major triad with an added minor seventh. 2. **Identify the Root:** The given chord is Eb7. Its root is Eb. 3. **Find the Tonic:** If Eb is the fifth scale degree (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* Eb. * A perfect fifth below Eb is Ab. 4. **Verify:** * If the key is Ab Major, the scale is Ab-Bb-C-Db-Eb-F-G-Ab. * The fifth degree of the Ab Major scale is Eb. * A dominant seventh chord built on Eb (Eb7) consists of Eb",1
+modgen_As_bVII_vi_049,b,cold,G,A,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_As_bVII_vi_049,b,mcq,G,A,"The chord D7 is the dominant seventh (V7) of which key?
+A) G
+B) A
+C) C
+D) D
+Answer with just the letter.",A,1
+modgen_As_bVII_vi_049,b,cued,G,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_As_bVII_vi_049,b,cot,G,A,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand the V7 Chord:** The dominant seventh (V7) chord is built on the fifth scale degree (the dominant) of a major scale. Its root is the dominant note of the key. 2. **Identify the Root of the Given Chord:** The given chord is D7. The root of this chord is **D**. 3. **Relate the Root to the Target Key:** Since D is the root of the V7 chord, it means D is the **fifth scale degree** of the key we are trying to find. 4. **Find the First Scale Degree (Tonic):** To find the tonic (the first scale degree), we need to count down a perfect fifth from D, o",1
+modgen_B_IV_ii_009,a,cold,E,C,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_B_IV_ii_009,a,mcq,E,C,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) E
+D) A
+Answer with just the letter.",C,1
+modgen_B_IV_ii_009,a,cued,E,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_B_IV_ii_009,a,cot,E,C,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step-by-step: 1. **Understand V7 Chord:** A V7 (dominant seventh) chord is built on the 5th scale degree of a major or minor key. 2. **Identify the Root of B7:** The root of the B7 chord is B. 3. **B is the 5th Scale Degree:** If B7 is the V7 chord, then B must be the 5th scale degree of the target key. 4. **Count Down to Find the Tonic:** To find the 1st scale degree (the tonic), count down a perfect fifth from B. * B -> A -> G -> F -> E Therefore, B is the 5th degree of the key of **E Major** or **E minor**. The tonic note of that key is **E**.",1
+modgen_B_IV_ii_009,b,cold,C#,D,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_B_IV_ii_009,b,mcq,C#,D,"The chord G#7 is the dominant seventh (V7) of which key?
+A) F
+B) D
+C) G
+D) C#
+Answer with just the letter.",D,1
+modgen_B_IV_ii_009,b,cued,C#,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_B_IV_ii_009,b,cot,C#,D,"The chord G#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth scale degree (the dominant) of a major or minor key. It's called ""V7"" because it's the 5th chord in the scale with an added minor seventh. 2. **Identify the root of the given chord:** The given chord is G#7, so its root is G#. 3. **Relate the root to the tonic:** If G# is the *dominant* (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* G#. 4. **Calculate a perfect fifth below G#:** * Starting at G#, count down five scale degrees.",0
+modgen_B_IV_vi_057,a,cold,E,D,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_B_IV_vi_057,a,mcq,E,D,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) A
+C) B
+D) E
+Answer with just the letter.",D,1
+modgen_B_IV_vi_057,a,cued,E,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_B_IV_vi_057,a,cot,E,D,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step-by-step: 1. **Understand the function of a Dominant Seventh (V7) chord:** The V7 chord is built on the fifth (dominant) scale degree of a key. It strongly pulls to the tonic (I) chord. 2. **Identify the root of the given chord:** The chord is B7. The root of this chord is **B**. 3. **Relate the root to,0
+modgen_B_IV_vi_057,b,cold,G#,A,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_B_IV_vi_057,b,mcq,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) G#
+B) A
+C) C
+D) D
+Answer with just the letter.",A,1
+modgen_B_IV_vi_057,b,cued,G#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_B_IV_vi_057,b,cot,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step-by-step: 1. **Identify the root of the given chord:** The chord is Eb7. The root is Eb. 2. **Understand what a V7 chord means:** A dominant seventh (V7) chord is built on the 5th scale degree (the dominant) of a major key. 3. **Relate the root to the key:** Since Eb is the root of the V7 chord, it means Eb is the 5th scale degree of the key we're looking for. 4. **Find the 1st scale degree (the tonic):** If Eb is the 5th degree, you need to go down a perfect fifth from Eb to find the 1st degree (the tonic). * Counting down a perfect fifth from Eb: * Eb (start",0
+modgen_B_V_ii_050,a,cold,F#,B,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_B_V_ii_050,a,mcq,F#,B,"The chord C#7 is the dominant seventh (V7) of which key?
+A) B
+B) F#
+C) C
+D) G
+Answer with just the letter.",B,1
+modgen_B_V_ii_050,a,cued,F#,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_B_V_ii_050,a,cot,F#,B,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the root of the V7 chord:** The given chord is C#7, so its root is C#. 2. **Understand the relationship between V7 and the tonic:** The dominant seventh (V7) chord is built on the fifth degree of the scale. This means the tonic of the key is a perfect fifth *below* the root of the V7 chord. 3. **Calculate a perfect fifth below C#:** * Starting at C#, count down five scale degrees (perfect fifth). * C# -> B -> A# -> G# -> **F#** Therefore, C#7 is the dominant seventh (V7) of the key of **F# Major** (or F# minor). The tonic note of that key is **",0
+modgen_B_V_ii_050,b,cold,C#,A,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_B_V_ii_050,b,mcq,C#,A,"The chord G#7 is the dominant seventh (V7) of which key?
+A) C#
+B) D
+C) F
+D) G
+Answer with just the letter.",A,1
+modgen_B_V_ii_050,b,cued,C#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_B_V_ii_050,b,cot,C#,A,"The chord G#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand ""Dominant Seventh (V7)"":** The V7 chord is built on the fifth scale degree of",0
+modgen_B_V_iii_059,a,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_B_V_iii_059,a,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) C
+C) G
+D) B
+Answer with just the letter.",A,1
+modgen_B_V_iii_059,a,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_B_V_iii_059,a,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step-by-step: 1. **Identify the root of the given chord:** The chord is C#7. Its root is C,0
+modgen_B_V_iii_059,b,cold,Eb,D,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_B_V_iii_059,b,mcq,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) B
+B) A
+C) F
+D) Eb
+Answer with just the letter.",D,1
+modgen_B_V_iii_059,b,cued,Eb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,0
+modgen_B_V_iii_059,b,cot,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the Chord:** The given chord is Bb7. 2. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth degree (V) of a major scale. Its root is the V of the key. 3. **Find the Root of the Given Chord:** The root of Bb7 is Bb. 4. **Relate the Root to the Key:** Since Bb7 is the V7 chord, its root (Bb) is the fifth scale degree (V) of the key we're trying to find. 5. **Determine the Tonic (I):** To find the tonic (I) of the key, we need to count down a perfect fifth from Bb (which is our V). * Bb (V) * A (IV) * G (III) * F",1
+modgen_B_bVII_vi_014,a,cold,A,C,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_B_bVII_vi_014,a,mcq,A,C,"The chord E7 is the dominant seventh (V7) of which key?
+A) B
+B) E
+C) A
+D) D
+Answer with just the letter.",C,1
+modgen_B_bVII_vi_014,a,cued,A,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_B_bVII_vi_014,a,cot,A,C,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step by step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth (V) degree of a major or minor scale. It has a strong pull towards the tonic (I) of that key. 2. **Identify the Root of the Given Chord:** The given chord is E7. So, the root of this dominant seventh chord is E. 3. **Relate the Root to the Tonic:** If E is the V (fifth degree) of the key, then the tonic (I) of that key must be a perfect fifth *below* E. 4. **Count Down a Perfect Fifth:** * Starting from E, count down five scale degrees: * E (5th) * D (4th) * C (",1
+modgen_B_bVII_vi_014,b,cold,G#,A,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_B_bVII_vi_014,b,mcq,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) G#
+B) D
+C) A
+D) C
+Answer with just the letter.",A) G#,1
+modgen_B_bVII_vi_014,b,cued,G#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_B_bVII_vi_014,b,cot,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thinking process: 1. **Identify the given chord:** The chord is Eb7. 2. **Understand its function:** It's the Dominant Seventh (V7) chord. 3. **Recall the relationship between V7 and the tonic:** The root of the V7 chord is the **dominant** (the 5th scale degree) of the key it belongs to. 4. **Determine the tonic from the dominant:** To find the tonic (1st scale degree), you need to go down a perfect fifth from the dominant, or up a perfect fourth from the dominant. * Starting from Eb (our dominant): * Going down a perfect fifth: Eb -> Db -> Cb -> Bbb -> **Ab** * Going ",1
+modgen_C_IV_ii_013,a,cold,F,D,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_C_IV_ii_013,a,mcq,F,D,"The chord C7 is the dominant seventh (V7) of which key?
+A) G
+B) B
+C) C
+D) F
+Answer with just the letter.",D,1
+modgen_C_IV_ii_013,a,cued,F,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_C_IV_ii_013,a,cot,F,D,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth (V) scale degree of a major or minor key. Its primary function is to create tension that resolves to the tonic (I) chord. The ""7"" indicates it includes a minor seventh above the root. 2. **Identify the root of the given chord:** The given chord is C7. Its root is C. 3. **Relate the root to the key:** If C7 is the V7 chord of a certain key, then C must be the 5th scale degree (the V) of that key. 4. **Find the tonic note:** To find the tonic note (the 1st s",1
+modgen_C_IV_ii_013,b,cold,D,B,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_C_IV_ii_013,b,mcq,D,B,"The chord A7 is the dominant seventh (V7) of which key?
+A) G
+B) D
+C) E
+D) A
+Answer with just the letter.",B,1
+modgen_C_IV_ii_013,b,cued,D,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_C_IV_ii_013,b,cot,D,B,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a dominant seventh chord (V7) is:** A dominant seventh chord is built on the **fifth (V)** scale degree of a major or minor key. It has a strong tendency to resolve to the tonic (I) of that key. 2. **Identify the root of the given chord:** The given chord is A7. Its root is **A**. 3. **Relate the root of the V7 chord to the tonic (I) of the key:** If A is the fifth scale degree (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* A. 4. **Calculate the note that is a perfect fifth below A:** * Starting from A, coun",1
+modgen_C_IV_iii_046,a,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_C_IV_iii_046,a,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) C
+B) B
+C) F
+D) G
+Answer with just the letter.",C,1
+modgen_C_IV_iii_046,a,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_C_IV_iii_046,a,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a V7 (Dominant Seventh) chord is:** A V7 chord is built on the fifth scale degree (the dominant) of a major scale. Its primary function is to resolve to the tonic (I) chord of that scale. 2. **Identify the root of the given chord:** The given chord is C7. The root of this chord is C. 3. **Relate the root to the dominant function:** If C7 is the V7 chord of some key, then C must be the 5th scale degree (the dominant) of that key. 4. **Find the tonic (1st scale degree):** To find the 1st scale degree (the tonic) from the 5th scale degree (",1
+modgen_C_IV_iii_046,b,cold,E,B,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_C_IV_iii_046,b,mcq,E,B,"The chord B7 is the dominant seventh (V7) of which key?
+A) B
+B) E
+C) A
+D) F
+Answer with just the letter.",B,1
+modgen_C_IV_iii_046,b,cued,E,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_C_IV_iii_046,b,cot,E,B,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the Root of the Given Chord:** The chord is B7. The root of this chord is **B**. 2. **Understand Dominant Seventh (V7) Function:** A dominant seventh chord is built on the **fifth scale degree (V)** of a key. This means that the root of the B7 chord (which is B) is the fifth note of the scale of the key we're looking for. 3. **Find the Tonic Note:** If B is the 5th scale degree, we need to count down a perfect fifth (or up a perfect fourth) from B to find the 1st scale degree (the tonic). * Counting down a perfect fifth from B: * B (5th) * A (4",1
+modgen_C_IV_vi_054,a,cold,F,A,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_C_IV_vi_054,a,mcq,F,A,"The chord C7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) C
+D) G
+Answer with just the letter.",A,1
+modgen_C_IV_vi_054,a,cued,F,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_C_IV_vi_054,a,cot,F,A,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree of a major or minor key. It's called ""dominant"" because the fifth scale degree is also known as the dominant. It contains a major triad and a minor seventh. 2. **Identify the root of the given chord:** The chord is C7. The root of this chord is C. 3. **Relate the root of the V7 to the tonic:** If C is the dominant (the 5th scale degree) of a key, then the tonic of that key must be a perfect fifth *below* C, or a perfect fourth *above*",0
+modgen_C_IV_vi_054,b,cold,A,D,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_C_IV_vi_054,b,mcq,A,D,"The chord E7 is the dominant seventh (V7) of which key?
+A) D
+B) E
+C) B
+D) A
+Answer with just the letter.",D,1
+modgen_C_IV_vi_054,b,cued,A,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_C_IV_vi_054,b,cot,A,D,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand Dominant Seventh (V7):** A dominant seventh chord is built on the fifth scale degree (V) of a major or minor key. Its purpose is to create tension that resolves to the tonic (I) chord. 2. **Identify the Root of E7:** The root of the E7 chord is E. 3. **Find the Tonic:** If E is the fifth scale degree (V) of a key, we need to find the note that is a perfect fifth below E. * Counting down a perfect fifth from E: E -> D -> C -> B -> A. 4. **Conclusion:** E is the V (fifth) of the key of A. Therefore, the chord E7 is the dominant seventh (V7) of ",1
+modgen_C_V_ii_064,a,cold,G,D,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_C_V_ii_064,a,mcq,G,D,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) D
+C) C
+D) G
+Answer with just the letter.",D,1
+modgen_C_V_ii_064,a,cued,G,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_C_V_ii_064,a,cot,G,D,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what ""Dominant Seventh (V7)"" means:** A dominant seventh chord is built on the fifth degree (the dominant) of a major scale. Its typical function is to lead strongly to the tonic (the first degree) of that key. 2. **Identify the given chord:** The chord is D7. This means the root of the dominant seventh chord is D. 3. **Relate the root of the V7 chord to the tonic:** If D is the 5th degree of the scale, we need to find the 1st degree (the tonic). To do this, we can count down 5 scale steps from D, or more simply, identify the note a perfect f",0
+modgen_C_V_ii_064,b,cold,D,B,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_C_V_ii_064,b,mcq,D,B,"The chord A7 is the dominant seventh (V7) of which key?
+A) E
+B) D
+C) G
+D) A
+Answer with just the letter.",B,1
+modgen_C_V_ii_064,b,cued,D,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_C_V_ii_064,b,cot,D,B,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""Dominant Seventh (V7)"":** The dominant seventh chord (V7) is built on the fifth scale degree (the dominant) of a key. Its function is to resolve to the tonic (the first scale degree). 2. **Identify the Root of the Given Chord:** The given chord is A7. The root of this chord is A. 3. **Relate the Root of the V7 to the Tonic:** If A is the V (the fifth scale degree) of a key, then the tonic of that key must be a perfect fifth *below* A. 4. **Calculate the Tonic Note:** Counting down a perfect fifth from A: * A (1) * G (2) * F (3) * E (4) *",0
+modgen_C_V_iii_055,a,cold,G,C,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_C_V_iii_055,a,mcq,G,C,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) C
+C) G
+D) D
+Answer with just the letter.",C,1
+modgen_C_V_iii_055,a,cued,G,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_C_V_iii_055,a,cot,G,C,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** * A dominant seventh chord is built on the fifth (V) degree of a scale. * It consists of a major triad (root, major third, perfect fifth) and a minor seventh above the root. * Its primary function is to resolve strongly to the tonic (I) chord of the key. 2. **Identify the given chord:** * The given chord is D7. 3. **Determine the root of the D7 chord:** * The root of D7 is **D**. 4. **Relate the V7 root to the tonic:** * Since D7 is the **V7** chord, its root (D) is the **fifth degree** of the scale we",1
+modgen_C_V_iii_055,b,cold,E,C,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_C_V_iii_055,b,mcq,E,C,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) E
+D) A
+Answer with just the letter.",C,1
+modgen_C_V_iii_055,b,cued,E,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_C_V_iii_055,b,cot,E,C,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth (V) degree of a major or minor scale. Its purpose is to create tension that resolves to the tonic (I) chord. 2. **Identify the root of the given chord:**,0
+modgen_C_V_vi_071,a,cold,G,D,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_C_V_vi_071,a,mcq,G,D,"The chord D7 is the dominant seventh (V7) of which key?
+A) C
+B) A
+C) D
+D) G
+Answer with just the letter.",D,1
+modgen_C_V_vi_071,a,cued,G,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_C_V_vi_071,a,cot,G,D,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thinking: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth (V) scale degree of a major or minor key. Its primary function is to resolve to the tonic (I). 2. **Identify the Root of the Given Chord:** The chord is D7. The root of this chord is D. 3. **Relate the Root to the Tonic:** If D is the V (fifth scale degree) of a key, then the tonic (I) of that key must be a perfect fifth *below* D. 4. **Count Down a Perfect Fifth from D:** * D (V) * C (IV) * B (III) * A (II) * G (I) Alternatively, ask yourself: ""What note is D a perfect f",1
+modgen_C_V_vi_071,b,cold,A,C,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_C_V_vi_071,b,mcq,A,C,"The chord E7 is the dominant seventh (V7) of which key?
+A) D
+B) E
+C) A
+D) B
+Answer with just the letter.",C,1
+modgen_C_V_vi_071,b,cued,A,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_C_V_vi_071,b,cot,A,C,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break it down step by step: 1. **Identify the root of the dominant seventh chord:** The chord is E7. The root of this chord is **E**. 2. **Understand the relationship between V7 and the tonic:** A dominant seventh chord (V7) is built on the fifth degree of the scale. The key's tonic (I) is therefore a perfect fifth *below* the V7 chord's root, or a perfect fourth *above* it. 3. **Calculate the tonic note:** * If E is the 5th degree of a scale, we need to find the 1st degree. * Counting down a perfect fifth from E: E -> D -> C -> B -> **A**. * (Alternatively, counting up a perfect fourth ",1
+modgen_C_bVII_ii_001,a,cold,Bb,C,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,The chord F7 is the dominant seventh (V7) of the key whose tonic is a perfect fifth below F. Counting down a perfect fifth from F: F -> E -> D,0
+modgen_C_bVII_ii_001,a,mcq,Bb,C,"The chord F7 is the dominant seventh (V7) of which key?
+A) C
+B) E
+C) Bb
+D) F
+Answer with just the letter.",C,1
+modgen_C_bVII_ii_001,a,cued,Bb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_C_bVII_ii_001,a,cot,Bb,C,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Okay, let's break this down step-by-step: 1. **Identify the given chord:** The chord is F7. 2. **Understand ""Dominant Seventh (V7)"":** A V7 chord is built on the fifth scale degree of a key. The root of the V7 chord *is* the dominant note of that key. 3. **Determine the root of F7:** The root of the F7 chord is F. 4. **Relate the root to the key:** If F7 is the V7 chord, then F is the **dominant** (the 5th scale degree) of the target key. 5. **Find the tonic:** To find the tonic (the 1st scale degree) when you know the 5th scale degree, you need to count *down* a perfect fifth from the dominan",0
+modgen_C_bVII_ii_001,b,cold,D,C,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_C_bVII_ii_001,b,mcq,D,C,"The chord A7 is the dominant seventh (V7) of which key?
+A) G
+B) A
+C) D
+D) E
+Answer with just the letter.",C,1
+modgen_C_bVII_ii_001,b,cued,D,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_C_bVII_ii_001,b,cot,D,C,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree of a key. It functions strongly to resolve to the tonic (I) chord of that key. 2. **Identify the root of the given V7 chord:** The given chord is A7, so its root is A. 3. **Relate the root to the tonic:** If A is the *fifth* scale degree of a key, we need to find what note is the *first* scale degree (the tonic). 4. **Count back from the fifth degree:** * A (5th degree) * G (4th degree) * F (3rd degree) * E (2nd degree) * D (1st degree - the tonic!) Therefo",1
+modgen_C_bVII_iii_011,a,cold,Bb,C,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_C_bVII_iii_011,a,mcq,Bb,C,"The chord F7 is the dominant seventh (V7) of which key?
+A) E
+B) F
+C) Bb
+D) C
+Answer with just the letter.",C,1
+modgen_C_bVII_iii_011,a,cued,Bb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B♭,0
+modgen_C_bVII_iii_011,a,cot,Bb,C,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the given chord:** The chord is F7. 2. **Understand what V7 means:** A V7 (dominant seventh) chord is built on the 5th scale degree of a major or minor key. 3. **Find the root of the V7 chord:** The root of F7 is F. 4. **Determine the tonic:** If F is the 5th scale degree, we need to find the 1st scale degree (the tonic) of that key. To do this, we count down a perfect fifth from F (or up a perfect fourth). * Counting down a perfect fifth from F: * F (5th) * E (4th) * D (3rd) * C (2nd) * **Bb** (1st) * Alternatively, counting up a perfect fourt",1
+modgen_C_bVII_iii_011,b,cold,E,D,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_C_bVII_iii_011,b,mcq,E,D,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) A
+C) B
+D) E
+Answer with just the letter.",D,1
+modgen_C_bVII_iii_011,b,cued,E,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_C_bVII_iii_011,b,cot,E,D,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand the Dominant-Tonic Relationship:** The dominant seventh chord (V7) is built on the 5th scale degree of a key. It resolves strongly to the tonic (I) chord, which is built on the 1st scale degree. 2. **Identify the Root of the Given Chord:** The given chord is B7. The root of this chord is **B**. 3. **Determine the Scale Degree:** Since B7 is the V7 chord, its root (B) must be the 5th scale degree of the target key. 4. **Find the Tonic:** To find the 1st scale degree (the tonic) from the 5th scale degree, we count down a perfect fifth (or up a ",1
+modgen_C_bVII_vi_008,a,cold,Bb,D,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B♭,0
+modgen_C_bVII_vi_008,a,mcq,Bb,D,"The chord F7 is the dominant seventh (V7) of which key?
+A) E
+B) F
+C) C
+D) Bb
+Answer with just the letter.",D,1
+modgen_C_bVII_vi_008,a,cued,Bb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_C_bVII_vi_008,a,cot,Bb,D,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a V7 (Dominant Seventh) chord is:** A V7 chord is built on the fifth scale degree of a major or minor key. Its root is the dominant note of that key. The chord quality is always Major-minor seventh (Root, Major 3rd, Perfect 5th, minor 7th). 2. **Identify the root of the given chord:** The given chord is",0
+modgen_C_bVII_vi_008,b,cold,A,C,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_C_bVII_vi_008,b,mcq,A,C,"The chord E7 is the dominant seventh (V7) of which key?
+A) B
+B) E
+C) A
+D) D
+Answer with just the letter.",C,1
+modgen_C_bVII_vi_008,b,cued,A,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_C_bVII_vi_008,b,cot,A,C,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the given chord:** The chord is E7. 2. **Understand what V7 means:** V7 is the dominant seventh chord, built on the fifth scale degree of a key. 3. **Find the root of the V7 chord:** The root of E7 is E. 4. **Relate the root of V7 to the tonic:** If E is the fifth scale degree (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* E. 5. **Count down a perfect fifth from E:**",0
+modgen_Cs_IV_ii_012,a,cold,F#,B,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Cs_IV_ii_012,a,mcq,F#,B,"The chord C#7 is the dominant seventh (V7) of which key?
+A) B
+B) F#
+C) G
+D) C
+Answer with just the letter.",B,1
+modgen_Cs_IV_ii_012,a,cued,F#,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Cs_IV_ii_012,a,cot,F#,B,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Identify the Chord:** You're given the chord C#7. 2. **Understand Domin,0
+modgen_Cs_IV_ii_012,b,cold,Eb,A,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Cs_IV_ii_012,b,mcq,Eb,A,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) Eb
+B) B
+C) F
+D) A
+Answer with just the letter.",A,1
+modgen_Cs_IV_ii_012,b,cued,Eb,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Cs_IV_ii_012,b,cot,Eb,A,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","To find the key for which Bb7 is the dominant seventh (V7) chord, follow these steps: 1. **Identify the root of the dominant seventh chord:** The given chord is",0
+modgen_Cs_IV_iii_052,a,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Cs_IV_iii_052,a,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) B
+C) C
+D) G
+Answer with just the letter.",A,1
+modgen_Cs_IV_iii_052,a,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Cs_IV_iii_052,a,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand the V7 Chord:** A V7 (dominant seventh) chord is built on the **fifth scale degree** of a key. It's called the dominant because it strongly ""pulls"" to the tonic. 2. **Identify the Root of the Given Chord:** The chord is C#7. Its root is **C#**. 3. **Relate Root to Scale Degree:** Since C#7 is the V7 chord, C# must be the **5th scale degree** of the target key. 4. **Find the Tonic:** To find the 1st scale degree (the tonic) from the 5th scale degree, you need to go down a perfect fifth. * Counting down a perfect fifth from C#: * C# (5) -> B (4",0
+modgen_Cs_IV_iii_052,b,cold,F,D,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Cs_IV_iii_052,b,mcq,F,D,"The chord C7 is the dominant seventh (V7) of which key?
+A) C
+B) G
+C) B
+D) F
+Answer with just the letter.",D,1
+modgen_Cs_IV_iii_052,b,cued,F,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Cs_IV_iii_052,b,cot,F,D,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand Dominant Seventh (V7):** A dominant seventh chord is built on the fifth scale degree (V) of a major scale. Its function is to lead strongly to the tonic (I) of that key. 2. **Identify the Root of the Given Chord:** The given chord is C7. Its root is C. 3. **Relate the Root to the Key:** If C7 is the V7 chord, then C must be the 5th scale degree of the key we're looking for. 4. **Find the Tonic (1st Scale Degree):** To find the 1st scale degree (the tonic) from the 5th scale degree, you need to go down a perfect fifth. * Counting down a perfec",1
+modgen_Cs_IV_vi_032,a,cold,F#,D,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Cs_IV_vi_032,a,mcq,F#,D,"The chord C#7 is the dominant seventh (V7) of which key?
+A) C
+B) G
+C) B
+D) F#
+Answer with just the letter.",D,1
+modgen_Cs_IV_vi_032,a,cued,F#,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Cs_IV_vi_032,a,cot,F#,D,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the 5th degree (the dominant) of a major scale. It naturally wants to resolve to the 1st degree (the tonic) of that scale. 2. **Identify the root of the given chord:** The given chord is C#7. Its root is C#. 3. **Determine the relationship between the V7 root and the tonic:** If C# is the 5th degree of a key, then the tonic of that key must be a perfect fifth *below* C#. 4. **Calculate the note that is a perfect fifth below C#:** * Starting at C#, count down five scale degrees (i",0
+modgen_Cs_IV_vi_032,b,cold,Bb,D,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B♭,0
+modgen_Cs_IV_vi_032,b,mcq,Bb,D,"The chord F7 is the dominant seventh (V7) of which key?
+A) E
+B) F
+C) C
+D) Bb
+Answer with just the letter.",D,1
+modgen_Cs_IV_vi_032,b,cued,Bb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Cs_IV_vi_032,b,cot,Bb,D,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step process: 1. **Identify the root of the given dominant seventh chord:** The chord is F7, so its root is F. 2",0
+modgen_Cs_V_ii_028,a,cold,Ab,B,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Cs_V_ii_028,a,mcq,Ab,B,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) B
+B) Ab
+C) D
+D) E
+Answer with just the letter.",B,1
+modgen_Cs_V_ii_028,a,cued,Ab,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Cs_V_ii_028,a,cot,Ab,B,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the given chord:** The chord is Eb7. 2. **Understand what a V7 chord means:** A V7 (dominant seventh) chord is built on the 5th degree of a major scale (or harmonic/melodic minor scale). 3. **The root of the V7 chord is the dominant:** In this case, the root of Eb7 is Eb. This means Eb is the 5th scale degree of the key we're looking for. 4. **Find the tonic (1st degree):** If Eb is the 5th degree, we need to count down four scale degrees (or a perfect fifth down,",0
+modgen_Cs_V_ii_028,b,cold,Eb,D,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,0
+modgen_Cs_V_ii_028,b,mcq,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) A
+B) B
+C) F
+D) Eb
+Answer with just the letter.",D,1
+modgen_Cs_V_ii_028,b,cued,Eb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Cs_V_ii_028,b,cot,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth (V) degree",0
+modgen_Cs_bVII_vi_024,a,cold,B,C,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_Cs_bVII_vi_024,a,mcq,B,C,"The chord F#7 is the dominant seventh (V7) of which key?
+A) E
+B) C
+C) B
+D) F
+Answer with just the letter.",C,1
+modgen_Cs_bVII_vi_024,a,cued,B,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_Cs_bVII_vi_024,a,cot,B,C,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a V7 chord is:** The V7 (dominant seventh) chord is built on the fifth scale degree of a major or minor key. Its function is to lead strongly to the tonic (I) chord. 2. **Identify the root of the given V7 chord:** The given chord is F#7. The root of this chord is F#. 3. **Determine the relationship between the V7 root and the tonic:** If F# is the 5th scale degree (the dominant) of the key we're looking for, then the tonic of that key must be a perfect fifth *below* F#. 4. **Calculate a perfect fifth down from F#:** * Starting at F#, go ",0
+modgen_Cs_bVII_vi_024,b,cold,Bb,C,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Cs_bVII_vi_024,b,mcq,Bb,C,"The chord F7 is the dominant seventh (V7) of which key?
+A) C
+B) F
+C) Bb
+D) E
+Answer with just the letter.",C,1
+modgen_Cs_bVII_vi_024,b,cued,Bb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Cs_bVII_vi_024,b,cot,Bb,C,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **What is a Dominant Seventh (V7) chord?** * It's a chord built on the 5th scale degree (the dominant) of a major or minor key. * It consists of a major triad (root, major third, perfect fifth) with an added minor seventh above the root. 2. **Identify the given chord:** * The given chord is F7. * Its root is F. 3. **Relate the root of the V7 to the tonic:** * If F is the 5th scale degree (the dominant) of a key, we need to find the 1st scale degree (the tonic) of that key. * The tonic is a perfect fifth *below* the dominant. 4. **Calculate the tonic:** * Counting down",1
+modgen_D_IV_ii_038,a,cold,G,B,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_D_IV_ii_038,a,mcq,G,B,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) G
+C) C
+D) D
+Answer with just the letter.",B,1
+modgen_D_IV_ii_038,a,cued,G,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_D_IV_ii_038,a,cot,G,B,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the Chord:** The given chord is D7. 2. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth (V) degree of a major scale. Its purpose is to lead strongly to the tonic (I) of that key. 3. **Determine the Root of the V7 Chord:** The root of D7 is D. 4. **Relate the Root to the Key:** Since D is the V (fifth degree) of the key we're looking for, we need to find the note that is a perfect fifth below D. 5. **Count Down a Perfect Fifth (or Up a Perfect Fourth):** * If D is the 5th note, count down 5 notes to find the",1
+modgen_D_IV_ii_038,b,cold,E,A,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_D_IV_ii_038,b,mcq,E,A,"The chord B7 is the dominant seventh (V7) of which key?
+A) E
+B) A
+C) B
+D) F
+Answer with just the letter.",A,1
+modgen_D_IV_ii_038,b,cued,E,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_D_IV_ii_038,b,cot,E,A,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is B7. Its root is **B**. 2. **Understand ""Dominant Seventh (V7)"":** The V7 chord is built on the 5th scale degree of a major or minor key. 3. **Find the tonic:** If B is the 5th scale degree, we need to find the note that is a perfect fifth *below* B. * Counting down from B: * B (1) * A (4th below, or 2nd above) * G (3rd below, or 3rd above) * F# (2nd below, or 4th above) * **E** (perfect 5th below, or perfect 4th above) Therefore, the chord B7 is the dominant seventh (V7) of the key of **E Major** or *",1
+modgen_D_IV_iii_067,a,cold,G,C,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_D_IV_iii_067,a,mcq,G,C,"The chord D7 is the dominant seventh (V7) of which key?
+A) C
+B) D
+C) G
+D) A
+Answer with just the letter.",C,1
+modgen_D_IV_iii_067,a,cued,G,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_D_IV_iii_067,a,cot,G,C,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a V7 chord is:** A V7 (dominant seventh) chord is built on the fifth scale degree of a major key. It has a strong tendency to resolve to the tonic (I) chord of that key. 2. **Identify the given V7 chord:** The given chord is D7. The root of this chord is D. 3. **Relate the root to the key:** If D7 is the V7 chord of some key, then D must be the 5th scale degree of that key. 4. **Find the tonic:** To find the tonic (the 1st scale degree) from the 5th scale degree (D), you need to count down five steps or up four steps. * Counting down fro",1
+modgen_D_IV_iii_067,b,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_D_IV_iii_067,b,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) C
+C) G
+D) B
+Answer with just the letter.",A,1
+modgen_D_IV_iii_067,b,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_D_IV_iii_067,b,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is C#7. The root is C#. 2. **Understand what a V7 chord means:** The V7 chord is built on the 5th degree of a major scale. So, C# is the 5th note of the key we're looking for. 3. **Find the tonic (1st degree) of that key:** To find the 1st degree (tonic) from the 5th degree, you go down a perfect fifth (7 semitones). * Starting from C#, count down 7 semitones: * C# (0) * C (1) * B (2) * Bb (3) * A (4) * G# (5) * G (6) * F# (7) * Alternatively, think: ""What note has C# as its fifth?"" * If C is the fifth, ",0
+modgen_D_IV_vi_007,a,cold,G,B,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_D_IV_vi_007,a,mcq,G,B,"The chord D7 is the dominant seventh (V7) of which key?
+A) C
+B) G
+C) A
+D) D
+Answer with just the letter.",B,1
+modgen_D_IV_vi_007,a,cued,G,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_D_IV_vi_007,a,cot,G,B,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thought process: 1. **Understand what ""V7"" means:** The V7 chord is the **dominant seventh** chord. Its root is the 5th scale degree of the key it belongs to. 2. **Identify the given chord:** The given chord is D7. 3. **Identify the root of the given chord:** The root of D7 is D. 4. **Relate the root to the ""V7"" concept:** If D is the root of the V7 chord, then D must be the 5th scale degree of the key we are looking for. 5. **Find the tonic by counting down:** * If D is the 5th degree, * C is the 4th degree, * B is the 3rd degree, * A is the 2nd degree, * **G** is the ",1
+modgen_D_IV_vi_007,b,cold,B,C,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_D_IV_vi_007,b,mcq,B,C,"The chord F#7 is the dominant seventh (V7) of which key?
+A) F
+B) C
+C) B
+D) E
+Answer with just the letter.",C,1
+modgen_D_IV_vi_007,b,cued,B,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_D_IV_vi_007,b,cot,B,C,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree of a key. It has a strong tendency to resolve to the tonic (I) chord. 2. **Identify the root of the given V7 chord:** The given chord is F#7. So, the",0
+modgen_D_V_ii_061,a,cold,A,D,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_D_V_ii_061,a,mcq,A,D,"The chord E7 is the dominant seventh (V7) of which key?
+A) E
+B) B
+C) D
+D) A
+Answer with just the letter.",D,1
+modgen_D_V_ii_061,a,cued,A,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_D_V_ii_061,a,cot,A,D,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Identify the root of the dominant seventh chord:** The given chord is E7. Its root is E. 2. **Understand the function of a dominant seventh chord (V7):** The root of a V7 chord is the **fifth scale,0
+modgen_D_V_ii_061,b,cold,E,A,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_D_V_ii_061,b,mcq,E,A,"The chord B7 is the dominant seventh (V7) of which key?
+A) E
+B) B
+C) F
+D) A
+Answer with just the letter.",A,1
+modgen_D_V_ii_061,b,cued,E,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_D_V_ii_061,b,cot,E,A,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is B7. Its root is **B**. 2. **,0
+modgen_Ds_IV_ii_027,a,cold,Ab,A,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Ds_IV_ii_027,a,mcq,Ab,A,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) Ab
+B) B
+C) D
+D) E
+Answer with just the letter.",A,1
+modgen_Ds_IV_ii_027,a,cued,Ab,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Ds_IV_ii_027,a,cot,Ab,A,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a dominant seventh (V7) chord is:** A V7 chord is built on the fifth (V) degree of a scale. It has a strong tendency to resolve to the tonic (I) chord of that key. 2. **Identify the root of the given chord:** The chord is Eb7. Its root is **Eb**. 3. **Relate the root of the V7 chord to the tonic:** If Eb is the 5th degree of a key, then the 1st degree (the tonic) of that key must be a perfect fifth below Eb. 4. **Count down a perfect fifth from Eb:** * Start at Eb. * Count down five letter names: Eb -> D -> C -> Bb -> Ab. * A perfect fif",1
+modgen_Ds_IV_ii_027,b,cold,F,D,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Ds_IV_ii_027,b,mcq,F,D,"The chord C7 is the dominant seventh (V7) of which key?
+A) B
+B) C
+C) G
+D) F
+Answer with just the letter.",D,1
+modgen_Ds_IV_ii_027,b,cued,F,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Ds_IV_ii_027,b,cot,F,D,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the root of the given chord:** The chord is C7. Its root is C. 2. **Understand what a V7 chord means:** A V7 (dominant seventh) chord is built on the **fifth (V)** degree of a major scale. 3. **Relate the root of the V7 to the tonic:** If C is the root of the V7 chord, then C must be the 5th scale degree of the key we're looking for. 4. **Find the tonic by counting down:** To find the 1st scale degree (the tonic) from the 5th, you count down a perfect fifth. * Starting from C (the 5th): * C (5th) * B (4th) * A (3rd) * G (2nd) * F (1st - Tonic) ",1
+modgen_Ds_IV_iii_063,a,cold,Ab,C,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Ds_IV_iii_063,a,mcq,Ab,C,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) B
+B) E
+C) Ab
+D) D
+Answer with just the letter.",C,1
+modgen_Ds_IV_iii_063,a,cued,Ab,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Ds_IV_iii_063,a,cot,Ab,C,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thought process: 1. **Understand the question:** We're given a dominant seventh chord (Eb7) and need to find the key for which it acts as the V7 chord. 2. **Recall the definition of V7:** The dominant seventh chord (V7) is built on the 5th scale degree of a major or minor key. 3. **Identify the root of the given chord:** The root of Eb7 is Eb. 4. **Relate the root to the scale degree:** If Eb7 is the V7 chord, then its root, Eb, must be the 5th scale degree of the target key. 5. **Find the tonic (1st scale degree):** To find the 1st scale degree from the 5th scale degre",1
+modgen_Ds_IV_iii_063,b,cold,G,B,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_Ds_IV_iii_063,b,mcq,G,B,"The chord D7 is the dominant seventh (V7) of which key?
+A) A
+B) G
+C) C
+D) D
+Answer with just the letter.",B,1
+modgen_Ds_IV_iii_063,b,cued,G,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_Ds_IV_iii_063,b,cot,G,B,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Identify the root of the given dominant seventh chord.** The chord is D7. The root of this chord is **D**. 2. **Understand the function of a dominant seventh chord.** A dominant seventh (V7) chord is built on the **fifth scale degree (the dominant)** of the major key it belongs to. This chord,0
+modgen_Ds_V_ii_043,a,cold,Bb,B,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,0
+modgen_Ds_V_ii_043,a,mcq,Bb,B,"The chord F7 is the dominant seventh (V7) of which key?
+A) E
+B) Bb
+C) F
+D) C
+Answer with just the letter.",B,1
+modgen_Ds_V_ii_043,a,cued,Bb,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,0
+modgen_Ds_V_ii_043,a,cot,Bb,B,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Okay, let's break this down step-by-step: 1. **Understand what a V7 (Dominant Seventh) chord is:** A V7 chord is built on the fifth scale degree (the dominant) of a major or minor key. Its characteristic sound makes it want to resolve to the tonic (the first scale degree). 2. **Identify the root of the given V7 chord:** The given chord is F7. The root of this chord is **F**. 3. **Determine the relationship between the V and the I:** If F is the V (dominant) of a key, then the tonic (I) of that key must be a perfect fifth *below* F. 4. **Count down a perfect fifth from F:** * F (start) * E * D ",0
+modgen_Ds_V_ii_043,b,cold,F,D,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Ds_V_ii_043,b,mcq,F,D,"The chord C7 is the dominant seventh (V7) of which key?
+A) C
+B) B
+C) G
+D) F
+Answer with just the letter.",D,1
+modgen_Ds_V_ii_043,b,cued,F,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Ds_V_ii_043,b,cot,F,D,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""V7"":** The V7 (dominant seventh) chord is built on the fifth degree of a major or minor scale. 2. **Identify the given chord:** The chord is C7. 3. **Identify the root of the given chord:** The root of C7 is C. 4. **Relate the root to the key:** If C7 is the V7 chord, then C must be the 5th scale degree of the key we're trying to find. 5. **Count down to find the tonic:** To find the 1st scale degree (the tonic) from the 5th scale degree (C), we count down five steps: * C (5th degree) * B (4th degree) * A (3rd degree) * G (2nd degree) * F (1",1
+modgen_Ds_V_iii_039,a,cold,Bb,C,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Ds_V_iii_039,a,mcq,Bb,C,"The chord F7 is the dominant seventh (V7) of which key?
+A) C
+B) F
+C) Bb
+D) E
+Answer with just the letter.",C,1
+modgen_Ds_V_iii_039,a,cued,Bb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Ds_V_iii_039,a,cot,Bb,C,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the 5th degree of a major or minor scale. Its root is the 5th note of that scale. 2. **Identify the root of the given chord:** The,0
+modgen_Ds_V_iii_039,b,cold,G,D,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_Ds_V_iii_039,b,mcq,G,D,"The chord D7 is the dominant seventh (V7) of which key?
+A) D
+B) A
+C) C
+D) G
+Answer with just the letter.",D,1
+modgen_Ds_V_iii_039,b,cued,G,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_Ds_V_iii_039,b,cot,G,D,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth degree (V) of a major scale. Its root is the V note of the key. 2. **Identify the Root of the Given Chord:** The given chord is D7. The root of this chord is **D**. 3. **Relate the Root to the Tonic:** If D is the fifth degree (V) of a key, we need to find the first degree (I) of that key. * Think of the major scale notes backwards from the 5th to the 1st: * 5th note: D * 4th note: C * 3rd note: B * 2nd note: A * 1st note: G 4. **Conclusion:** Therefore, D is the V (fif",1
+modgen_Ds_V_vi_044,a,cold,Bb,C,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Ds_V_vi_044,a,mcq,Bb,C,"The chord F7 is the dominant seventh (V7) of which key?
+A) E
+B) C
+C) Bb
+D) F
+Answer with just the letter.",C,1
+modgen_Ds_V_vi_044,a,cued,Bb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Ds_V_vi_044,a,cot,Bb,C,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth scale degree (V) of a major or minor key. It has a strong tendency to resolve to the tonic (I) chord. 2. **Identify the given chord:** The given chord is F7. The ""F"" means its root is F, and the ""7"" indicates it's a dominant seventh chord. 3. **Relate the V7 to the Tonic (I):** If F7 is the V7 chord, then F must be the fifth scale degree of the key we're looking for. 4. **Find the tonic:** To find the tonic (I) from the dominant (V), you need to go down a ",0
+modgen_Ds_V_vi_044,b,cold,C,C,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_Ds_V_vi_044,b,mcq,C,C,"The chord G7 is the dominant seventh (V7) of which key?
+A) F
+B) G
+C) C
+D) D
+Answer with just the letter.",C,1
+modgen_Ds_V_vi_044,b,cued,C,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_Ds_V_vi_044,b,cot,C,C,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord (V7) is built on the 5th degree (the dominant) of a scale. This means the root of the V7 chord *is* the dominant note of the key we're looking for. 2. **Identify the Root of the Given Chord:** The given chord is G7. The root of G7 is **G**. 3. **Determine the Tonic:** If G is the 5th scale degree of a key, we need to find the 1st scale degree (the tonic). We can do this by going down a perfect fifth from G, or up a perfect fourth from G. * Going down a perfect fifth from G: G -> F -> E -> D ",1
+modgen_Ds_bVII_ii_030,a,cold,Db,C,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Ds_bVII_ii_030,a,mcq,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key?
+A) A
+B) E
+C) Db
+D) G
+Answer with just the letter.",C,1
+modgen_Ds_bVII_ii_030,a,cued,Db,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Ds_bVII_ii_030,a,cot,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the Root of the Dominant Seventh Chord:** The given chord is Ab7. The root of this chord is Ab. 2. **Understand the Relationship between V7 and the Tonic:** The dominant seventh chord (V7) is built on the **fifth** scale degree of the key it resolves to. This means that the root of the Ab7 chord (which is Ab) is the fifth note of the target key's scale. 3. **Find the Tonic by Counting Down a Perfect Fifth:** To find the tonic note, we need to go down a perfect fifth from Ab. * Starting at Ab, count down 5 scale degrees (or 7 semitones): * Ab (1",1
+modgen_Ds_bVII_ii_030,b,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Ds_bVII_ii_030,b,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) B
+B) C
+C) F
+D) G
+Answer with just the letter.",C,1
+modgen_Ds_bVII_ii_030,b,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Ds_bVII_ii_030,b,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what ""V7"" means:** ""V7"" refers to the dominant seventh chord. This chord is built on the **fifth scale degree** (V) of a major scale, and it consists of a root, a major third, a perfect fifth, and a minor seventh. 2. **Identify the root of the given V7 chord:** The given chord is C7. Therefore, its root is **C**. 3. **Relate the root of the V7 to the target key:** If C is the root of the V7 chord, it means C is the **fifth scale degree** of the key we are trying to find. 4. **Find the first scale degree (the tonic):** To find the first scale ",1
+modgen_Ds_bVII_vi_006,a,cold,Db,C,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Ds_bVII_vi_006,a,mcq,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key?
+A) G
+B) A
+C) Db
+D) E
+Answer with just the letter.",C,1
+modgen_Ds_bVII_vi_006,a,cued,Db,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Ds_bVII_vi_006,a,cot,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand the Dominant Seventh (V7) Chord:** The V7 chord is built on the fifth scale degree of a major or minor key. Its root is a perfect fifth above the tonic (the first scale degree). 2. **Identify the Root of the Given Chord:** The given chord is Ab7. The root of this chord is Ab. 3. **Find the Tonic:** If Ab is the fifth scale degree of a key, then the tonic (the first scale degree) must be a perfect fifth *below* Ab. * Starting from Ab, count down a perfect fifth: * Ab (1) *",0
+modgen_Ds_bVII_vi_006,b,cold,C,B,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_Ds_bVII_vi_006,b,mcq,C,B,"The chord G7 is the dominant seventh (V7) of which key?
+A) G
+B) C
+C) F
+D) D
+Answer with just the letter.",B,1
+modgen_Ds_bVII_vi_006,b,cued,C,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_Ds_bVII_vi_006,b,cot,C,B,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step-by-step: 1. **Understand what V7 means:** V7 stands for the ""dominant seventh"" chord. This means it's built on the 5th degree (the dominant) of a major scale (or harmonic/melodic minor scale). 2. **Identify the root of the given chord:** The chord is G7. The root of this chord is **G**. 3. **Relate the dominant to the tonic:** If G is the 5th degree of a scale, we need to find the 1st degree (the tonic) of that scale. The tonic is a perfect fifth *below* the dominant. 4. **Count down a perfect fifth from G:** * G (5th degree) * F (4th degree) * E (3rd degree)",1
+modgen_E_IV_ii_019,a,cold,A,A,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_E_IV_ii_019,a,mcq,A,A,"The chord E7 is the dominant seventh (V7) of which key?
+A) A
+B) B
+C) D
+D) E
+Answer with just the letter.",A,1
+modgen_E_IV_ii_019,a,cued,A,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_E_IV_ii_019,a,cot,A,A,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand what a dominant seventh chord (V7) is:** A dominant seventh chord is built on the **fifth scale degree** (the dominant) of a major or minor key. Its function is to create tension that resolves to the tonic (the first scale degree). 2. **Identify the root of the given chord:** The chord is E7. Its root is **E**. 3. **Determine the relationship between the V7 root and the tonic:** If E is the fifth scale degree of a key, then we need to find the note that is a perfect fifth below E. This note will be the tonic of the key. 4. **Calculate the tonic note:** * ",1
+modgen_E_IV_ii_019,b,cold,F#,C,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_E_IV_ii_019,b,mcq,F#,C,"The chord C#7 is the dominant seventh (V7) of which key?
+A) B
+B) C
+C) F#
+D) G
+Answer with just the letter.",C,1
+modgen_E_IV_ii_019,b,cued,F#,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_E_IV_ii_019,b,cot,F#,C,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a V7 chord is:** The dominant seventh (V7) chord is built on the fifth scale degree of a key. 2. **Identify the root of the given chord:** The chord is C#7, so its root is C#. 3. **Determine the relationship:** If C# is the 5th scale degree of a key, then the tonic (1st scale degree) of that key must be a perfect fifth *below* C#. 4. **Calculate a perfect fifth below C#:** * Counting down five letter names from C#: C#, B, A, G, F. So the letter name of the tonic is F. * Now, apply the accidentals. A perfect fifth above F# is C#. Therefor",0
+modgen_E_IV_iii_000,a,cold,A,D,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_E_IV_iii_000,a,mcq,A,D,"The chord E7 is the dominant seventh (V7) of which key?
+A) D
+B) E
+C) B
+D) A
+Answer with just the letter.",D,1
+modgen_E_IV_iii_000,a,cued,A,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_E_IV_iii_000,a,cot,A,D,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth scale degree (V) of a key. Its function is to resolve strongly to the tonic (I). 2. **Identify the root of the given chord:** The chord is E7. Its root is E. 3. **Determine the tonic:** If E is the 5th scale degree (V) of a key, we need to count back five notes to find the 1st scale degree (tonic). * E (5th degree) * D (4th degree) * C (3rd degree) * B (2nd degree) * A (1st degree) Therefore, E7 is the dominant seventh (V7) of the key of **A**. The tonic note of that k",1
+modgen_E_IV_iii_000,b,cold,G#,B,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_E_IV_iii_000,b,mcq,G#,B,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) A
+B) G#
+C) C
+D) D
+Answer with just the letter.","To find the key for which Eb7 is the dominant seventh (V7) chord, we need to identify the key whose dominant (fifth scale degree) is Eb. 1",0
+modgen_E_IV_iii_000,b,cued,G#,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_E_IV_iii_000,b,cot,G#,B,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","To determine the key for which Eb7 is the dominant seventh (V7) chord, follow these steps: 1. **Identify the root of the dominant seventh chord:** The root of Eb7 is Eb. 2. **Understand the relationship between the V7 and the tonic:** The root of the V7 chord is the 5th scale degree (the dominant) of the tonic key. 3. **Find the note a perfect fourth above (or a perfect fifth below) the root:** * Starting at Eb, go up a perfect fourth: * Eb to F (major second) * F to G (major second) * G to Ab (minor second) * This lands you on Ab. Therefore, Eb7 is the dominant seventh (V7) of the key of **Ab",1
+modgen_E_IV_vi_048,a,cold,A,A,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_E_IV_vi_048,a,mcq,A,A,"The chord E7 is the dominant seventh (V7) of which key?
+A) A
+B) D
+C) E
+D) B
+Answer with just the letter.",A,1
+modgen_E_IV_vi_048,a,cued,A,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_E_IV_vi_048,a,cot,A,A,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","The E7 chord is the dominant seventh (V7). The root of the V7 chord is the 5th scale degree of the key. To find the tonic note,",0
+modgen_E_IV_vi_048,b,cold,C#,A,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_E_IV_vi_048,b,mcq,C#,A,"The chord G#7 is the dominant seventh (V7) of which key?
+A) C#
+B) G
+C) F
+D) D
+Answer with just the letter.",A,1
+modgen_E_IV_vi_048,b,cued,C#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_E_IV_vi_048,b,cot,C#,A,"The chord G#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the root of the given dominant seventh chord:** The chord is G#7, so its root is G#. 2. **Understand the relationship between V7 and the tonic:** The root of the dominant seventh chord (V7) is the 5th scale degree (the dominant) of the key it resolves to. 3. **Find the tonic by counting down a perfect fifth:** If G# is the 5th scale degree, you need to go down a perfect fifth from G# to find the 1st scale degree (the tonic). * G# (5th degree) * F# (4th degree) * E (3rd degree) * D (2nd degree) * C# (1st degree - the tonic) Therefore, the G#7 ch",0
+modgen_E_V_ii_051,a,cold,B,A,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_E_V_ii_051,a,mcq,B,A,"The chord F#7 is the dominant seventh (V7) of which key?
+A) B
+B) E
+C) F
+D) C
+Answer with just the letter.",A,1
+modgen_E_V_ii_051,a,cued,B,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_E_V_ii_051,a,cot,B,A,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break it down step by step: 1. **Identify the given chord:** The chord is F#7. 2. **Understand what a V7 chord is:** A dominant seventh (V7) chord is built on the fifth scale degree of a major or minor key. 3. **Find the root of the given chord:** The root of F#7 is F#. 4. **Relate the V7 root to the tonic:** If F# is the 5th scale degree of the target key, then the tonic (1st scale degree) of that key must be a perfect fifth below F#. 5. **Calculate the note a perfect fifth below F#:** * Starting from F#, count down five notes in a perfect fifth interval: * F# (1) * E (2) * D (3) * C (4",1
+modgen_E_V_ii_051,b,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_E_V_ii_051,b,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) B
+C) C
+D) G
+Answer with just the letter.",A,1
+modgen_E_V_ii_051,b,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_E_V_ii_051,b,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the root of the dominant seventh chord:** The chord is C#7, so its root is",0
+modgen_E_V_iii_037,a,cold,B,D,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_E_V_iii_037,a,mcq,B,D,"The chord F#7 is the dominant seventh (V7) of which key?
+A) C
+B) F
+C) E
+D) B
+Answer with just the letter.",D,1
+modgen_E_V_iii_037,a,cued,B,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_E_V_iii_037,a,cot,B,D,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break it down step by step: 1. **Understand the Dominant Seventh (V7) Chord:** A dominant seventh chord is built on the **fifth (V) scale degree,0
+modgen_E_V_iii_037,b,cold,G#,B,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_E_V_iii_037,b,mcq,G#,B,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) D
+B) G#
+C) C
+D) A
+Answer with just the letter.",The chord Eb7 is the dominant seventh (V7) of the key of Ab Major. Here's why: The dominant seventh (V7) chord is built on the,0
+modgen_E_V_iii_037,b,cued,G#,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_E_V_iii_037,b,cot,G#,B,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand the V7 Chord:** A V7 (dominant seventh) chord is built on the fifth scale degree of a major or minor key. Its function is to resolve to the tonic (the first scale degree). 2. **Identify the Root of the V7 Chord:** The given chord is Eb7. The root of this chord is Eb. 3. **Find the Tonic:** If Eb is the fifth scale degree (V), we need to find the first scale degree (I). This means the tonic is a perfect fifth *below* Eb. * Counting down a perfect fifth from Eb: * Eb - D - C - Bb - **Ab** 4. **Confirm:** If Ab is the tonic, then Eb is indeed the 5th degree ",1
+modgen_E_V_vi_016,a,cold,B,B,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_E_V_vi_016,a,mcq,B,B,"The chord F#7 is the dominant seventh (V7) of which key?
+A) C
+B) B
+C) F
+D) E
+Answer with just the letter.",B,1
+modgen_E_V_vi_016,a,cued,B,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_E_V_vi_016,a,cot,B,B,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand what a Dominant Seventh (V7) chord is:** * A V7 chord is built on the fifth scale degree (the dominant) of a major or minor key. * Its root is the dominant note of the key you're trying to find. 2. **Identify the root of the given chord:** * The given chord is F#7. * The root of this chord is F#. 3. **Determine the relationship:** * Since F#7 is the V7 chord, its root (F#) is the **dominant** of",0
+modgen_E_V_vi_016,b,cold,C#,A,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_E_V_vi_016,b,mcq,C#,A,"The chord G#7 is the dominant seventh (V7) of which key?
+A) C#
+B) F
+C) G
+D) D
+Answer with just the letter.",A,1
+modgen_E_V_vi_016,b,cued,C#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_E_V_vi_016,b,cot,C#,A,"The chord G#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Identify the root of the given chord:** The chord is G#7. Its root is G#. 2. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree (V) of a major scale. It resolves to the tonic (I). 3. **Find the tonic:** If G# is the fifth scale degree (V), then the tonic (I) must be a perfect fifth below G#. * Starting at G#, count down a perfect fifth: * G# down to C# is a perfect fifth. Therefore, G#7 is the dominant seventh (V7) of the key of **C# Major**. The tonic note of that key is **C#**.",0
+modgen_E_bVII_ii_015,a,cold,D,A,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_E_bVII_ii_015,a,mcq,D,A,"The chord A7 is the dominant seventh (V7) of which key?
+A) D
+B) G
+C) A
+D) E
+Answer with just the letter.",A,1
+modgen_E_bVII_ii_015,a,cued,D,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_E_bVII_ii_015,a,cot,D,A,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to think step by step: 1. **Understand what a Dominant 7th (V7) chord is:** A V7 chord is built on the fifth (V) scale degree of a key. It is a major triad with an added minor seventh. 2. **Identify the given chord's root:** The given chord is A7. Its root is A. 3. **Relate the root of the V7 chord to the tonic:** If A is the root of the V7 chord, then A must be the **fifth scale degree** of the key we are looking for. 4. **Count down to find the tonic:** To find the tonic, we need to count down a perfect fifth from A. * A (is the 5th degree) * G (is the 4th degree) * F (is the 3rd ",1
+modgen_E_bVII_ii_015,b,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_E_bVII_ii_015,b,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) C
+C) G
+D) B
+Answer with just the letter.",A,1
+modgen_E_bVII_ii_015,b,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_E_bVII_ii_015,b,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the root of the given chord:** The chord is C#7. The root of this chord is **C#**. 2. **Understand the function of a V7 chord:** A V7 (dominant seventh) chord is built on the 5th scale degree (the dominant) of a major or minor key. It strongly resolves to the 1st scale degree (the tonic). 3. **Determine the tonic:** If C# is the 5th scale degree of a key, then the tonic (1",0
+modgen_E_bVII_vi_029,a,cold,D,B,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_E_bVII_vi_029,a,mcq,D,B,"The chord A7 is the dominant seventh (V7) of which key?
+A) E
+B) D
+C) G
+D) A
+Answer with just the letter.",B,1
+modgen_E_bVII_vi_029,a,cued,D,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_E_bVII_vi_029,a,cot,D,B,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the fifth (V) scale degree of a key. Its function is to lead strongly to the tonic (I) of that key. 2. **Identify the Root of the Given Chord:** The chord is A7. The root of this chord is **A**. 3. **Relate V to I:** If A is the V (fifth scale degree) of a key, then to find the tonic (I), you need to go down a perfect fifth from A, or up a perfect fourth from A. 4. **Calculate the Tonic:** * Going down a perfect fifth from A: A -> G -> F -> E -> **D**. * Going up a perfect fourth",1
+modgen_E_bVII_vi_029,b,cold,C#,C,The chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_E_bVII_vi_029,b,mcq,C#,C,"The chord G#7 is the dominant seventh (V7) of which key?
+A) D
+B) F
+C) C#
+D) G
+Answer with just the letter.",C,1
+modgen_E_bVII_vi_029,b,cued,C#,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C#,0
+modgen_E_bVII_vi_029,b,cot,C#,C,"The chord G#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's the step-by-step thinking: 1. **Identify the root of the given chord:** The chord is G#7. The root of this chord is G#. 2. **Understand the V7 relationship:** A V7 chord is built on the fifth scale degree (the dominant) of its corresponding key. This means that G# is the dominant (the 5th note) of the key we are looking for. 3. **Determine the tonic from the dominant:** To find the tonic, you need to go down a perfect fifth from the dominant (G#), or up a perfect fourth from the dominant (G#). * Counting down a perfect fifth from G#: G#, F#, E#, D#, C#. (G# down 7 half steps) * Counting",0
+modgen_F_IV_ii_025,a,cold,Bb,D,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B-flat,0
+modgen_F_IV_ii_025,a,mcq,Bb,D,"The chord F7 is the dominant seventh (V7) of which key?
+A) C
+B) E
+C) F
+D) Bb
+Answer with just the letter.",D,1
+modgen_F_IV_ii_025,a,cued,Bb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_F_IV_ii_025,a,cot,Bb,D,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step-by-step: 1. **Identify the root of the given chord:** The chord is F7. The root of this chord is F. 2,0
+modgen_F_IV_ii_025,b,cold,G,A,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_F_IV_ii_025,b,mcq,G,A,"The chord D7 is the dominant seventh (V7) of which key?
+A) G
+B) C
+C) A
+D) D
+Answer with just the letter.",A,1
+modgen_F_IV_ii_025,b,cued,G,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_F_IV_ii_025,b,cot,G,A,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is D7, so its root is **D**. 2. **Understand what a dominant seventh (V7) chord is:** The V7 chord is built on the fifth scale degree of a major or minor key. 3. **Find the tonic note:** If D is the fifth scale degree of a key, we need to find the note that is a perfect fifth below D. * Starting at D, count down a perfect fifth: D -> C -> B -> A -> **G**. Alternatively, you can think of it",1
+modgen_F_IV_vi_042,a,cold,Bb,A,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B-flat,0
+modgen_F_IV_vi_042,a,mcq,Bb,A,"The chord F7 is the dominant seventh (V7) of which key?
+A) Bb
+B) F
+C) E
+D) C
+Answer with just the letter.",A,1
+modgen_F_IV_vi_042,a,cued,Bb,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_F_IV_vi_042,a,cot,Bb,A,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to determine the key: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree of a major or minor key. Its root is a perfect fifth above the tonic of that key. 2. **Identify the root of the given chord:** The chord is F7, so its root is **F**. 3. **Find the note a perfect fifth below the root:** If F is the V (dominant) chord, then the tonic must be a perfect fifth below F. * Counting down a perfect fifth from F leads to **Bb**. 4. **Verify",1
+modgen_F_IV_vi_042,b,cold,D,D,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_F_IV_vi_042,b,mcq,D,D,"The chord A7 is the dominant seventh (V7) of which key?
+A) G
+B) E
+C) A
+D) D
+Answer with just the letter.",D,1
+modgen_F_IV_vi_042,b,cued,D,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_F_IV_vi_042,b,cot,D,D,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the 5th degree (V) of a major or minor scale. It consists of a major triad and a minor seventh. 2. **Identify the given chord:** The chord is A7. 3. **Identify the root of the A7 chord:** The root of A7 is A. 4. **Relate the root to the scale degree:** If A7 is the V7 chord, then its root (A) must be the 5th scale degree of the key we're trying to find. 5. **Count back from the 5th degree to find the 1st degree (tonic):** * If A is the 5th note of the scale, * then ",1
+modgen_F_V_vi_034,a,cold,C,D,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_F_V_vi_034,a,mcq,C,D,"The chord G7 is the dominant seventh (V7) of which key?
+A) G
+B) F
+C) D
+D) C
+Answer with just the letter.",D,1
+modgen_F_V_vi_034,a,cued,C,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_F_V_vi_034,a,cot,C,D,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break it down step-by-step: 1. **Understand what a V7 chord is:** The dominant seventh (V7) chord is built on the fifth (V) degree of a major scale. Its function is to lead strongly to the tonic (I) chord. 2. **Identify the root of the given V7 chord:** The given chord is G7. The root of this chord is G. 3. **Relate the root of the V7 chord to the tonic:** If G is the fifth degree of some major scale, then the tonic (first degree) of that scale must be a perfect fifth *below* G. 4. **Count down a perfect fifth from G:** * Start at G. * Go down one step: F * Go down a second step: E * Go ",1
+modgen_F_V_vi_034,b,cold,D,D,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_F_V_vi_034,b,mcq,D,D,"The chord A7 is the dominant seventh (V7) of which key?
+A) A
+B) G
+C) E
+D) D
+Answer with just the letter.",D,1
+modgen_F_V_vi_034,b,cued,D,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_F_V_vi_034,b,cot,D,D,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""Dominant Seventh (V7)"":** The dominant seventh chord (V7) is built on the fifth scale degree of a key. Its primary function is to resolve to the tonic (I or i) chord. 2. **Identify the Given Chord:** The chord in question is A7. 3. **Find the Root of the V7 Chord:** The root of A7 is **A**. 4. **Relate the Root of V7 to the Tonic:** If A is the fifth scale degree (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* A. 5. **Calculate the Tonic Note:** * Starting from A, count down a perfect fifth: * A (root) * G (major",0
+modgen_F_bVII_ii_070,a,cold,Eb,C,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_F_bVII_ii_070,a,mcq,Eb,C,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) A
+B) B
+C) Eb
+D) F
+Answer with just the letter.",C,1
+modgen_F_bVII_ii_070,a,cued,Eb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_F_bVII_ii_070,a,cot,Eb,C,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the fifth (V) degree of a scale. It's called a ""dominant"" chord because it strongly resolves to the tonic (I) chord. The ""7"" indicates it includes the seventh degree of the chord built on the V. 2. **Identify the root of the given chord:** The chord is Bb7. The root of this chord is **Bb**. 3. **Relate the root of the V7 chord to the tonic:** If Bb is the root of the V7 chord, then Bb must be the **fifth scale degree** of the key we're trying to find. 4. **Find the ",0
+modgen_F_bVII_ii_070,b,cold,G,C,The chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_F_bVII_ii_070,b,mcq,G,C,"The chord D7 is the dominant seventh (V7) of which key?
+A) D
+B) A
+C) G
+D) C
+Answer with just the letter.",C,1
+modgen_F_bVII_ii_070,b,cued,G,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord D7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,G,1
+modgen_F_bVII_ii_070,b,cot,G,C,"The chord D7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is D7. The root of this chord is D. 2. **Understand the function of a Dominant Seventh (V7) chord:** A V7 chord is built on the fifth (V) scale degree of a major key. This means that the root of the V7 chord is the 5th note of the key you're trying to find. 3. **Apply this to the D7 chord:** If D7 is the V7 chord, then D must be the 5th scale degree of the target key. 4. **Find the tonic (1st scale degree) from the 5th scale degree:** To find the tonic, you need to count down a perfect fifth from D. *",0
+modgen_Fs_IV_vi_020,a,cold,B,D,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_Fs_IV_vi_020,a,mcq,B,D,"The chord F#7 is the dominant seventh (V7) of which key?
+A) F
+B) C
+C) E
+D) B
+Answer with just the letter.",D,1
+modgen_Fs_IV_vi_020,a,cued,B,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_Fs_IV_vi_020,a,cot,B,D,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand the ""V7"" Chord:** The V7 chord is the **dominant seventh** chord. This means it's built on the **5th scale degree** of a major or minor key. 2. **Identify the Root of the Given Chord:** The given chord is F#7. The root of this chord is **F#**. 3. **Relate the Root to the Key's Scale Degree:** If F# is the root of the V7 chord, then F# must be the **5th scale degree** of the key we're looking for. 4. **Find the 1st Scale Degree (the Tonic):** To find the tonic (the 1st scale degree), we need to count down five steps (or up four steps) from F#.",1
+modgen_Fs_IV_vi_020,b,cold,Eb,D,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Fs_IV_vi_020,b,mcq,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) B
+B) F
+C) A
+D) Eb
+Answer with just the letter.",D,1
+modgen_Fs_IV_vi_020,b,cued,Eb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Fs_IV_vi_020,b,cot,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the *fifth degree* (V) of a scale. It has a major triad (root, major third, perfect fifth) and a minor seventh above the root. The ""7"" in Bb7 tells us it's a seventh chord. 2. **Identify the root of the given chord:** The chord is Bb7, so its root is",0
+modgen_Fs_V_ii_005,a,cold,Db,A,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Fs_V_ii_005,a,mcq,Db,A,"The chord Ab7 is the dominant seventh (V7) of which key?
+A) Db
+B) G
+C) E
+D) A
+Answer with just the letter.",A,1
+modgen_Fs_V_ii_005,a,cued,Db,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Fs_V_ii_005,a,cot,Db,A,"The chord Ab7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure it out step-by-step: 1. **Identify the root of the given V7 chord:** The chord is Ab7. Its root is **Ab**. 2. **Understand the function of a V7 chord:** The V7 (dominant seventh) chord is built on the **fifth** scale degree of the key. Therefore, Ab is the dominant (5th note) of the key we're looking for. 3. **Find the tonic (1st note) by going down a perfect fifth from the dominant:** If Ab is the 5th note, we need to count down a perfect fifth from Ab to find the 1st note (the tonic). * Counting down a perfect fifth from Ab: Ab -> G -> F -> E -> D. * To be a *perfect* fi",1
+modgen_Fs_V_ii_005,b,cold,G#,A,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Fs_V_ii_005,b,mcq,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) G#
+B) C
+C) D
+D) A
+Answer with just the letter.",A,1
+modgen_Fs_V_ii_005,b,cued,G#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Fs_V_ii_005,b,cot,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step-by-step: 1. **Understand ""Dominant Seventh (V7)"":** A dominant seventh chord is built on the 5th (V) degree of a major scale. It strongly leads to the tonic (I) of that scale. 2. **Identify the Root of the V7 Chord:** The given chord is Eb7, so its root is Eb. 3. **Find the Tonic:** If Eb is the 5th degree of a scale, then the tonic (1st degree) of that scale is a perfect fifth below Eb. * Counting down a perfect fifth from Eb: * Eb (5) * Db (4) * Cb (3) * Bb (2) * Ab (1) Alternatively, you can count up a perfect fourth from Eb: * Eb (V) -> F (vi) -> G (vii) ",1
+modgen_Fs_V_iii_056,a,cold,Db,C,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Fs_V_iii_056,a,mcq,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key?
+A) G
+B) E
+C) Db
+D) A
+Answer with just the letter.",C,1
+modgen_Fs_V_iii_056,a,cued,Db,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Fs_V_iii_056,a,cot,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure it out step-by-step: 1. **Understand the role of a V7 chord:** The dominant seventh (V7) chord is built on the fifth (V) degree of the scale. It creates a strong pull to the tonic (I) of that scale. 2. **Identify the root of the given chord:** The chord is Ab7. Its root is Ab. 3. **Relate the V to the I:** If Ab is the V (fifth) scale degree, we need to find the I (first) scale degree. You can do this by: * Counting up a perfect fourth from the V. * Counting down a perfect fifth from the V. 4. **Count up a perfect fourth from Ab:** * Ab to A (half step) * Ab to Bb (whole s",0
+modgen_Fs_V_iii_056,b,cold,Bb,A,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B-flat,0
+modgen_Fs_V_iii_056,b,mcq,Bb,A,"The chord F7 is the dominant seventh (V7) of which key?
+A) Bb
+B) F
+C) E
+D) C
+Answer with just the letter.",A,1
+modgen_Fs_V_iii_056,b,cued,Bb,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B-flat,0
+modgen_Fs_V_iii_056,b,cot,Bb,A,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","The F7 chord is the dominant seventh (V7) chord. Here's how to figure it out step by step: 1. **Identify the root of the V7 chord:** The root of the given chord is F. 2. **Understand the relationship:** The root of the V7 chord is the 5th scale degree of the key you're looking for. 3. **Count down a perfect fifth (or up a perfect fourth) from the root:** * If F is the 5th scale degree, then the 1st scale degree (the tonic) is a perfect fifth below F. * Counting down: F -> E -> D -> C -> **Bb** (a perfect fifth below F). * Alternatively, counting up a perfect fourth: F -> G -> A -> **Bb**. Ther",1
+modgen_Fs_bVII_ii_010,a,cold,E,C,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_Fs_bVII_ii_010,a,mcq,E,C,"The chord B7 is the dominant seventh (V7) of which key?
+A) A
+B) F
+C) E
+D) B
+Answer with just the letter.",C,1
+modgen_Fs_bVII_ii_010,a,cued,E,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_Fs_bVII_ii_010,a,cot,E,C,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** The V7 chord is built on the 5th scale degree (the dominant) of a key. Its purpose is to create tension that resolves to the tonic (1st scale degree). 2. **Identify the given chord:** The chord is B7. 3. **Identify the root of the given chord:** The root of B7 is B. 4. **Relate the root to the tonic:** If B is the dominant (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* B. 5. **Calculate a perfect fifth below B:** * Starting at B, count down five notes in the musical alphab",1
+modgen_Fs_bVII_ii_010,b,cold,G#,A,The chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Fs_bVII_ii_010,b,mcq,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key?
+A) G#
+B) C
+C) A
+D) D
+Answer with just the letter.",The chord Eb7 is the dominant seventh (V7) of a key. This means that the root of the Eb7 chord (which is Eb) is the fifth degree of the scale of,0
+modgen_Fs_bVII_ii_010,b,cued,G#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Eb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Ab,1
+modgen_Fs_bVII_ii_010,b,cot,G#,A,"The chord Eb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Identify the Root of the Chord:** The chord is Eb7. Its root is Eb. 2. **Understand Dominant 7th (V7):** A V7 chord is built on the 5th scale degree (the dominant) of a major key. 3. **Find the Tonic:** If Eb is the 5th scale degree, we need to find the note that is a perfect 5th *below* Eb. * Counting down a perfect 5th from Eb: Eb -> Db -> Cb -> Bb -> Ab. * Alternatively, counting up a perfect 4th from Eb: Eb -> F -> G -> Ab. Therefore, Eb7 is the dominant seventh (V7) of the key of **Ab Major**. The tonic note of that key is **Ab**.",1
+modgen_Fs_bVII_iii_060,a,cold,E,D,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_Fs_bVII_iii_060,a,mcq,E,D,"The chord B7 is the dominant seventh (V7) of which key?
+A) B
+B) A
+C) F
+D) E
+Answer with just the letter.",D,1
+modgen_Fs_bVII_iii_060,a,cued,E,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_Fs_bVII_iii_060,a,cot,E,D,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand what a Dominant Seventh (V7) is:** The V7 chord is built on the fifth scale degree (the dominant) of a key. It functions to lead strongly to the tonic (I) chord. 2. **Identify the root of the given chord:** The given chord is B7. Its root is **B**. 3. **Determine the relationship:** If B is the dominant (V) of a key, then the tonic (I) of that key must be a perfect fifth below B. 4. **Count down a perfect fifth from B:** * Starting from B, a perfect fifth down brings us to **E**. (B - A - G - F - E) Therefore, B7 is the dominant seventh of the key of **E*",1
+modgen_Fs_bVII_iii_060,b,cold,Bb,D,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Fs_bVII_iii_060,b,mcq,Bb,D,"The chord F7 is the dominant seventh (V7) of which key?
+A) E
+B) C
+C) F
+D) Bb
+Answer with just the letter.",D,1
+modgen_Fs_bVII_iii_060,b,cued,Bb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Fs_bVII_iii_060,b,cot,Bb,D,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Okay, let's break this down step-by-step: 1. **Identify the Given Chord:** The chord is F7. 2. **Understand ""Dominant Seventh (",0
+modgen_Fs_bVII_vi_058,a,cold,E,D,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_Fs_bVII_vi_058,a,mcq,E,D,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) A
+D) E
+Answer with just the letter.",D,1
+modgen_Fs_bVII_vi_058,a,cued,E,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_Fs_bVII_vi_058,a,cot,E,D,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the root of the given chord:** The chord is B7. The root of this chord is **B**. 2. **Understand what V7 means:** A V7 (dominant seventh) chord is built on the **fifth (V)** scale degree of a key. 3. **Relate the root to the tonic:** If B is the fifth scale degree of a key, we need to find the note that has B as its fifth. To do this, we go down a perfect fifth from B. 4. **Calculate the perfect fifth down from B:** * Starting at B, go down one full step to A. * Go down another full step to G. * Go down a half step to F#. (This is where the int",0
+modgen_Fs_bVII_vi_058,b,cold,Eb,D,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Fs_bVII_vi_058,b,mcq,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) A
+B) B
+C) F
+D) Eb
+Answer with just the letter.",D,1
+modgen_Fs_bVII_vi_058,b,cued,Eb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Fs_bVII_vi_058,b,cot,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the **fifth degree (V)** of a major scale. Its function is to lead strongly to the tonic (I) of that key. 2. **Identify the root of the given chord:** The given chord is Bb7. The root of this chord is **Bb**. 3. **Relate the root to the key:** Since Bb7 is the V7 chord, its root (Bb) must be the **fifth degree** of the key we are trying to find. 4. **Find the tonic (I) from the fifth degree (V):** If Bb is the fifth degree of a major scale, we need to count down fiv",1
+modgen_G_IV_ii_068,a,cold,C,A,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_G_IV_ii_068,a,mcq,C,A,"The chord G7 is the dominant seventh (V7) of which key?
+A) C
+B) D
+C) G
+D) F
+Answer with just the letter.",A,1
+modgen_G_IV_ii_068,a,cued,C,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_G_IV_ii_068,a,cot,C,A,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the Root of the Dominant Seventh Chord:** The given chord is G7. The root of this chord is G. 2. **Understand the Dominant (V) Function:** In any key, the dominant chord (V) is built on the fifth scale degree. If G7 is the V7 chord, then G is the fifth scale degree of the key we're looking for. 3. **Find the Tonic (I) from the Dominant (V):** To find the tonic (the first scale degree) from the fifth scale degree, we need to go down a perfect fifth (or up a perfect fourth). * Counting down from G: * G (5th degree) * F (4th degree) * E (3rd degre",1
+modgen_G_IV_ii_068,b,cold,A,B,The chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_G_IV_ii_068,b,mcq,A,B,"The chord E7 is the dominant seventh (V7) of which key?
+A) E
+B) A
+C) B
+D) D
+Answer with just the letter.",B,1
+modgen_G_IV_ii_068,b,cued,A,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord E7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,A,1
+modgen_G_IV_ii_068,b,cot,A,B,"The chord E7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand the V7 Chord:** A dominant seventh (V7) chord is built on the **fifth (V)** degree of a major or minor scale. Its purpose is to resolve to the tonic (I) of that key. 2. **Identify the Root of the Given Chord:** The given chord is E7. The root of this chord is **E**. 3. **Relate the Root to the Scale Degree:** Since E7 is the V7 chord, its root (E) must be the **5th scale degree** of the key we are looking for. 4. **Find the Tonic (1st Scale Degree):** If E is the 5th scale degree, we need to count back four steps (or up a perfect fourth) to f",1
+modgen_G_IV_iii_069,a,cold,C,A,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_G_IV_iii_069,a,mcq,C,A,"The chord G7 is the dominant seventh (V7) of which key?
+A) C
+B) F
+C) D
+D) G
+Answer with just the letter.",A,1
+modgen_G_IV_iii_069,a,cued,C,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_G_IV_iii_069,a,cot,C,A,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand ""Dominant Seventh (V7)"":** The dominant seventh chord is built on the fifth scale degree of a major key. Its root is the V (fifth) of the scale. 2. **Identify the Root of the Given Chord:** The chord is G7. The root of this chord is G. 3. **Relate the Root to the Tonic:** If G is the V (fifth) of a key, then the tonic (I) of that key must be a perfect fifth *below* G. 4. **Calculate the Tonic:** Counting down a perfect fifth from G: * G -> F -> E -> D -> **C** Therefore, G is the dominant (V) of the key of **C**. The tonic note of that key is",1
+modgen_G_IV_iii_069,b,cold,B,A,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_G_IV_iii_069,b,mcq,B,A,"The chord F#7 is the dominant seventh (V7) of which key?
+A) B
+B) E
+C) F
+D) C
+Answer with just the letter.",A,1
+modgen_G_IV_iii_069,b,cued,B,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_G_IV_iii_069,b,cot,B,A,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a V7 chord is:** A V7 (dominant seventh) chord is built on the fifth scale degree of a key. This means the root of the F#7 chord (which is F#) is the 5th note of the key we're looking for. 2. **Count down a perfect fifth from F#:** To find the 1st scale degree (the tonic) from the 5th scale degree, you need to go down a perfect fifth. * Starting at F#, count down: * F# (5th) * E (4th) * D (3rd) * C (2nd) * B (1st) 3. **Identify the tonic:** The note you landed on is B. 4. **Determine the key (major is implied for standard V7):** A domina",1
+modgen_G_IV_vi_045,a,cold,C,B,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_G_IV_vi_045,a,mcq,C,B,"The chord G7 is the dominant seventh (V7) of which key?
+A) F
+B) C
+C) G
+D) D
+Answer with just the letter.",B,1
+modgen_G_IV_vi_045,a,cued,C,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_G_IV_vi_045,a,cot,C,B,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to think it through step-by-step: 1. **Understand the V7 Chord:** A dominant seventh (V7) chord is built on the fifth scale degree of a major or minor key. Its purpose is to create tension that strongly resolves to the tonic (I) chord. 2. **Identify the Root of the Given Chord:** The given chord is G7. The root of this chord is **G**. 3. **Relate the Root to the Key:** Since G7 is the V7 chord, its root (G) must be the **fifth scale degree** of the target key. 4. **Find the Tonic:** To find the tonic, you need to count down a perfect fifth from G. * G (5th) * F (4th) * E (3rd) * D (",1
+modgen_G_IV_vi_045,b,cold,E,B,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_G_IV_vi_045,b,mcq,E,B,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) E
+C) B
+D) A
+Answer with just the letter.",B,1
+modgen_G_IV_vi_045,b,cued,E,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_G_IV_vi_045,b,cot,E,B,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** * The dominant chord (V) is built on the **fifth** degree of the scale. * A dominant seventh (V7) chord is a major triad with a minor seventh added. Its characteristic sound strongly pulls towards the tonic (I) chord. 2. **Identify the root of the given chord:** The chord is B7. The root of this chord is **B**. 3. **Determine the relationship between V and I:** If B is the dominant (V) of a key, then the tonic (I) of that key must be a perfect fifth *below* B. 4. **Count down a perfect fifth from B:** ",1
+modgen_G_V_vi_040,a,cold,D,B,The chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_G_V_vi_040,a,mcq,D,B,"The chord A7 is the dominant seventh (V7) of which key?
+A) A
+B) D
+C) G
+D) E
+Answer with just the letter.",B,1
+modgen_G_V_vi_040,a,cued,D,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord A7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,D,1
+modgen_G_V_vi_040,a,cot,D,B,"The chord A7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A dominant seventh chord is built on the **fifth scale degree (the dominant)** of a major key. This chord wants to resolve to the tonic (1st scale degree) of that key. The root of the V7 chord *is* the dominant of the key. 2. **Identify the root of the given chord:** The given chord is A7. The root of this chord is **A**. 3. **Relate the root to the key:** Since A7 is the V7 chord, its root (A) must be the **dominant (5th scale degree)** of the key we're looking for. 4. **Find the tonic note:** If A is",1
+modgen_G_V_vi_040,b,cold,E,B,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_G_V_vi_040,b,mcq,E,B,"The chord B7 is the dominant seventh (V7) of which key?
+A) F
+B) E
+C) A
+D) B
+Answer with just the letter.",B,1
+modgen_G_V_vi_040,b,cued,E,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_G_V_vi_040,b,cot,E,B,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Understand the Dominant Seventh Chord (V7):** A dominant seventh chord is built on the fifth scale degree (the dominant) of a major or minor key. Its purpose is to create tension that resolves strongly to the tonic (the first scale degree). 2. **Identify the Root of the Given Chord:** The given chord is B7. The root of this chord is **B**. 3. **Relate the Root to the,0
+modgen_G_bVII_iii_017,a,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_G_bVII_iii_017,a,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) C
+B) B
+C) F
+D) G
+Answer with just the letter.",C,1
+modgen_G_bVII_iii_017,a,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_G_bVII_iii_017,a,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Let's break this down step by step: 1. **Identify the root of the given chord:** The chord is C7. Its root is C. 2. **Understand,0
+modgen_G_bVII_iii_017,b,cold,B,C,The chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_G_bVII_iii_017,b,mcq,B,C,"The chord F#7 is the dominant seventh (V7) of which key?
+A) F
+B) C
+C) B
+D) E
+Answer with just the letter.",C,1
+modgen_G_bVII_iii_017,b,cued,B,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B,1
+modgen_G_bVII_iii_017,b,cot,B,C,"The chord F#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's a step-by-step thought process: 1. **Understand what a dominant seventh (V7) chord is:** A V7 chord is built on the fifth scale degree (the dominant) of a key. It functions to resolve to the tonic (the first scale degree). 2. **Identify the given chord:** The chord is F#7. 3. **Identify the root of the given chord:** The root of F#7 is F#. 4. **Connect the root to the dominant function:** Since F#7 is the V7 chord, its root (F#) *is* the dominant (the 5th scale degree) of the key we're looking for. 5. **Find the tonic from the dominant:** If F# is the 5th degree of the scale, we need to",0
+modgen_G_bVII_vi_021,a,cold,F,A,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_G_bVII_vi_021,a,mcq,F,A,"The chord C7 is the dominant seventh (V7) of which key?
+A) F
+B) C
+C) B
+D) G
+Answer with just the letter.",A,1
+modgen_G_bVII_vi_021,a,cued,F,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_G_bVII_vi_021,a,cot,F,A,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord means:** A V7 chord is built on the fifth scale degree of a major key. The root of the V7 chord is the dominant (5th note) of the key. 2. **Identify the root of the given chord:** The chord is C7. The root of this chord is **C**. 3. **Relate the root to the V7 function:** If C7 is the V7 chord, then **C** is the fifth scale degree (V) of the key we're looking for. 4. **Find the tonic (I) from the dominant (V):** To find the tonic (the first scale degree), we need to go down a perfect fifth from C. * Counting",1
+modgen_G_bVII_vi_021,b,cold,E,D,The chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_G_bVII_vi_021,b,mcq,E,D,"The chord B7 is the dominant seventh (V7) of which key?
+A) B
+B) A
+C) F
+D) E
+Answer with just the letter.",D,1
+modgen_G_bVII_vi_021,b,cued,E,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord B7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,E,1
+modgen_G_bVII_vi_021,b,cot,E,D,"The chord B7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree (the dominant) of a key. It's a major triad with a minor seventh. It has a strong tendency to resolve to the tonic (I) chord. 2. **Identify the root of the given chord:** The chord is B7. The root of this chord is **B**. 3. **Relate the root of the V7 chord to the tonic:** If B is the V (fifth scale degree) of a key, then the tonic (I) of that key must be a perfect fifth *below* B. 4. **Calculate the perfect fifth below B:** * Starting at B, count down five",1
+modgen_Gs_IV_ii_018,a,cold,Db,C,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Gs_IV_ii_018,a,mcq,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key?
+A) A
+B) E
+C) Db
+D) G
+Answer with just the letter.",C,1
+modgen_Gs_IV_ii_018,a,cued,Db,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Gs_IV_ii_018,a,cot,Db,C,"The chord Ab7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord is:** A V7 chord is built on the fifth scale degree (the dominant) of a major scale. It creates a strong pull to the tonic (I) chord. 2. **Identify the root of the given chord:** The given chord is Ab7. Its root is Ab. 3. **Determine the relationship between V7 and I:** If Ab is the *dominant* (the 5th degree) of a key, then the *tonic* (the 1st degree) of that key will be a perfect fifth *below* Ab. 4. **Count down a perfect fifth from Ab:** * Starting at Ab, count down five notes in the scale (or think of ",1
+modgen_Gs_IV_ii_018,b,cold,Bb,C,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Gs_IV_ii_018,b,mcq,Bb,C,"The chord F7 is the dominant seventh (V7) of which key?
+A) C
+B) E
+C) Bb
+D) F
+Answer with just the letter.",C,1
+modgen_Gs_IV_ii_018,b,cued,Bb,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,B♭,0
+modgen_Gs_IV_ii_018,b,cot,Bb,C,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.",Step-by-step: 1. **Understand the role of a V7 chord:** A dominant seventh (V7) chord is built on the fifth degree of a major or minor scale. 2. **Relate V7 to the tonic (I):** The root of the V7 chord is a perfect fifth above the tonic (I) of the key. 3. **Find the tonic from the V7 root:** To find the tonic,0
+modgen_Gs_IV_vi_053,a,cold,Db,B,The chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Gs_IV_vi_053,a,mcq,Db,B,"The chord Ab7 is the dominant seventh (V7) of which key?
+A) G
+B) Db
+C) E
+D) A
+Answer with just the letter.",B,1
+modgen_Gs_IV_vi_053,a,cued,Db,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Ab7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Db,1
+modgen_Gs_IV_vi_053,a,cot,Db,B,"The chord Ab7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Here's how to figure that out step by step: 1. **Understand V7:** The V7 (dominant seventh) chord is built on the 5th degree of the scale. This means the root of the Ab7 chord (which is Ab) is the 5th note of the key we're looking for. 2. **Find the Tonic:** If Ab is the 5th note, we need to count down a perfect fifth from Ab to find the 1st note (the tonic) of the key. * Ab (1st note of the interval) * G (major 7th below Ab, or 2nd note) * F (minor 7th below Ab, or 3rd note) * Eb (major 6th below Ab, or 4th note) * **Db** (perfect 5th below Ab, or 5th note) Alternatively, think of it this way",1
+modgen_Gs_IV_vi_053,b,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Gs_IV_vi_053,b,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) G
+B) C
+C) F
+D) B
+Answer with just the letter.",C,1
+modgen_Gs_IV_vi_053,b,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Gs_IV_vi_053,b,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down: 1. **Understand the V7 chord:** A dominant seventh (V7) chord is built on the fifth scale degree of a major scale. It's called ""dominant"" because that's the name of the fifth scale degree. 2. **Identify the root of the given chord:** The given chord is C7. Its root is C. 3. **Relate the dominant to the tonic:** If C is the *dominant* (the 5th scale degree) of a key, then the *tonic* (the 1st scale degree) of that key must be a perfect fifth *below* C. 4. **Count down a perfect fifth from C:** * C (1) * B (7) * A (6) * G (5) * F (4) * F is a perfect fifth below C. Therefo",1
+modgen_Gs_V_ii_066,a,cold,Eb,D,The chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Gs_V_ii_066,a,mcq,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key?
+A) F
+B) B
+C) A
+D) Eb
+Answer with just the letter.",D,1
+modgen_Gs_V_ii_066,a,cued,Eb,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord Bb7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Eb,1
+modgen_Gs_V_ii_066,a,cot,Eb,D,"The chord Bb7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand ""Dominant Seventh (V7)"":** The dominant seventh chord is built on the 5th scale degree of a major scale. It's a major triad with a minor seventh. Its primary function is to resolve to the tonic (I) chord. 2. **Identify the Root of the Given Chord:** The given chord is Bb7. The root of this chord is Bb. 3. **Relate the V7 Root to the Tonic:** If Bb is the 5th scale degree (V) of a key, then the tonic (I) of that key will be a perfect fifth *below* Bb. 4. **Calculate the Tonic:** * Starting from Bb, count down a perfect fifth. * Bb -> A (major ",1
+modgen_Gs_V_ii_066,b,cold,Bb,B,The chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Gs_V_ii_066,b,mcq,Bb,B,"The chord F7 is the dominant seventh (V7) of which key?
+A) C
+B) Bb
+C) E
+D) F
+Answer with just the letter.",B,1
+modgen_Gs_V_ii_066,b,cued,Bb,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord F7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,Bb,1
+modgen_Gs_V_ii_066,b,cot,Bb,B,"The chord F7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the given chord:** The chord is F7. 2. **Understand ""dominant seventh (V7)"":** A dominant seventh chord is built on the fifth (V) degree of a major scale. Its root is the V note of the key it's leading to. 3. **Find the root of the F7 chord:** The root of F7 is F. 4. **Relate the root to the tonic:** If F is the V (fifth) degree of the key we're looking for, we need to find the note that is a perfect fifth *below* F, or a perfect fourth *above* F. * Counting down a perfect fifth from F: F -> E -> D -> C -> B♭. * Counting up a perfect fourth fro",0
+modgen_Gs_bVII_iii_041,a,cold,F#,D,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Gs_bVII_iii_041,a,mcq,F#,D,"The chord C#7 is the dominant seventh (V7) of which key?
+A) G
+B) C
+C) B
+D) F#
+Answer with just the letter.",D,1
+modgen_Gs_bVII_iii_041,a,cued,F#,D,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Gs_bVII_iii_041,a,cot,F#,D,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step by step: 1. **Understand what a Dominant Seventh (V7) chord means:** A V7 chord is built on the fifth scale degree of a major or minor key. It strongly resolves to the tonic (the first scale degree). 2. **Identify the root of the given chord:** The chord is C#7. Its root is **C#**. 3. **Relate the root to the tonic:** If C# is the V (fifth scale degree), then we need to find the I (first scale degree). This means the tonic note is a perfect fifth *below* C#, or equivalently, a perfect fourth *above* C#. * Counting down a perfect fifth from C#: * C# (V) * B (IV) * A# ",0
+modgen_Gs_bVII_iii_041,b,cold,C,B,The chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_Gs_bVII_iii_041,b,mcq,C,B,"The chord G7 is the dominant seventh (V7) of which key?
+A) D
+B) C
+C) G
+D) F
+Answer with just the letter.",B,1
+modgen_Gs_bVII_iii_041,b,cued,C,B,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord G7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,C,1
+modgen_Gs_bVII_iii_041,b,cot,C,B,"The chord G7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Identify the root of the dominant seventh chord:** The given chord is G7. The root of this chord is G. 2. **Understand the function of V7:** The ""V"" in V7 means it's built on the fifth scale degree of the key. So, G is the fifth note of the scale we're looking for. 3. **Find the tonic by moving down a perfect fifth:** To find the first scale degree (the tonic) from the fifth scale degree (G), you need to go down a perfect fifth from G. * G -> F -> E -> D -> C 4. **Determine the key:** Going down a perfect fifth from G brings us to C. Therefore, G7 is th",1
+modgen_Gs_bVII_vi_004,a,cold,F#,A,The chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Gs_bVII_vi_004,a,mcq,F#,A,"The chord C#7 is the dominant seventh (V7) of which key?
+A) F#
+B) G
+C) C
+D) B
+Answer with just the letter.",A,1
+modgen_Gs_bVII_vi_004,a,cued,F#,A,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C#7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F#,0
+modgen_Gs_bVII_vi_004,a,cot,F#,A,"The chord C#7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","To find the key for which C#7 is the dominant seventh (V7), follow these steps: 1. **Identify the Root of the V7 Chord:** The root of",0
+modgen_Gs_bVII_vi_004,b,cold,F,C,The chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Gs_bVII_vi_004,b,mcq,F,C,"The chord C7 is the dominant seventh (V7) of which key?
+A) B
+B) G
+C) F
+D) C
+Answer with just the letter.",C,1
+modgen_Gs_bVII_vi_004,b,cued,F,C,A dominant seventh chord resolves down a perfect fifth to its tonic. Using that rule: the chord C7 is the dominant seventh (V7) of which key? Answer with the tonic note of that key only.,F,1
+modgen_Gs_bVII_vi_004,b,cot,F,C,"The chord C7 is the dominant seventh (V7) of which key? Think step by step, then give the tonic note of that key.","Let's break this down step-by-step: 1. **Understand ""V7"":** The ""V7"" chord is the dominant seventh chord. This means it's built on the **fifth** scale degree of the key it belongs to. 2. **Identify the Root of the Given Chord:** The given chord is C7. Its root is **C**. 3. **Relate the Root to the Tonic:** If C is the fifth (V) degree of a scale, we need to find what note is the first (I) degree of that same scale. To do this, we go down a perfect fifth from C, or up a perfect fourth from C. * Going down a perfect fifth from C: * C (start) * B * A * G * **F** (the first degree) * Alternatively",1

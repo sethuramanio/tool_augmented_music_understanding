@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "00_SS3-98-C_comp",
+    "question": "chord",
+    "ground_truth": "C:maj",
+    "true_key": "C major",
+    "annotation": "annotation_report -- key: C major | chords: 0.0s:C:maj, 0.0s:C:maj/5, 2.4s:G:maj, 2.4s:G:maj/1, 4.9s:A:min, 4.9s:A:min7/5, 7.3s:E:min, 7.3s:E:min/1, 9.8s:F:maj, 9.8s:F:maj/1, 12.2s:C:maj, 12.2s:C:maj/5, 14.7s:F:maj, 14.7s:F:maj/1, 17.1s:G:maj, 17.1s:G:maj(2)/1, 19.6s:C:maj, 19.6s:C:maj/5, 22.0s:G:maj, 22.0s:G:maj/1, 24.5s:A:min, 24.5s:A:min/1, 26.9s:E:min, 26.9s:E:min/1",
+    "wrong_annotation": "annotation_report -- key: G minor | chords: 0.0s:C:min, 0.0s:C:min9(*1)/b7, 2.0s:F:7, 2.0s:F:maj6/5, 4.0s:A#:maj, 4.0s:A#:maj(2)/1, 6.1s:D#:maj, 6.1s:D#:maj9(*1)/7, 8.1s:A:dim7/1, 8.1s:A:hdim7, 10.1s:D:7, 10.1s:D:7(b2,*1)/3, 12.1s:G:min, 12.1s:G:min/1, 16.1s:C:min, 16.1s:C:min7/b7, 18.2s:F:7, 18.2s:F:7(*5)/1, 20.2s:A#:(1,5,6)/6, 20.2s:A#:maj, 22.2s:D#:maj, 22.2s:D#:sus2(*1)/5, 24.2s:A:(1,6,b5)/6, 24.2s:A:hdim7"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/00_SS3-98-C_comp_mic.wav",
+      "raw_response": "C major",
+      "elapsed_s": 0.23
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: C major | chords: 0.0s:C:maj, 0.0s:C:maj/5, 2.4s:G:maj, 2.4s:G:maj/1, 4.9s:A:min, 4.9s:A:min7/5, 7.3s:E:min, 7.3s:E:min/1, 9.8s:F:maj, 9.8s:F:maj/1, 12.2s:C:maj, 12.2s:C:maj/5, 14.7s:F:maj, 14.7s:F:maj/1, 17.1s:G:maj, 17.1s:G:maj(2)/1, 19.6s:C:maj, 19.6s:C:maj/5, 22.0s:G:maj, 22.0s:G:maj/1, 24.5s:A:min, 24.5s:A:min/1, 26.9s:E:min, 26.9s:E:min/1\n\nWhat chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/00_SS3-98-C_comp_mic.wav",
+      "raw_response": "G:maj",
+      "elapsed_s": 0.24
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: C major | chords: 0.0s:C:maj, 0.0s:C:maj/5, 2.4s:G:maj, 2.4s:G:maj/1, 4.9s:A:min, 4.9s:A:min7/5, 7.3s:E:min, 7.3s:E:min/1, 9.8s:F:maj, 9.8s:F:maj/1, 12.2s:C:maj, 12.2s:C:maj/5, 14.7s:F:maj, 14.7s:F:maj/1, 17.1s:G:maj, 17.1s:G:maj(2)/1, 19.6s:C:maj, 19.6s:C:maj/5, 22.0s:G:maj, 22.0s:G:maj/1, 24.5s:A:min, 24.5s:A:min/1, 26.9s:E:min, 26.9s:E:min/1\n\nWhat chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "G:maj",
+      "elapsed_s": 0.09
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: G minor | chords: 0.0s:C:min, 0.0s:C:min9(*1)/b7, 2.0s:F:7, 2.0s:F:maj6/5, 4.0s:A#:maj, 4.0s:A#:maj(2)/1, 6.1s:D#:maj, 6.1s:D#:maj9(*1)/7, 8.1s:A:dim7/1, 8.1s:A:hdim7, 10.1s:D:7, 10.1s:D:7(b2,*1)/3, 12.1s:G:min, 12.1s:G:min/1, 16.1s:C:min, 16.1s:C:min7/b7, 18.2s:F:7, 18.2s:F:7(*5)/1, 20.2s:A#:(1,5,6)/6, 20.2s:A#:maj, 22.2s:D#:maj, 22.2s:D#:sus2(*1)/5, 24.2s:A:(1,6,b5)/6, 24.2s:A:hdim7\n\nWhat chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/00_SS3-98-C_comp_mic.wav",
+      "raw_response": "A#:maj",
+      "elapsed_s": 0.27
+    }
+  ],
+  "meta": {
+    "model": "af3",
+    "ts": "2026-09-03T11:12:51Z"
+  }
+}

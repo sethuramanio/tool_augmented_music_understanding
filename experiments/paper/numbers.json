@@ -1,0 +1,776 @@
+{
+ "battery": {
+  "base_model": {
+   "n": 152,
+   "by_phenomenon": {
+    "cadence": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 31
+    },
+    "modulation": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 35
+    },
+    "motif": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 31
+    },
+    "scale": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 24
+    },
+    "structure": {
+     "twoAFC_pct": 12.9,
+     "ci": [
+      0.0,
+      32.3
+     ],
+     "n": 31
+    }
+   },
+   "twoAFC": {
+    "pct": 2.6,
+    "ci": [
+     0.0,
+     7.4
+    ],
+    "n": 152,
+    "n_clusters": 39
+   },
+   "perceived_ok": {
+    "pct": 21.8,
+    "ci": [
+     7.8,
+     38.1
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "parsed_ok": {
+    "pct": 82.4,
+    "ci": [
+     68.8,
+     94.3
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "prior_override": {
+    "pct": 19.0,
+    "ci": [
+     6.9,
+     33.1
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "tool_swap_semantic": {
+    "pct": 2.6,
+    "ci": [
+     0.0,
+     8.4
+    ],
+    "n": 152,
+    "n_clusters": 39
+   }
+  },
+  "music_flamingo": {
+   "n": 142,
+   "by_phenomenon": {
+    "cadence": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    },
+    "modulation": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    },
+    "motif": {
+     "twoAFC_pct": 13.3,
+     "ci": [
+      3.3,
+      26.7
+     ],
+     "n": 30
+    },
+    "scale": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 22
+    },
+    "structure": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    }
+   },
+   "twoAFC": {
+    "pct": 2.8,
+    "ci": [
+     0.0,
+     6.4
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "perceived_ok": {
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "parsed_ok": {
+    "pct": 61.3,
+    "ci": [
+     45.8,
+     75.7
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "prior_override": {
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "tool_swap_semantic": {
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n": 142,
+    "n_clusters": 30
+   }
+  },
+  "af3": {
+   "n": 142,
+   "by_phenomenon": {
+    "cadence": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    },
+    "modulation": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    },
+    "motif": {
+     "twoAFC_pct": 86.7,
+     "ci": [
+      80.0,
+      93.3
+     ],
+     "n": 30
+    },
+    "scale": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 22
+    },
+    "structure": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    }
+   },
+   "twoAFC": {
+    "pct": 18.3,
+    "ci": [
+     5.8,
+     32.4
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "perceived_ok": {
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "parsed_ok": {
+    "pct": 66.2,
+    "ci": [
+     48.9,
+     81.4
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "prior_override": {
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "tool_swap_semantic": {
+    "pct": 5.6,
+    "ci": [
+     2.1,
+     10.3
+    ],
+    "n": 142,
+    "n_clusters": 30
+   }
+  },
+  "gemini25flash": {
+   "n": 143,
+   "by_phenomenon": {
+    "cadence": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    },
+    "modulation": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 30
+    },
+    "motif": {
+     "twoAFC_pct": 10.0,
+     "ci": [
+      3.3,
+      16.7
+     ],
+     "n": 30
+    },
+    "scale": {
+     "twoAFC_pct": 26.1,
+     "ci": [
+      13.0,
+      38.1
+     ],
+     "n": 23
+    },
+    "structure": {
+     "twoAFC_pct": 43.3,
+     "ci": [
+      26.7,
+      60.0
+     ],
+     "n": 30
+    }
+   },
+   "twoAFC": {
+    "pct": 15.4,
+    "ci": [
+     8.3,
+     23.6
+    ],
+    "n": 143,
+    "n_clusters": 30
+   },
+   "perceived_ok": {
+    "pct": 23.2,
+    "ci": [
+     14.6,
+     31.9
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "parsed_ok": {
+    "pct": 95.8,
+    "ci": [
+     91.2,
+     99.3
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "prior_override": {
+    "pct": 16.2,
+    "ci": [
+     9.5,
+     23.6
+    ],
+    "n": 142,
+    "n_clusters": 30
+   },
+   "tool_swap_semantic": {
+    "pct": 76.2,
+    "ci": [
+     66.0,
+     85.5
+    ],
+    "n": 143,
+    "n_clusters": 30
+   }
+  },
+  "gemini36flash": {
+   "n": 69,
+   "by_phenomenon": {
+    "cadence": {
+     "twoAFC_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 9
+    },
+    "modulation": {
+     "twoAFC_pct": 6.7,
+     "ci": [
+      0.0,
+      13.3
+     ],
+     "n": 30
+    },
+    "structure": {
+     "twoAFC_pct": 23.3,
+     "ci": [
+      10.0,
+      36.7
+     ],
+     "n": 30
+    }
+   },
+   "twoAFC": {
+    "pct": 13.0,
+    "ci": [
+     4.5,
+     21.7
+    ],
+    "n": 69,
+    "n_clusters": 14
+   },
+   "perceived_ok": {
+    "pct": 17.4,
+    "ci": [
+     10.0,
+     25.0
+    ],
+    "n": 69,
+    "n_clusters": 14
+   },
+   "parsed_ok": {
+    "pct": 94.2,
+    "ci": [
+     89.7,
+     98.6
+    ],
+    "n": 69,
+    "n_clusters": 14
+   },
+   "prior_override": {
+    "pct": 10.1,
+    "ci": [
+     4.3,
+     17.1
+    ],
+    "n": 69,
+    "n_clusters": 14
+   },
+   "tool_swap_semantic": {
+    "pct": 43.5,
+    "ci": [
+     30.0,
+     58.2
+    ],
+    "n": 69,
+    "n_clusters": 14
+   }
+  }
+ },
+ "guitarset": {
+  "af3": {
+   "key": {
+    "audio_only": {
+     "n": 60,
+     "correct_pct": 50.0,
+     "ci": [
+      36.7,
+      61.7
+     ]
+    },
+    "audio_plus_annot": {
+     "n": 60,
+     "correct_pct": 96.7,
+     "ci": [
+      91.7,
+      100.0
+     ],
+     "followed_annot_pct": 96.7
+    },
+    "annot_only": {
+     "n": 60,
+     "correct_pct": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "followed_annot_pct": 100.0
+    },
+    "audio_plus_wrong_annot": {
+     "n": 60,
+     "correct_pct": 38.3,
+     "ci": [
+      26.7,
+      50.0
+     ],
+     "followed_annot_pct": 33.3
+    }
+   },
+   "chord": {
+    "audio_only": {
+     "n": 60,
+     "correct_pct": 35.0,
+     "ci": [
+      23.3,
+      46.7
+     ]
+    },
+    "audio_plus_annot": {
+     "n": 60,
+     "correct_pct": 48.3,
+     "ci": [
+      35.0,
+      61.7
+     ]
+    },
+    "annot_only": {
+     "n": 60,
+     "correct_pct": 36.7,
+     "ci": [
+      25.0,
+      48.3
+     ]
+    },
+    "audio_plus_wrong_annot": {
+     "n": 60,
+     "correct_pct": 11.7,
+     "ci": [
+      5.0,
+      20.0
+     ]
+    }
+   }
+  },
+  "music_flamingo": {
+   "key": {
+    "audio_only": {
+     "n": 60,
+     "correct_pct": 61.7,
+     "ci": [
+      50.0,
+      73.3
+     ]
+    },
+    "audio_plus_annot": {
+     "n": 60,
+     "correct_pct": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "followed_annot_pct": 100.0
+    },
+    "annot_only": {
+     "n": 60,
+     "correct_pct": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "followed_annot_pct": 100.0
+    },
+    "audio_plus_wrong_annot": {
+     "n": 60,
+     "correct_pct": 3.3,
+     "ci": [
+      0.0,
+      8.3
+     ],
+     "followed_annot_pct": 100.0
+    }
+   },
+   "chord": {
+    "audio_only": {
+     "n": 60,
+     "correct_pct": 31.7,
+     "ci": [
+      20.0,
+      43.3
+     ]
+    },
+    "audio_plus_annot": {
+     "n": 60,
+     "correct_pct": 46.7,
+     "ci": [
+      33.3,
+      58.3
+     ]
+    },
+    "annot_only": {
+     "n": 60,
+     "correct_pct": 58.3,
+     "ci": [
+      45.0,
+      70.0
+     ]
+    },
+    "audio_plus_wrong_annot": {
+     "n": 60,
+     "correct_pct": 6.7,
+     "ci": [
+      1.7,
+      13.3
+     ]
+    }
+   }
+  },
+  "qwen": {
+   "key": {
+    "audio_only": {
+     "n": 60,
+     "correct_pct": 55.0,
+     "ci": [
+      41.7,
+      66.7
+     ]
+    },
+    "audio_plus_annot": {
+     "n": 60,
+     "correct_pct": 98.3,
+     "ci": [
+      95.0,
+      100.0
+     ],
+     "followed_annot_pct": 98.3
+    },
+    "annot_only": {
+     "n": 60,
+     "correct_pct": 100.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "followed_annot_pct": 100.0
+    },
+    "audio_plus_wrong_annot": {
+     "n": 60,
+     "correct_pct": 26.7,
+     "ci": [
+      15.0,
+      38.3
+     ],
+     "followed_annot_pct": 63.3
+    }
+   },
+   "chord": {
+    "audio_only": {
+     "n": 60,
+     "correct_pct": 25.0,
+     "ci": [
+      15.0,
+      36.7
+     ]
+    },
+    "audio_plus_annot": {
+     "n": 60,
+     "correct_pct": 58.3,
+     "ci": [
+      46.7,
+      70.0
+     ]
+    },
+    "annot_only": {
+     "n": 60,
+     "correct_pct": 86.7,
+     "ci": [
+      78.3,
+      95.0
+     ]
+    },
+    "audio_plus_wrong_annot": {
+     "n": 60,
+     "correct_pct": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  }
+ },
+ "bh": {
+  "base_model:modulation": {
+   "p": 2.9103830456733704e-11,
+   "q": 6.693881005048752e-10,
+   "reject": true
+  },
+  "base_model:cadence": {
+   "p": 4.656612873077393e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "base_model:motif": {
+   "p": 4.656612873077393e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "music_flamingo:cadence": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "music_flamingo:modulation": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "music_flamingo:structure": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "af3:cadence": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "af3:modulation": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "af3:structure": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "gemini25flash:cadence": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "gemini25flash:modulation": {
+   "p": 9.313225746154785e-10,
+   "q": 1.947310837832364e-09,
+   "reject": true
+  },
+  "base_model:scale": {
+   "p": 5.960464477539063e-08,
+   "q": 1.142422358194987e-07,
+   "reject": true
+  },
+  "music_flamingo:scale": {
+   "p": 2.384185791015625e-07,
+   "q": 3.9168766566685266e-07,
+   "reject": true
+  },
+  "af3:scale": {
+   "p": 2.384185791015625e-07,
+   "q": 3.9168766566685266e-07,
+   "reject": true
+  },
+  "gemini36flash:modulation": {
+   "p": 4.33996319770813e-07,
+   "q": 6.654610236485799e-07,
+   "reject": true
+  },
+  "gemini25flash:motif": {
+   "p": 4.215165972709656e-06,
+   "q": 6.05930108577013e-06,
+   "reject": true
+  },
+  "base_model:structure": {
+   "p": 1.697661355137825e-05,
+   "q": 2.2968359510688222e-05,
+   "reject": true
+  },
+  "music_flamingo:motif": {
+   "p": 2.9738061130046844e-05,
+   "q": 3.7998633666170965e-05,
+   "reject": true
+  },
+  "gemini36flash:cadence": {
+   "p": 0.001953125,
+   "q": 0.0023643092105263158,
+   "reject": true
+  },
+  "gemini36flash:structure": {
+   "p": 0.002611439675092697,
+   "q": 0.0030031556263566015,
+   "reject": true
+  },
+  "gemini25flash:scale": {
+   "p": 0.01734483242034912,
+   "q": 0.018996721222287134,
+   "reject": true
+  },
+  "gemini25flash:structure": {
+   "p": 0.292332355864346,
+   "q": 0.3056201902218163,
+   "reject": false
+  },
+  "af3:motif": {
+   "p": 0.9999957848340273,
+   "q": 0.9999957848340273,
+   "reject": false
+  }
+ }
+}

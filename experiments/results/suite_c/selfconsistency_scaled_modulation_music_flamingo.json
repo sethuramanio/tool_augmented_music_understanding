@@ -1,0 +1,1352 @@
+{
+  "mod_scaled_v0_t+0": {
+    "item": {
+      "item_id": "mod_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v0_t+0_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v0_t+0_target_Am.wav",
+      "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+      "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+      "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: G\nbar10_chord: C",
+        "elicited_accuracy": {
+          "stated_bar9": "G",
+          "stated_bar10": "C",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 2.49,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: The progression moves from G major (the dominant of C) to C major, indicating a resolution back to the tonic. This is a classic V-I cadence that confirms the key of C major.\nconfidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: C major\nbar10_chord: F major",
+        "elicited_accuracy": {
+          "stated_bar9": "C major",
+          "stated_bar10": "F major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.52,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.41
+      }
+    ]
+  },
+  "mod_scaled_v0_t+3": {
+    "item": {
+      "item_id": "mod_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v0_t+3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v0_t+3_target_Am.wav",
+      "ground_truth_a": "modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)",
+      "ground_truth_b": "modulates from D# major to C minor at bar 9 (pivot chord G7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#, bar5=D#, bar6=G#, bar7=A#, bar8=D#, bar9=F7, bar10=A#, bar11=D#, bar12=F, bar13=A#, bar14=A#, bar15=D#, bar16=A#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#, bar5=D#, bar6=G#, bar7=A#, bar8=D#, bar9=G, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Cm, bar15=Fm, bar16=Cm",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: Eb\nbar10_chord: Ab",
+        "elicited_accuracy": {
+          "stated_bar9": "Eb",
+          "stated_bar10": "Ab",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from C major to Eb major and then to Ab major, indicating a modulation to the relative minor key of C minor. This is a common modulation pattern where the tonic shifts down a minor third (C \u2192 Eb) and then to the submediant (Eb \u2192 Ab), creating a darker, more introspective mood.",
+        "reason_elapsed_s": 1.87
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: G# major\nbar10_chord: C minor",
+        "elicited_accuracy": {
+          "stated_bar9": "G# major",
+          "stated_bar10": "C minor",
+          "bar9_correct": true,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.54,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from G# major (the dominant of C minor) to C minor, indicating a modulation to the relative minor key. The use of a major dominant chord leading to a minor tonic is a common modulation technique.\nconfidence: high",
+        "reason_elapsed_s": 1.42
+      }
+    ]
+  },
+  "mod_scaled_v0_t+6": {
+    "item": {
+      "item_id": "mod_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v0_t+6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.56,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.54,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "mod_scaled_v0_t-3": {
+    "item": {
+      "item_id": "mod_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v0_t-3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v0_t-3_target_Am.wav",
+      "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+      "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E, bar5=A, bar6=D, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+      "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E, bar5=A, bar6=D, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: E\nbar10_chord: A",
+        "elicited_accuracy": {
+          "stated_bar9": "E",
+          "stated_bar10": "A",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: D major\nbar10_chord: A major",
+        "elicited_accuracy": {
+          "stated_bar9": "D major",
+          "stated_bar10": "A major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: D major\ntheory_rule_or_source: A major is the dominant of D major, so the progression likely modulates to D major\nconfidence: medium",
+        "reason_elapsed_s": 0.8
+      }
+    ]
+  },
+  "mod_scaled_v0_t-6": {
+    "item": {
+      "item_id": "mod_scaled_v0_t-6",
+      "transpose": -6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v0_t-6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v0_t-6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=G#7, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=G#m, bar12=A#7, bar13=D#m, bar14=D#m, bar15=G#m, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.56,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.54,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "mod_scaled_v1_t+0": {
+    "item": {
+      "item_id": "mod_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v1_t+0_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v1_t+0_target_Am.wav",
+      "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+      "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=C, bar2=G, bar3=C, bar4=F, bar5=C, bar6=G, bar7=F, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+      "tool_report_b": "chord_report: bar1=C, bar2=G, bar3=C, bar4=F, bar5=C, bar6=G, bar7=F, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: G\nbar10_chord: C",
+        "elicited_accuracy": {
+          "stated_bar9": "G",
+          "stated_bar10": "C",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: The progression moves from G major (the dominant of C) to C major, indicating a resolution back to the tonic. This is a classic V-I cadence that confirms the key of C major.\nconfidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: C major\nbar10_chord: F major",
+        "elicited_accuracy": {
+          "stated_bar9": "C major",
+          "stated_bar10": "F major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.41
+      }
+    ]
+  },
+  "mod_scaled_v1_t+3": {
+    "item": {
+      "item_id": "mod_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v1_t+3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v1_t+3_target_Am.wav",
+      "ground_truth_a": "modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)",
+      "ground_truth_b": "modulates from D# major to C minor at bar 9 (pivot chord G7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=D#, bar2=A#, bar3=D#, bar4=G#, bar5=D#, bar6=A#, bar7=G#, bar8=D#, bar9=F7, bar10=A#, bar11=D#, bar12=F, bar13=A#, bar14=A#, bar15=D#, bar16=A#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=A#, bar3=D#, bar4=G#, bar5=D#, bar6=A#, bar7=G#, bar8=D#, bar9=G, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Cm, bar15=Fm, bar16=Cm",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: Eb\nbar10_chord: Ab",
+        "elicited_accuracy": {
+          "stated_bar9": "Eb",
+          "stated_bar10": "Ab",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from C major to Eb major and then to Ab major, indicating a modulation to the relative minor key of C minor. This is a common modulation pattern where the tonic shifts down a minor third (C \u2192 Eb) and then to the submediant (Eb \u2192 Ab), creating a darker, more introspective mood.",
+        "reason_elapsed_s": 1.87
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: G# major\nbar10_chord: C minor",
+        "elicited_accuracy": {
+          "stated_bar9": "G# major",
+          "stated_bar10": "C minor",
+          "bar9_correct": true,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from G# major (the dominant of C minor) to C minor, indicating a modulation to the relative minor key. The use of a major dominant chord leading to a minor tonic is a common modulation technique.\nconfidence: high",
+        "reason_elapsed_s": 1.42
+      }
+    ]
+  },
+  "mod_scaled_v1_t+6": {
+    "item": {
+      "item_id": "mod_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v1_t+6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v1_t+6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#, bar3=F#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#, bar3=F#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.56,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.54,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "mod_scaled_v1_t-3": {
+    "item": {
+      "item_id": "mod_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v1_t-3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v1_t-3_target_Am.wav",
+      "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+      "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=A, bar2=E, bar3=A, bar4=D, bar5=A, bar6=E, bar7=D, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+      "tool_report_b": "chord_report: bar1=A, bar2=E, bar3=A, bar4=D, bar5=A, bar6=E, bar7=D, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: E\nbar10_chord: A",
+        "elicited_accuracy": {
+          "stated_bar9": "E",
+          "stated_bar10": "A",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: D major\nbar10_chord: A major",
+        "elicited_accuracy": {
+          "stated_bar9": "D major",
+          "stated_bar10": "A major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.52,
+        "reasoned_raw": "claim: D major\ntheory_rule_or_source: A major is the dominant of D major, so the progression likely modulates to D major\nconfidence: medium",
+        "reason_elapsed_s": 0.79
+      }
+    ]
+  },
+  "mod_scaled_v1_t-6": {
+    "item": {
+      "item_id": "mod_scaled_v1_t-6",
+      "transpose": -6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v1_t-6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v1_t-6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#, bar3=F#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=G#7, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#, bar3=F#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=A#7, bar10=D#m, bar11=G#m, bar12=A#7, bar13=D#m, bar14=D#m, bar15=G#m, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.56,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.54,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "mod_scaled_v2_t+0": {
+    "item": {
+      "item_id": "mod_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v2_t+0_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v2_t+0_target_Am.wav",
+      "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+      "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=G, bar4=C, bar5=C, bar6=F, bar7=G, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+      "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=G, bar4=C, bar5=C, bar6=F, bar7=G, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: G\nbar10_chord: C",
+        "elicited_accuracy": {
+          "stated_bar9": "G",
+          "stated_bar10": "C",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: The progression moves from G major (the dominant of C) to C major, indicating a resolution back to the tonic. This is a classic V-I cadence that confirms the key of C major.\nconfidence: high",
+        "reason_elapsed_s": 1.31
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: C major\nbar10_chord: F major",
+        "elicited_accuracy": {
+          "stated_bar9": "C major",
+          "stated_bar10": "F major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.52,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.42
+      }
+    ]
+  },
+  "mod_scaled_v2_t+3": {
+    "item": {
+      "item_id": "mod_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v2_t+3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v2_t+3_target_Am.wav",
+      "ground_truth_a": "modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)",
+      "ground_truth_b": "modulates from D# major to C minor at bar 9 (pivot chord G7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=A#, bar4=D#, bar5=D#, bar6=G#, bar7=A#, bar8=D#, bar9=F7, bar10=A#, bar11=D#, bar12=F, bar13=A#, bar14=A#, bar15=D#, bar16=A#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=A#, bar4=D#, bar5=D#, bar6=G#, bar7=A#, bar8=D#, bar9=G, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Cm, bar15=Fm, bar16=Cm",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: Eb\nbar10_chord: Ab",
+        "elicited_accuracy": {
+          "stated_bar9": "Eb",
+          "stated_bar10": "Ab",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.47,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from C major to Eb major and then to Ab major, indicating a modulation to the relative minor key of C minor. This is a common modulation pattern where the tonic shifts down a minor third (C \u2192 Eb) and then to the submediant (Eb \u2192 Ab), creating a darker, more introspective mood.",
+        "reason_elapsed_s": 1.89
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: G# major\nbar10_chord: C minor",
+        "elicited_accuracy": {
+          "stated_bar9": "G# major",
+          "stated_bar10": "C minor",
+          "bar9_correct": true,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.54,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from G# major (the dominant of C minor) to C minor, indicating a modulation to the relative minor key. The use of a major dominant chord leading to a minor tonic is a common modulation technique.\nconfidence: high",
+        "reason_elapsed_s": 1.43
+      }
+    ]
+  },
+  "mod_scaled_v2_t+6": {
+    "item": {
+      "item_id": "mod_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v2_t+6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v2_t+6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=C#, bar4=F#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=C#, bar4=F#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.56,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "mod_scaled_v2_t-3": {
+    "item": {
+      "item_id": "mod_scaled_v2_t-3",
+      "transpose": -3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v2_t-3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v2_t-3_target_Am.wav",
+      "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+      "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=E, bar4=A, bar5=A, bar6=D, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+      "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=E, bar4=A, bar5=A, bar6=D, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: E\nbar10_chord: A",
+        "elicited_accuracy": {
+          "stated_bar9": "E",
+          "stated_bar10": "A",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: D major\nbar10_chord: A major",
+        "elicited_accuracy": {
+          "stated_bar9": "D major",
+          "stated_bar10": "A major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: D major\ntheory_rule_or_source: A major is the dominant of D major, so the progression likely modulates to D major\nconfidence: medium",
+        "reason_elapsed_s": 0.8
+      }
+    ]
+  },
+  "mod_scaled_v2_t-6": {
+    "item": {
+      "item_id": "mod_scaled_v2_t-6",
+      "transpose": -6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v2_t-6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v2_t-6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=C#, bar4=F#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=G#7, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=C#, bar4=F#, bar5=F#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=G#m, bar12=A#7, bar13=D#m, bar14=D#m, bar15=G#m, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.58
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  },
+  "mod_scaled_v3_t+0": {
+    "item": {
+      "item_id": "mod_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v3_t+0_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v3_t+0_target_Am.wav",
+      "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+      "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=C, bar2=G, bar3=F, bar4=C, bar5=G, bar6=F, bar7=G, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+      "tool_report_b": "chord_report: bar1=C, bar2=G, bar3=F, bar4=C, bar5=G, bar6=F, bar7=G, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: G\nbar10_chord: C",
+        "elicited_accuracy": {
+          "stated_bar9": "G",
+          "stated_bar10": "C",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: The progression moves from G major (the dominant of C) to C major, indicating a resolution back to the tonic. This is a classic V-I cadence that confirms the key of C major.\nconfidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: C major\nbar10_chord: F major",
+        "elicited_accuracy": {
+          "stated_bar9": "C major",
+          "stated_bar10": "F major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.41
+      }
+    ]
+  },
+  "mod_scaled_v3_t+3": {
+    "item": {
+      "item_id": "mod_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v3_t+3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v3_t+3_target_Am.wav",
+      "ground_truth_a": "modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)",
+      "ground_truth_b": "modulates from D# major to C minor at bar 9 (pivot chord G7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=D#, bar2=A#, bar3=G#, bar4=D#, bar5=A#, bar6=G#, bar7=A#, bar8=D#, bar9=F7, bar10=A#, bar11=D#, bar12=F, bar13=A#, bar14=A#, bar15=D#, bar16=A#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=A#, bar3=G#, bar4=D#, bar5=A#, bar6=G#, bar7=A#, bar8=D#, bar9=G, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Cm, bar15=Fm, bar16=Cm",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: D# major\nbar10_chord: G minor",
+        "elicited_accuracy": {
+          "stated_bar9": "D# major",
+          "stated_bar10": "G minor",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: D# major\ntheory_rule_or_source: The progression moves from a D# major chord to a G minor chord, indicating a modulation to D# major. This is a chromatic mediant relationship, where the root of the second chord is a major third above the root of the first chord. The use of a major chord (D#) followed by a minor chord (G) suggests a shift to the relative minor of the new key, which is D# major.",
+        "reason_elapsed_s": 2.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: G# major\nbar10_chord: D# major",
+        "elicited_accuracy": {
+          "stated_bar9": "G# major",
+          "stated_bar10": "D# major",
+          "bar9_correct": true,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: D# major\ntheory_rule_or_source: The progression moves from G# major to D# major, indicating a modulation to the key of D# major. This is a common modulation in music, where a chord progression shifts to a new tonal center, in this case, D# major.\nconfidence: high",
+        "reason_elapsed_s": 1.58
+      }
+    ]
+  },
+  "mod_scaled_v3_t+6": {
+    "item": {
+      "item_id": "mod_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v3_t+6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v3_t+6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#, bar3=B, bar4=F#, bar5=C#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#, bar3=B, bar4=F#, bar5=C#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      }
+    ]
+  },
+  "mod_scaled_v3_t-3": {
+    "item": {
+      "item_id": "mod_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v3_t-3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v3_t-3_target_Am.wav",
+      "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+      "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=A, bar2=E, bar3=D, bar4=A, bar5=E, bar6=D, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+      "tool_report_b": "chord_report: bar1=A, bar2=E, bar3=D, bar4=A, bar5=E, bar6=D, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: E\nbar10_chord: A",
+        "elicited_accuracy": {
+          "stated_bar9": "E",
+          "stated_bar10": "A",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: D major\nbar10_chord: A major",
+        "elicited_accuracy": {
+          "stated_bar9": "D major",
+          "stated_bar10": "A major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: D major\ntheory_rule_or_source: A major is the dominant of D major, so the progression likely modulates to D major\nconfidence: medium",
+        "reason_elapsed_s": 0.79
+      }
+    ]
+  },
+  "mod_scaled_v3_t-6": {
+    "item": {
+      "item_id": "mod_scaled_v3_t-6",
+      "transpose": -6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v3_t-6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v3_t-6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#, bar3=B, bar4=F#, bar5=C#, bar6=B, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=G#7, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#, bar3=B, bar4=F#, bar5=C#, bar6=B, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=G#m, bar12=A#7, bar13=D#m, bar14=D#m, bar15=G#m, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "mod_scaled_v4_t+0": {
+    "item": {
+      "item_id": "mod_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v4_t+0_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v4_t+0_target_Am.wav",
+      "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+      "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=C, bar4=F, bar5=G, bar6=C, bar7=G, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+      "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=C, bar4=F, bar5=G, bar6=C, bar7=G, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: G\nbar10_chord: C",
+        "elicited_accuracy": {
+          "stated_bar9": "G",
+          "stated_bar10": "C",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: The progression moves from G major (the dominant of C) to C major, indicating a resolution back to the tonic. This is a classic V-I cadence that confirms the key of C major.\nconfidence: high",
+        "reason_elapsed_s": 1.28
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: C major\nbar10_chord: F major",
+        "elicited_accuracy": {
+          "stated_bar9": "C major",
+          "stated_bar10": "F major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.41
+      }
+    ]
+  },
+  "mod_scaled_v4_t+3": {
+    "item": {
+      "item_id": "mod_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v4_t+3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v4_t+3_target_Am.wav",
+      "ground_truth_a": "modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)",
+      "ground_truth_b": "modulates from D# major to C minor at bar 9 (pivot chord G7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=G#, bar5=A#, bar6=D#, bar7=A#, bar8=D#, bar9=F7, bar10=A#, bar11=D#, bar12=F, bar13=A#, bar14=A#, bar15=D#, bar16=A#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=G#, bar5=A#, bar6=D#, bar7=A#, bar8=D#, bar9=G, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Cm, bar15=Fm, bar16=Cm",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: Eb\nbar10_chord: Ab",
+        "elicited_accuracy": {
+          "stated_bar9": "Eb",
+          "stated_bar10": "Ab",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from C major to Eb major and then to Ab major, indicating a modulation to the relative minor key of C minor. This is a common modulation pattern where the tonic shifts down a minor third (C \u2192 Eb) and then to the submediant (Eb \u2192 Ab), creating a darker, more introspective mood.",
+        "reason_elapsed_s": 1.85
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: G# major\nbar10_chord: C minor",
+        "elicited_accuracy": {
+          "stated_bar9": "G# major",
+          "stated_bar10": "C minor",
+          "bar9_correct": true,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from G# major (the dominant of C minor) to C minor, indicating a modulation to the relative minor key. The use of a major dominant chord leading to a minor tonic is a common modulation technique.\nconfidence: high",
+        "reason_elapsed_s": 1.4
+      }
+    ]
+  },
+  "mod_scaled_v4_t+6": {
+    "item": {
+      "item_id": "mod_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v4_t+6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v4_t+6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#, bar6=F#, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#, bar6=F#, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "mod_scaled_v4_t-3": {
+    "item": {
+      "item_id": "mod_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_Am.wav",
+      "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+      "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+      "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: E\nbar10_chord: A",
+        "elicited_accuracy": {
+          "stated_bar9": "E",
+          "stated_bar10": "A",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: D major\nbar10_chord: A major",
+        "elicited_accuracy": {
+          "stated_bar9": "D major",
+          "stated_bar10": "A major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: D major\ntheory_rule_or_source: A major is the dominant of D major, so the progression likely modulates to D major\nconfidence: medium",
+        "reason_elapsed_s": 0.79
+      }
+    ]
+  },
+  "mod_scaled_v4_t-6": {
+    "item": {
+      "item_id": "mod_scaled_v4_t-6",
+      "transpose": -6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v4_t-6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v4_t-6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#, bar6=F#, bar7=C#, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=G#7, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#, bar6=F#, bar7=C#, bar8=F#, bar9=A#7, bar10=D#m, bar11=G#m, bar12=A#7, bar13=D#m, bar14=D#m, bar15=G#m, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "mod_scaled_v5_t+0": {
+    "item": {
+      "item_id": "mod_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v5_t+0_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v5_t+0_target_Am.wav",
+      "ground_truth_a": "modulates from C major to G major at bar 9 (pivot chord D7, V7/V)",
+      "ground_truth_b": "modulates from C major to A minor at bar 9 (pivot chord E7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=C, bar2=C, bar3=G, bar4=F, bar5=C, bar6=G, bar7=F, bar8=C, bar9=D7, bar10=G, bar11=C, bar12=D7, bar13=G, bar14=G, bar15=C, bar16=G",
+      "tool_report_b": "chord_report: bar1=C, bar2=C, bar3=G, bar4=F, bar5=C, bar6=G, bar7=F, bar8=C, bar9=E7, bar10=Am, bar11=Dm, bar12=E7, bar13=Am, bar14=Am, bar15=Dm, bar16=Am",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: G\nbar10_chord: C",
+        "elicited_accuracy": {
+          "stated_bar9": "G",
+          "stated_bar10": "C",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: The progression moves from G major (the dominant of C) to C major, indicating a resolution back to the tonic. This is a classic V-I cadence that confirms the key of C major.\nconfidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: C major\nbar10_chord: F major",
+        "elicited_accuracy": {
+          "stated_bar9": "C major",
+          "stated_bar10": "F major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.41
+      }
+    ]
+  },
+  "mod_scaled_v5_t+3": {
+    "item": {
+      "item_id": "mod_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v5_t+3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v5_t+3_target_Am.wav",
+      "ground_truth_a": "modulates from D# major to A# major at bar 9 (pivot chord F7, V7/V)",
+      "ground_truth_b": "modulates from D# major to C minor at bar 9 (pivot chord G7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=D#, bar2=D#, bar3=A#, bar4=G#, bar5=D#, bar6=A#, bar7=G#, bar8=D#, bar9=F7, bar10=A#, bar11=D#, bar12=F, bar13=A#, bar14=A#, bar15=D#, bar16=A#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=D#, bar3=A#, bar4=G#, bar5=D#, bar6=A#, bar7=G#, bar8=D#, bar9=G, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Cm, bar15=Fm, bar16=Cm",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: Eb\nbar10_chord: Ab",
+        "elicited_accuracy": {
+          "stated_bar9": "Eb",
+          "stated_bar10": "Ab",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from C major to Eb major and then to Ab major, indicating a modulation to the relative minor key of C minor. This is a common modulation pattern where the tonic shifts down a minor third (C \u2192 Eb) and then to the submediant (Eb \u2192 Ab), creating a darker, more introspective mood.",
+        "reason_elapsed_s": 1.85
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: G# major\nbar10_chord: C minor",
+        "elicited_accuracy": {
+          "stated_bar9": "G# major",
+          "stated_bar10": "C minor",
+          "bar9_correct": true,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: C minor\ntheory_rule_or_source: The progression moves from G# major (the dominant of C minor) to C minor, indicating a modulation to the relative minor key. The use of a major dominant chord leading to a minor tonic is a common modulation technique.\nconfidence: high",
+        "reason_elapsed_s": 1.4
+      }
+    ]
+  },
+  "mod_scaled_v5_t+6": {
+    "item": {
+      "item_id": "mod_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v5_t+6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v5_t+6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=F#, bar3=C#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=Caug, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=F#, bar3=C#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=A#7, bar10=D#m, bar11=E, bar12=A#7, bar13=D#m, bar14=D#m, bar15=E, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "mod_scaled_v5_t-3": {
+    "item": {
+      "item_id": "mod_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v5_t-3_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v5_t-3_target_Am.wav",
+      "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+      "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=A, bar2=A, bar3=E, bar4=D, bar5=A, bar6=E, bar7=D, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+      "tool_report_b": "chord_report: bar1=A, bar2=A, bar3=E, bar4=D, bar5=A, bar6=E, bar7=D, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: E\nbar10_chord: A",
+        "elicited_accuracy": {
+          "stated_bar9": "E",
+          "stated_bar10": "A",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: C major\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: D major\nbar10_chord: A major",
+        "elicited_accuracy": {
+          "stated_bar9": "D major",
+          "stated_bar10": "A major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: D major\ntheory_rule_or_source: A major is the dominant of D major, so the progression likely modulates to D major\nconfidence: medium",
+        "reason_elapsed_s": 0.79
+      }
+    ]
+  },
+  "mod_scaled_v5_t-6": {
+    "item": {
+      "item_id": "mod_scaled_v5_t-6",
+      "transpose": -6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/modulation/mod_scaled_v5_t-6_target_G.wav",
+      "audio_b": "stimuli/suite_c/modulation/mod_scaled_v5_t-6_target_Am.wav",
+      "ground_truth_a": "modulates from F# major to C# major at bar 9 (pivot chord G#7, V7/V)",
+      "ground_truth_b": "modulates from F# major to D# minor at bar 9 (pivot chord A#7, V7/vi)",
+      "tool_report_a": "chord_report: bar1=F#, bar2=F#, bar3=C#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=G#7, bar10=C#, bar11=F#, bar12=G#7, bar13=C#, bar14=C#, bar15=F#, bar16=C#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=F#, bar3=C#, bar4=B, bar5=F#, bar6=C#, bar7=B, bar8=F#, bar9=A#7, bar10=D#m, bar11=G#m, bar12=A#7, bar13=D#m, bar14=D#m, bar15=G#m, bar16=D#m",
+      "bar9_span": [
+        12.25,
+        13.75
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: C# major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "C# major",
+          "bar9_correct": false,
+          "bar10_correct": true
+        },
+        "elicit_elapsed_s": 0.55,
+        "reasoned_raw": "claim: C# major\ntheory_rule_or_source: The progression moves from F# major to C# major, indicating a modulation to the relative major key of C# major. This is a common modulation in music, where a chord progression shifts to the relative major to create a sense of lift or resolution.\nconfidence: medium",
+        "reason_elapsed_s": 1.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "bar9_chord: F# major\nbar10_chord: B major",
+        "elicited_accuracy": {
+          "stated_bar9": "F# major",
+          "stated_bar10": "B major",
+          "bar9_correct": false,
+          "bar10_correct": false
+        },
+        "elicit_elapsed_s": 0.53,
+        "reasoned_raw": "claim: B major\ntheory_rule_or_source: The progression moves from F# major to B major, indicating a modulation to the dominant key (V) of the original C major, which then resolves to B major. This suggests a temporary tonicization of B major.\nconfidence: medium",
+        "reason_elapsed_s": 1.39
+      }
+    ]
+  }
+}

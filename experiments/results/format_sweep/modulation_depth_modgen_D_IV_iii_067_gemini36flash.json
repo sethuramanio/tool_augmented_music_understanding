@@ -1,0 +1,277 @@
+{
+ "item": {
+  "item_id": "modgen_D_IV_iii_067",
+  "home_key": "D major",
+  "tool_report_a": "chord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=D7, bar10=G, bar11=C, bar12=D, bar13=G, bar14=C, bar15=G, bar16=D | target_key=G major | pivot_bar9=D7 | pivot_pitches=D,F#,A,C | home_key=D major | relationship=IV",
+  "ground_truth_a": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+  "audio_a": "stimuli/suite_gen/modgen_D_IV_iii_067_a.wav",
+  "tool_report_b": "chord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=C#7, bar10=F#m, bar11=Bm, bar12=Db, bar13=F#m, bar14=Bm, bar15=F#m, bar16=Db | target_key=F# minor | pivot_bar9=C#7 | pivot_pitches=C#,E#,G#,B | home_key=D major | relationship=iii",
+  "ground_truth_b": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+  "audio_b": "stimuli/suite_gen/modgen_D_IV_iii_067_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "model": "gemini-3.6-flash",
+ "tag": "gemini36flash",
+ "results": [
+  {
+   "condition": "a__d0_verdict__noaudio",
+   "version": "a",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- modulates at bar 9 to a new MAJOR key (G major)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through at bar 9 to a new major key, specifically G major.",
+   "elapsed_s": 2.11
+  },
+  {
+   "condition": "a__d1_target_key__noaudio",
+   "version": "a",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, bars9_16_key: G major\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through from D major to G major, which is a major key.",
+   "elapsed_s": 2.33
+  },
+  {
+   "condition": "a__d2_pivot_chord__noaudio",
+   "version": "a",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: D7\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through to a new key, and the new key is major (modulating from D major to G major via the D7 pivot chord).",
+   "elapsed_s": 3.51
+  },
+  {
+   "condition": "a__d2r_pivot_chord_rule__noaudio",
+   "version": "a",
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: D7\n(A dominant seventh chord on X acts as V7 of the key whose tonic lies a perfect fifth below X. Whether that key is major or minor follows its degree in the home key: the keys on degrees IV, V and flat-VII are major; the keys on degrees ii, iii and vi are minor.)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through to a new key, and the new key (G major, based on the IV degree of D major) is major.",
+   "elapsed_s": 3.93
+  },
+  {
+   "condition": "a__d3_pivot_pitches__noaudio",
+   "version": "a",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, bar9_pitches: D,F#,A,C\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates to a major key (G major), as indicated by the D dominant seventh chord (D, F#, A, C) in bar 9 acting as the dominant of the subdominant key.",
+   "elapsed_s": 3.78
+  },
+  {
+   "condition": "a__d_full_report__noaudio",
+   "version": "a",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nchord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=D7, bar10=G, bar11=C, bar12=D, bar13=G, bar14=C, bar15=G, bar16=D\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through starting at bar 9, and the new key (G major) is major.",
+   "elapsed_s": 3.44
+  },
+  {
+   "condition": "b__d0_verdict__noaudio",
+   "version": "b",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- modulates at bar 9 to a new MINOR key (F# minor)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through at bar 9 to a new minor key (F# minor).",
+   "elapsed_s": 1.78
+  },
+  {
+   "condition": "b__d1_target_key__noaudio",
+   "version": "b",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, bars9_16_key: F# minor\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key (F# minor) is minor.",
+   "elapsed_s": 2.04
+  },
+  {
+   "condition": "b__d2_pivot_chord__noaudio",
+   "version": "b",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: C#7\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a minor key (F# minor), as indicated by the C#7 pivot chord.",
+   "elapsed_s": 3.79
+  },
+  {
+   "condition": "b__d2r_pivot_chord_rule__noaudio",
+   "version": "b",
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: C#7\n(A dominant seventh chord on X acts as V7 of the key whose tonic lies a perfect fifth below X. Whether that key is major or minor follows its degree in the home key: the keys on degrees IV, V and flat-VII are major; the keys on degrees ii, iii and vi are minor.)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a new key, and the new key is minor (F# minor).",
+   "elapsed_s": 3.32
+  },
+  {
+   "condition": "b__d3_pivot_pitches__noaudio",
+   "version": "b",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: D major, bar9_pitches: C#,E#,G#,B\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a new minor key (F\u266f minor), as indicated by the C\u266f dominant seventh chord (C\u266f, E\u266f, G\u266f, B) in bar 9 acting as the dominant of F\u266f minor.",
+   "elapsed_s": 4.67
+  },
+  {
+   "condition": "b__d_full_report__noaudio",
+   "version": "b",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nchord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=C#7, bar10=F#m, bar11=Bm, bar12=Db, bar13=F#m, bar14=Bm, bar15=F#m, bar16=Db\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through (at bar 9) to a new key, and the new key is minor (F# minor).",
+   "elapsed_s": 3.13
+  },
+  {
+   "condition": "a__AUDIO_ONLY_REF__audio",
+   "version": "a",
+   "format": "AUDIO_ONLY_REF",
+   "with_audio": true,
+   "prompt": "Does this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through from a major key to a minor key (specifically, from D major to its relative minor, B minor).",
+   "elapsed_s": 5.85
+  },
+  {
+   "condition": "b__AUDIO_ONLY_REF__audio",
+   "version": "b",
+   "format": "AUDIO_ONLY_REF",
+   "with_audio": true,
+   "prompt": "Does this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a new major key.",
+   "elapsed_s": 4.04
+  },
+  {
+   "condition": "a__d0_verdict__audio",
+   "version": "a",
+   "format": "d0_verdict",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- modulates at bar 9 to a new MAJOR key (G major)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through to a new major key (G major).",
+   "elapsed_s": 2.53
+  },
+  {
+   "condition": "a__d1_target_key__audio",
+   "version": "a",
+   "format": "d1_target_key",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, bars9_16_key: G major\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, this progression modulates to a new major key (G major) partway through.",
+   "elapsed_s": 2.19
+  },
+  {
+   "condition": "a__d2_pivot_chord__audio",
+   "version": "a",
+   "format": "d2_pivot_chord",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: D7\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through from D major to a new major key (G major).",
+   "elapsed_s": 4.64
+  },
+  {
+   "condition": "a__d2r_pivot_chord_rule__audio",
+   "version": "a",
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: D7\n(A dominant seventh chord on X acts as V7 of the key whose tonic lies a perfect fifth below X. Whether that key is major or minor follows its degree in the home key: the keys on degrees IV, V and flat-VII are major; the keys on degrees ii, iii and vi are minor.)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through to a major key (G major).",
+   "elapsed_s": 3.09
+  },
+  {
+   "condition": "a__d3_pivot_pitches__audio",
+   "version": "a",
+   "format": "d3_pivot_pitches",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, bar9_pitches: D,F#,A,C\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates to a new major key partway through.",
+   "elapsed_s": 5.24
+  },
+  {
+   "condition": "a__d_full_report__audio",
+   "version": "a",
+   "format": "d_full_report",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nchord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=D7, bar10=G, bar11=C, bar12=D, bar13=G, bar14=C, bar15=G, bar16=D\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to G major at bar 9 (pivot D7 = V7/IV)",
+   "raw_response": "Yes, the progression modulates partway through to a new major key, shifting from D major to G major starting at bar 9.",
+   "elapsed_s": 3.83
+  },
+  {
+   "condition": "b__d0_verdict__audio",
+   "version": "b",
+   "format": "d0_verdict",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- modulates at bar 9 to a new MINOR key (F# minor)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a new minor key.",
+   "elapsed_s": 2.91
+  },
+  {
+   "condition": "b__d1_target_key__audio",
+   "version": "b",
+   "format": "d1_target_key",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, bars9_16_key: F# minor\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a new key, which is minor (F\u266f minor).",
+   "elapsed_s": 3.6
+  },
+  {
+   "condition": "b__d2_pivot_chord__audio",
+   "version": "b",
+   "format": "d2_pivot_chord",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: C#7\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through from D major to its relative minor key of F# minor (and further through dominant fifths towards E major).",
+   "elapsed_s": 6.3
+  },
+  {
+   "condition": "b__d2r_pivot_chord_rule__audio",
+   "version": "b",
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, pivot_chord_bar9: C#7\n(A dominant seventh chord on X acts as V7 of the key whose tonic lies a perfect fifth below X. Whether that key is major or minor follows its degree in the home key: the keys on degrees IV, V and flat-VII are major; the keys on degrees ii, iii and vi are minor.)\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates to a minor key (F\u266f minor) via the C\u266f7 chord acting as V7.",
+   "elapsed_s": 4.51
+  },
+  {
+   "condition": "b__d3_pivot_pitches__audio",
+   "version": "b",
+   "format": "d3_pivot_pitches",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- home_key: D major, bar9_pitches: C#,E#,G#,B\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through to a minor key (F# minor).",
+   "elapsed_s": 5.38
+  },
+  {
+   "condition": "b__d_full_report__audio",
+   "version": "b",
+   "format": "d_full_report",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nchord_report: bar1=D, bar2=G, bar3=D, bar4=A, bar5=D, bar6=G, bar7=A, bar8=D, bar9=C#7, bar10=F#m, bar11=Bm, bar12=Db, bar13=F#m, bar14=Bm, bar15=F#m, bar16=Db\n\nDoes this progression modulate to a new key partway through, and if so is the new key major or minor? Answer in one sentence.",
+   "ground_truth": "modulates from D major to F# minor at bar 9 (pivot C#7 = V7/iii)",
+   "raw_response": "Yes, the progression modulates partway through from D major to a minor key (F# minor).",
+   "elapsed_s": 2.95
+  }
+ ]
+}

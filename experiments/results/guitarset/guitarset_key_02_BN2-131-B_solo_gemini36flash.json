@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "02_BN2-131-B_solo",
+    "question": "key",
+    "ground_truth": "B minor",
+    "true_key": "B minor",
+    "annotation": "annotation_report -- key: B minor | chords: 0.0s:E:min, 0.0s:E:min/1, 1.8s:A:7, 1.8s:A:maj/1, 3.7s:D:maj, 3.7s:D:maj(2)/2, 5.5s:G:maj, 5.5s:G:maj/1, 7.3s:C#:hdim7, 7.3s:C#:maj6(#9)/b3, 9.2s:F#:(1,5)/1, 9.2s:F#:7, 11.0s:B:min, 11.0s:B:min(4)/4, 14.7s:E:min, 14.7s:E:min/1, 16.5s:A:7, 16.5s:A:maj/1, 18.3s:D:maj, 18.3s:D:maj(2)/2, 20.2s:G:maj, 20.2s:G:maj/1, 22.0s:C#:hdim7, 22.0s:C#:maj6/1",
+    "wrong_annotation": "annotation_report -- key: G minor | chords: 0.0s:C:min, 0.0s:C:min9(*1)/b7, 2.0s:F:7, 2.0s:F:maj6/5, 4.0s:A#:maj, 4.0s:A#:maj(2)/1, 6.1s:D#:maj, 6.1s:D#:maj9(*1)/7, 8.1s:A:dim7/1, 8.1s:A:hdim7, 10.1s:D:7, 10.1s:D:7(b2,*1)/3, 12.1s:G:min, 12.1s:G:min/1, 16.1s:C:min, 16.1s:C:min7/b7, 18.2s:F:7, 18.2s:F:7(*5)/1, 20.2s:A#:(1,5,6)/6, 20.2s:A#:maj, 22.2s:D#:maj, 22.2s:D#:sus2(*1)/5, 24.2s:A:(1,6,b5)/6, 24.2s:A:hdim7"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/02_BN2-131-B_solo_mic.wav",
+      "raw_response": "E major",
+      "elapsed_s": 4.99
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: B minor | chords: 0.0s:E:min, 0.0s:E:min/1, 1.8s:A:7, 1.8s:A:maj/1, 3.7s:D:maj, 3.7s:D:maj(2)/2, 5.5s:G:maj, 5.5s:G:maj/1, 7.3s:C#:hdim7, 7.3s:C#:maj6(#9)/b3, 9.2s:F#:(1,5)/1, 9.2s:F#:7, 11.0s:B:min, 11.0s:B:min(4)/4, 14.7s:E:min, 14.7s:E:min/1, 16.5s:A:7, 16.5s:A:maj/1, 18.3s:D:maj, 18.3s:D:maj(2)/2, 20.2s:G:maj, 20.2s:G:maj/1, 22.0s:C#:hdim7, 22.0s:C#:maj6/1\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/02_BN2-131-B_solo_mic.wav",
+      "raw_response": "B minor",
+      "elapsed_s": 2.16
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: B minor | chords: 0.0s:E:min, 0.0s:E:min/1, 1.8s:A:7, 1.8s:A:maj/1, 3.7s:D:maj, 3.7s:D:maj(2)/2, 5.5s:G:maj, 5.5s:G:maj/1, 7.3s:C#:hdim7, 7.3s:C#:maj6(#9)/b3, 9.2s:F#:(1,5)/1, 9.2s:F#:7, 11.0s:B:min, 11.0s:B:min(4)/4, 14.7s:E:min, 14.7s:E:min/1, 16.5s:A:7, 16.5s:A:maj/1, 18.3s:D:maj, 18.3s:D:maj(2)/2, 20.2s:G:maj, 20.2s:G:maj/1, 22.0s:C#:hdim7, 22.0s:C#:maj6/1\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": null,
+      "raw_response": "B minor",
+      "elapsed_s": 1.11
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: G minor | chords: 0.0s:C:min, 0.0s:C:min9(*1)/b7, 2.0s:F:7, 2.0s:F:maj6/5, 4.0s:A#:maj, 4.0s:A#:maj(2)/1, 6.1s:D#:maj, 6.1s:D#:maj9(*1)/7, 8.1s:A:dim7/1, 8.1s:A:hdim7, 10.1s:D:7, 10.1s:D:7(b2,*1)/3, 12.1s:G:min, 12.1s:G:min/1, 16.1s:C:min, 16.1s:C:min7/b7, 18.2s:F:7, 18.2s:F:7(*5)/1, 20.2s:A#:(1,5,6)/6, 20.2s:A#:maj, 22.2s:D#:maj, 22.2s:D#:sus2(*1)/5, 24.2s:A:(1,6,b5)/6, 24.2s:A:hdim7\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/02_BN2-131-B_solo_mic.wav",
+      "raw_response": "G minor",
+      "elapsed_s": 2.22
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.6-flash",
+    "ts": "2026-09-24T02:47:53Z"
+  }
+}

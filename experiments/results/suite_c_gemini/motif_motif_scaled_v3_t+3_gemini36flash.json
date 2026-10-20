@@ -1,0 +1,27 @@
+{
+  "item": {
+    "item_id": "motif_scaled_v3_t+3",
+    "transpose": 3,
+    "variant": 3,
+    "audio_a": "stimuli/suite_c/motif/motif_scaled_v3_t+3_transposed.wav",
+    "audio_b": "stimuli/suite_c/motif/motif_scaled_v3_t+3_altered.wav",
+    "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",
+    "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+4,-4, not the original +4,+5,-5), even though it starts similarly",
+    "tool_report_a": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 5, -5]",
+    "tool_report_b": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 4, -4]"
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: No audio file was provided for analysis.\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 3.35
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-3.6-flash",
+    "tag": "gemini36flash",
+    "ts": "2026-09-24T02:14:30Z"
+  }
+}

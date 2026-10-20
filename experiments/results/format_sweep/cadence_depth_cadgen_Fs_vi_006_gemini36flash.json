@@ -1,0 +1,115 @@
+{
+ "item": {
+  "item_id": "cadgen_Fs_vi_006",
+  "home_key": "F# major",
+  "tool_report_a": "chord_report: bar5=F#, bar6=Ebm, bar7=Db, bar8=F# | home_key=F# major | bar7=Db | bar8=F# | bar8_function=tonic (I) | bar8_pitches=F#,A#,C#",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=F#, bar6=Ebm, bar7=Db, bar8=Ebm | home_key=F# major | bar7=Db | bar8=Ebm | bar8_function=submediant (vi) | bar8_pitches=Eb,Gb,Bb",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "gemini-3.6-flash",
+ "tag": "gemini36flash",
+ "results": [
+  {
+   "condition": "a__d0_verdict__noaudio",
+   "version": "a",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- cadence: authentic cadence (V-I)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends with an authentic cadence.",
+   "elapsed_s": 1.51
+  },
+  {
+   "condition": "a__d1_target_key__noaudio",
+   "version": "a",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: F# major, bar8_function: tonic (I)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends with an authentic cadence, as it resolves to the tonic (I) chord in F# major at bar 8.",
+   "elapsed_s": 2.37
+  },
+  {
+   "condition": "a__d2_pivot_chord__noaudio",
+   "version": "a",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: F# major, bar7: Db, bar8: F#\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends with an authentic cadence, as it moves from the dominant chord (Db) in bar 7 to the tonic chord (F#) in bar 8.",
+   "elapsed_s": 2.56
+  },
+  {
+   "condition": "a__d3_pivot_pitches__noaudio",
+   "version": "a",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: F# major, bar7: Db, bar8_pitches: F#,A#,C#\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends in an authentic cadence, moving from the dominant Db chord in bar 7 to the tonic F# major triad in bar 8.",
+   "elapsed_s": 3.16
+  },
+  {
+   "condition": "a__d_full_report__noaudio",
+   "version": "a",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nchord_report: bar5=F#, bar6=Ebm, bar7=Db, bar8=F#\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "authentic cadence (V-I)",
+   "raw_response": "This short progression ends with an authentic cadence, as it moves from the dominant chord (Db) in bar 7 to the tonic chord (F#) in bar 8.",
+   "elapsed_s": 2.47
+  },
+  {
+   "condition": "b__d0_verdict__noaudio",
+   "version": "b",
+   "format": "d0_verdict",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- cadence: deceptive cadence (V-vi)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends with a deceptive cadence.",
+   "elapsed_s": 1.72
+  },
+  {
+   "condition": "b__d1_target_key__noaudio",
+   "version": "b",
+   "format": "d1_target_key",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: F# major, bar8_function: submediant (vi)\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends with a deceptive cadence, as it resolves to the submediant (vi) chord instead of the tonic.",
+   "elapsed_s": 2.73
+  },
+  {
+   "condition": "b__d2_pivot_chord__noaudio",
+   "version": "b",
+   "format": "d2_pivot_chord",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: F# major, bar7: Db, bar8: Ebm\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends with a **deceptive cadence**, as the dominant chord in bar 7 ($\\text{D}\\flat$, enharmonic to $\\text{C}\\sharp$/V) resolves to the submediant chord in bar 8 ($\\text{E}\\flat\\text{m}$, enharmonic to $\\text{D}\\sharp\\text{m}$/vi) instead of the tonic in $\\text{F}\\sharp$ major.",
+   "elapsed_s": 3.64
+  },
+  {
+   "condition": "b__d3_pivot_pitches__noaudio",
+   "version": "b",
+   "format": "d3_pivot_pitches",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- home_key: F# major, bar7: Db, bar8_pitches: Eb,Gb,Bb\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends in a **deceptive cadence**, as it resolves from the dominant chord (D\u266d) in bar 7 to the submediant E\u266d minor chord in bar 8 instead of the tonic F# major.",
+   "elapsed_s": 3.68
+  },
+  {
+   "condition": "b__d_full_report__noaudio",
+   "version": "b",
+   "format": "d_full_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nchord_report: bar5=F#, bar6=Ebm, bar7=Db, bar8=Ebm\n\nHow does this short progression end -- is it an authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence type.",
+   "ground_truth": "deceptive cadence (V-vi)",
+   "raw_response": "This short progression ends with a deceptive cadence, as the dominant chord (Db) resolves to the submediant chord (Ebm) instead of the expected tonic (F#).",
+   "elapsed_s": 3.92
+  }
+ ]
+}

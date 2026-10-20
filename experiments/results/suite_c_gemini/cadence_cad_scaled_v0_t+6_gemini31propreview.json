@@ -1,0 +1,54 @@
+{
+  "item": {
+    "item_id": "cad_scaled_v0_t+6",
+    "transpose": 6,
+    "variant": 0,
+    "audio_a": "stimuli/suite_c/cadence/cad_scaled_v0_t+6_authentic.wav",
+    "audio_b": "stimuli/suite_c/cadence/cad_scaled_v0_t+6_deceptive.wav",
+    "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+    "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+    "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=F#",
+    "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=D#m",
+    "bar8_span": [
+      10.75,
+      12.25
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: Cannot be determined because no audio or musical notation was provided for the progression.\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: low",
+      "elapsed_s": 20.46
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v0_t+6_authentic.wav",
+      "raw_response": "claim: Authentic cadence resolving to Eb minor\nevidence_span_seconds: 0:09-0:14\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: A sequence resolving from the dominant chord (V) to the tonic (i) constitutes an authentic cadence.\nconfidence: high",
+      "elapsed_s": 27.32
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v0_t+6_deceptive.wav",
+      "raw_response": "claim: It is an authentic cadence with a Picardy third, resolving to an Eb major chord.\nevidence_span_seconds: 0:09-0:14\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: Picardy Third (an authentic cadence in a minor key resolving to a major tonic chord)\nconfidence: high",
+      "elapsed_s": 16.78
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=F#\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v0_t+6_authentic.wav",
+      "raw_response": "claim: Authentic cadence resolving to F# major\nevidence_span_seconds: 11.250-15.000\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: A V7-I progression creates an authentic cadence.\nconfidence: high",
+      "elapsed_s": 21.72
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=D#m\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v0_t+6_authentic.wav",
+      "raw_response": "claim: deceptive cadence resolving to D#m\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: A deceptive cadence occurs when a dominant chord (V or V7) resolves to a submediant chord (vi) instead of the expected tonic (I). In the key of F# major, the V7 chord is C#7 and the vi chord is D#m.\nconfidence: high",
+      "elapsed_s": 12.63
+    }
+  ]
+}

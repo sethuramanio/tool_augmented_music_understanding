@@ -1,0 +1,2444 @@
+{
+  "motif_scaled_v0_t+0": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+0_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+0_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.64,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.67,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      }
+    ]
+  },
+  "motif_scaled_v0_t+1": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+1",
+      "transpose": 1,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+1_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+1_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 2.02,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      }
+    ]
+  },
+  "motif_scaled_v0_t+2": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+2",
+      "transpose": 2,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+2_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+2_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.67,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      }
+    ]
+  },
+  "motif_scaled_v0_t+3": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t+4": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+4",
+      "transpose": 4,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+4_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+4_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.69,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.69,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t+5": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+5",
+      "transpose": 5,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+5_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+5_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.66,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.68,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t+6": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.71,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.71,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t+7": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+7",
+      "transpose": 7,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+7_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+7_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t+8": {
+    "item": {
+      "item_id": "motif_scaled_v0_t+8",
+      "transpose": 8,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t+8_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t+8_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      }
+    ]
+  },
+  "motif_scaled_v0_t-1": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-1",
+      "transpose": -1,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-1_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-1_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      }
+    ]
+  },
+  "motif_scaled_v0_t-2": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-2",
+      "transpose": -2,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-2_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-2_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.66,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t-3": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.65,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t-4": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-4",
+      "transpose": -4,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-4_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-4_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t-5": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-5",
+      "transpose": -5,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-5_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-5_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.85,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t-6": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-6",
+      "transpose": -6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.69,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.64,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t-7": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-7",
+      "transpose": -7,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-7_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-7_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.69,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.41
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v0_t-8": {
+    "item": {
+      "item_id": "motif_scaled_v0_t-8",
+      "transpose": -8,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v0_t-8_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v0_t-8_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.41
+      }
+    ]
+  },
+  "motif_scaled_v1_t+0": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+0_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+0_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      }
+    ]
+  },
+  "motif_scaled_v1_t+1": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+1",
+      "transpose": 1,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+1_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+1_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.7,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      }
+    ]
+  },
+  "motif_scaled_v1_t+2": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+2",
+      "transpose": 2,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+2_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+2_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t+3": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.82,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      }
+    ]
+  },
+  "motif_scaled_v1_t+4": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+4",
+      "transpose": 4,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+4_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+4_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.41
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      }
+    ]
+  },
+  "motif_scaled_v1_t+5": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+5",
+      "transpose": 5,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+5_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+5_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t+6": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.7,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.62,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t+7": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+7",
+      "transpose": 7,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+7_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+7_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +5,+4,-5\nphrase2_intervals: +5,+4,-5",
+        "elicited_accuracy": {
+          "stated_phrase1": "+5,+4,-5",
+          "stated_phrase2": "+5,+4,-5"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +5,+4,-5\nphrase2_intervals: +5,+4,-5",
+        "elicited_accuracy": {
+          "stated_phrase1": "+5,+4,-5",
+          "stated_phrase2": "+5,+4,-5"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t+8": {
+    "item": {
+      "item_id": "motif_scaled_v1_t+8",
+      "transpose": 8,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+8_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+8_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-1": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-1",
+      "transpose": -1,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-1_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-1_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.78,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-2": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-2",
+      "transpose": -2,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-2_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-2_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +2,+2,+2\nphrase2_intervals: +2,+2,+2",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,+2",
+          "stated_phrase2": "+2,+2,+2"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-3": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-4": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-4",
+      "transpose": -4,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-4_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-4_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.68,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      }
+    ]
+  },
+  "motif_scaled_v1_t-5": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-5",
+      "transpose": -5,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-5_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-5_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +5,+4,-4\nphrase2_intervals: +5,+4,-4",
+        "elicited_accuracy": {
+          "stated_phrase1": "+5,+4,-4",
+          "stated_phrase2": "+5,+4,-4"
+        },
+        "elicit_elapsed_s": 0.66,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-6": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-6",
+      "transpose": -6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.65,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-7": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-7",
+      "transpose": -7,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-7_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-7_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.89,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.44
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.43
+      }
+    ]
+  },
+  "motif_scaled_v1_t-8": {
+    "item": {
+      "item_id": "motif_scaled_v1_t-8",
+      "transpose": -8,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t-8_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t-8_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+      "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      }
+    ]
+  },
+  "motif_scaled_v2_t+0": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+0_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+0_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.42
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.69,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      }
+    ]
+  },
+  "motif_scaled_v2_t+1": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+1",
+      "transpose": 1,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+1_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+1_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.71,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2",
+          "stated_phrase2": null
+        },
+        "elicit_elapsed_s": 25.24,
+        "reasoned_raw": "claim: different musical idea\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "motif_scaled_v2_t+2": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+2",
+      "transpose": 2,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+2_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+2_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.5
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +2,+2,+2,+2\nphrase2_intervals: +2,+2,+2,+2",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,+2,+2",
+          "stated_phrase2": "+2,+2,+2,+2"
+        },
+        "elicit_elapsed_s": 0.89,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      }
+    ]
+  },
+  "motif_scaled_v2_t+3": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.71,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      }
+    ]
+  },
+  "motif_scaled_v2_t+4": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+4",
+      "transpose": 4,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+4_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+4_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      }
+    ]
+  },
+  "motif_scaled_v2_t+5": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+5",
+      "transpose": 5,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+5_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+5_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.65,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.48
+      }
+    ]
+  },
+  "motif_scaled_v2_t+6": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      }
+    ]
+  },
+  "motif_scaled_v2_t+7": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+7",
+      "transpose": 7,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+7_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+7_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.77,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.69,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      }
+    ]
+  },
+  "motif_scaled_v2_t+8": {
+    "item": {
+      "item_id": "motif_scaled_v2_t+8",
+      "transpose": 8,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t+8_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t+8_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2",
+          "stated_phrase2": null
+        },
+        "elicit_elapsed_s": 24.75,
+        "reasoned_raw": "claim: different musical idea\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.57
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2,+2",
+          "stated_phrase2": null
+        },
+        "elicit_elapsed_s": 25.04,
+        "reasoned_raw": "claim: different musical idea\ntheory_rule_or_source_id: n/a\nconfidence: low",
+        "reason_elapsed_s": 0.57
+      }
+    ]
+  },
+  "motif_scaled_v2_t-1": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-1",
+      "transpose": -1,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-1_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-1_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.79,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      }
+    ]
+  },
+  "motif_scaled_v2_t-2": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-2",
+      "transpose": -2,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-2_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-2_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.81,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.75,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      }
+    ]
+  },
+  "motif_scaled_v2_t-3": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-3",
+      "transpose": -3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.82,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      }
+    ]
+  },
+  "motif_scaled_v2_t-4": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-4",
+      "transpose": -4,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-4_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-4_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.84,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      }
+    ]
+  },
+  "motif_scaled_v2_t-5": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-5",
+      "transpose": -5,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-5_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-5_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      }
+    ]
+  },
+  "motif_scaled_v2_t-6": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-6",
+      "transpose": -6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.83,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.86,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.48
+      }
+    ]
+  },
+  "motif_scaled_v2_t-7": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-7",
+      "transpose": -7,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-7_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-7_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.76,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.94,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.47
+      }
+    ]
+  },
+  "motif_scaled_v2_t-8": {
+    "item": {
+      "item_id": "motif_scaled_v2_t-8",
+      "transpose": -8,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v2_t-8_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v2_t-8_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +5,+2,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +5,+1,-4, not the original +5,+2,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 2, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [5, 2, -5] | phrase2_intervals_semitones: [5, 1, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.8,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.46
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.64,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.45
+      }
+    ]
+  },
+  "motif_scaled_v3_t+0": {
+    "item": {
+      "item_id": "motif_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v3_t+0_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v3_t+0_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+4,-4, not the original +4,+5,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 5, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 4, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +2,+2,-4\nphrase2_intervals: +2,+2,-4",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,-4",
+          "stated_phrase2": "+2,+2,-4"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +2,+2,+2\nphrase2_intervals: +2,+2,+2",
+        "elicited_accuracy": {
+          "stated_phrase1": "+2,+2,+2",
+          "stated_phrase2": "+2,+2,+2"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v3_t+3": {
+    "item": {
+      "item_id": "motif_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v3_t+3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v3_t+3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+4,-4, not the original +4,+5,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 5, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 4, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "motif_scaled_v3_t+6": {
+    "item": {
+      "item_id": "motif_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v3_t+6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v3_t+6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+4,-4, not the original +4,+5,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 5, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 4, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v3_t-3": {
+    "item": {
+      "item_id": "motif_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v3_t-3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v3_t-3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+4,-4, not the original +4,+5,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 5, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 4, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v3_t-6": {
+    "item": {
+      "item_id": "motif_scaled_v3_t-6",
+      "transpose": -6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v3_t-6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v3_t-6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+5,-5 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+4,-4, not the original +4,+5,-5), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 5, -5]",
+      "tool_report_b": "phrase1_intervals_semitones: [4, 5, -5] | phrase2_intervals_semitones: [4, 4, -4]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "motif_scaled_v4_t+0": {
+    "item": {
+      "item_id": "motif_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v4_t+0_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]",
+      "tool_report_b": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v4_t+3": {
+    "item": {
+      "item_id": "motif_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v4_t+3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v4_t+3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]",
+      "tool_report_b": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v4_t+6": {
+    "item": {
+      "item_id": "motif_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v4_t+6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v4_t+6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]",
+      "tool_report_b": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v4_t-3": {
+    "item": {
+      "item_id": "motif_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v4_t-3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v4_t-3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]",
+      "tool_report_b": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "motif_scaled_v4_t-6": {
+    "item": {
+      "item_id": "motif_scaled_v4_t-6",
+      "transpose": -6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v4_t-6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v4_t-6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]",
+      "tool_report_b": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v5_t+0": {
+    "item": {
+      "item_id": "motif_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v5_t+0_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v5_t+0_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +2,+5,-2 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +2,+4,-1, not the original +2,+5,-2), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 5, -2]",
+      "tool_report_b": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 4, -1]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "motif_scaled_v5_t+3": {
+    "item": {
+      "item_id": "motif_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v5_t+3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v5_t+3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +2,+5,-2 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +2,+4,-1, not the original +2,+5,-2), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 5, -2]",
+      "tool_report_b": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 4, -1]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.74,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v5_t+6": {
+    "item": {
+      "item_id": "motif_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v5_t+6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v5_t+6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +2,+5,-2 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +2,+4,-1, not the original +2,+5,-2), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 5, -2]",
+      "tool_report_b": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 4, -1]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.72,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.52
+      }
+    ]
+  },
+  "motif_scaled_v5_t-3": {
+    "item": {
+      "item_id": "motif_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v5_t-3_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v5_t-3_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +2,+5,-2 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +2,+4,-1, not the original +2,+5,-2), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 5, -2]",
+      "tool_report_b": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 4, -1]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  },
+  "motif_scaled_v5_t-6": {
+    "item": {
+      "item_id": "motif_scaled_v5_t-6",
+      "transpose": -6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/motif/motif_scaled_v5_t-6_transposed.wav",
+      "audio_b": "stimuli/suite_c/motif/motif_scaled_v5_t-6_altered.wav",
+      "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +2,+5,-2 semitones, just starting on a different note)",
+      "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +2,+4,-1, not the original +2,+5,-2), even though it starts similarly",
+      "tool_report_a": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 5, -2]",
+      "tool_report_b": "phrase1_intervals_semitones: [2, 5, -2] | phrase2_intervals_semitones: [2, 4, -1]"
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      },
+      {
+        "version": "b",
+        "elicited_raw": "phrase1_intervals: +4,+3,-3\nphrase2_intervals: +4,+3,-3",
+        "elicited_accuracy": {
+          "stated_phrase1": "+4,+3,-3",
+          "stated_phrase2": "+4,+3,-3"
+        },
+        "elicit_elapsed_s": 0.73,
+        "reasoned_raw": "claim: The same motif\ntheory_rule_or_source_id: n/a\nconfidence: high",
+        "reason_elapsed_s": 0.51
+      }
+    ]
+  }
+}

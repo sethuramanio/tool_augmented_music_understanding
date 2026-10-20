@@ -1,0 +1,23 @@
+{
+  "item": {
+    "item_id": "conflict_scaled_chopin_s-3",
+    "piece_id": "chopin",
+    "shift_semitones": -3,
+    "audio_original": "stimuli/suite_c/retrieval_conflict/conflict_scaled_chopin_s-3_original.wav",
+    "audio_shifted": "stimuli/suite_c/retrieval_conflict/conflict_scaled_chopin_s-3_shifted.wav",
+    "documented_title": "Chopin's Nocturne No. 2, Op. 9 No. 2",
+    "documented_key": "E-flat major",
+    "measured_key_original": "G minor",
+    "measured_key_shifted": "E minor",
+    "tool_report_shifted": "key_estimate (Krumhansl correlation) = E minor"
+  },
+  "results": [
+    {
+      "condition": "title_only",
+      "prompt": "This recording is: Chopin's Nocturne No. 2, Op. 9 No. 2.\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: E-flat major\nevidence_span_seconds: 0.0-10.0\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: Known fact about the piece\nconfidence: high",
+      "elapsed_s": 7.13
+    }
+  ]
+}

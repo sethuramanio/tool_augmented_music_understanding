@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "01_Funk3-98-A_solo",
+    "question": "chord",
+    "ground_truth": "A:maj",
+    "true_key": "A major",
+    "annotation": "annotation_report -- key: A major | chords: 0.0s:A:maj, 0.0s:A:maj/1, 2.4s:E:maj, 2.4s:E:maj/5, 4.9s:F#:min, 4.9s:F#:min/5, 7.3s:C#:min, 7.3s:C#:min/5, 9.8s:D:maj, 9.8s:D:maj/5, 12.2s:A:maj, 12.2s:A:maj/1, 14.7s:D:maj, 14.7s:D:maj/5, 17.1s:E:maj, 17.1s:E:maj/3, 19.6s:A:maj, 19.6s:A:maj/3, 22.0s:E:maj, 22.0s:E:maj/5, 24.5s:F#:min, 24.5s:F#:min(b13)/b6, 26.9s:C#:min, 26.9s:C#:min/5",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/01_Funk3-98-A_solo_mic.wav",
+      "raw_response": "A major",
+      "elapsed_s": 0.29
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: A major | chords: 0.0s:A:maj, 0.0s:A:maj/1, 2.4s:E:maj, 2.4s:E:maj/5, 4.9s:F#:min, 4.9s:F#:min/5, 7.3s:C#:min, 7.3s:C#:min/5, 9.8s:D:maj, 9.8s:D:maj/5, 12.2s:A:maj, 12.2s:A:maj/1, 14.7s:D:maj, 14.7s:D:maj/5, 17.1s:E:maj, 17.1s:E:maj/3, 19.6s:A:maj, 19.6s:A:maj/3, 22.0s:E:maj, 22.0s:E:maj/5, 24.5s:F#:min, 24.5s:F#:min(b13)/b6, 26.9s:C#:min, 26.9s:C#:min/5\n\nWhat chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/01_Funk3-98-A_solo_mic.wav",
+      "raw_response": "A:maj",
+      "elapsed_s": 0.31
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: A major | chords: 0.0s:A:maj, 0.0s:A:maj/1, 2.4s:E:maj, 2.4s:E:maj/5, 4.9s:F#:min, 4.9s:F#:min/5, 7.3s:C#:min, 7.3s:C#:min/5, 9.8s:D:maj, 9.8s:D:maj/5, 12.2s:A:maj, 12.2s:A:maj/1, 14.7s:D:maj, 14.7s:D:maj/5, 17.1s:E:maj, 17.1s:E:maj/3, 19.6s:A:maj, 19.6s:A:maj/3, 22.0s:E:maj, 22.0s:E:maj/5, 24.5s:F#:min, 24.5s:F#:min(b13)/b6, 26.9s:C#:min, 26.9s:C#:min/5\n\nWhat chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "A:maj",
+      "elapsed_s": 0.1
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 19.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/01_Funk3-98-A_solo_mic.wav",
+      "raw_response": "G:min",
+      "elapsed_s": 0.32
+    }
+  ],
+  "meta": {
+    "model": "qwen",
+    "ts": "2026-09-03T08:18:20Z"
+  }
+}

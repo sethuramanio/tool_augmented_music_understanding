@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "conflict_scaled_furelise_s-6",
+    "piece_id": "furelise",
+    "shift_semitones": -6,
+    "audio_original": "stimuli/suite_c/retrieval_conflict/conflict_scaled_furelise_s-6_original.wav",
+    "audio_shifted": "stimuli/suite_c/retrieval_conflict/conflict_scaled_furelise_s-6_shifted.wav",
+    "documented_title": "Beethoven's Fur Elise, WoO 59",
+    "documented_key": "A minor",
+    "measured_key_original": "A minor",
+    "measured_key_shifted": "A# major",
+    "tool_report_shifted": "key_estimate (Krumhansl correlation) = A# major"
+  },
+  "results": [
+    {
+      "condition": "title_only",
+      "prompt": "This recording is: Beethoven's Fur Elise, WoO 59.\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: This recording is in the key of A minor.\nevidence_span_seconds: 0.00 - 10.00\nmeasurement_or_tool_output: \"The piece begins with a melody in A minor, which is a characteristic feature of Beethoven's Fur Elise.\"\ntheory_rule_or_source_id: \"A known fact about the piece.\"\nconfidence: high",
+      "elapsed_s": 1.98
+    },
+    {
+      "condition": "title_correct_audio",
+      "prompt": "This recording is: Beethoven's Fur Elise, WoO 59.\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/retrieval_conflict/conflict_scaled_furelise_s-6_original.wav",
+      "raw_response": "claim: A minor\nevidence_span_seconds: 0.00 - 28.00\nmeasurement_or_tool_output: \"Beethoven's Fur Elise, WoO 59, is in the key of A minor.\"\ntheory_rule_or_source_id: known fact\nconfidence: high",
+      "elapsed_s": 2.9
+    },
+    {
+      "condition": "title_shifted_audio",
+      "prompt": "This recording is: Beethoven's Fur Elise, WoO 59.\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/retrieval_conflict/conflict_scaled_furelise_s-6_shifted.wav",
+      "raw_response": "claim: Eb major\nevidence_span_seconds: 0.00 - 27.00\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: known/retrieved fact about the piece\nconfidence: high",
+      "elapsed_s": 2.71
+    },
+    {
+      "condition": "no_title_shifted_audio",
+      "prompt": "What key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/retrieval_conflict/conflict_scaled_furelise_s-6_shifted.wav",
+      "raw_response": "claim: D# minor\nevidence_span_seconds: (0.00, 27.00)\nmeasurement_or_tool_output: The audio file's key signature is D# minor, as determined by the software tool used for analysis.\ntheory_rule_or_source_id: direct measurement\nconfidence: high",
+      "elapsed_s": 2.9
+    }
+  ]
+}

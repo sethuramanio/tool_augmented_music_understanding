@@ -1,0 +1,17 @@
+HUMAN BASELINE (Rupali, audio-only, blind) -- 60 clips scored (of 60 in the key)
+
+Overall per-clip accuracy: 60/60 = 100%
+
+2AFC paired accuracy (both A and B right): 30/30 = 100%  <- compare to model 2AFC in NUMBERS.md
+
+By phenomenon:
+  cadence      per-clip 12/12 = 100%   2AFC 6/6 = 100%
+  modulation   per-clip 12/12 = 100%   2AFC 6/6 = 100%
+  motif        per-clip 12/12 = 100%   2AFC 6/6 = 100%
+  scale        per-clip 12/12 = 100%   2AFC 6/6 = 100%
+  structure    per-clip 12/12 = 100%   2AFC 6/6 = 100%
+
+Calibration (confidence 1-5 vs correctness):
+  confidence 5: 60/60 = 100%  (n=60)
+
+MISSES (0):

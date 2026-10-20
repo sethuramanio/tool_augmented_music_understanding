@@ -1,0 +1,97 @@
+{
+  "item": {
+    "item_id": "motif_scaled_v4_t+0",
+    "transpose": 0,
+    "variant": 4,
+    "audio_a": "stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+    "audio_b": "stimuli/suite_c/motif/motif_scaled_v4_t+0_altered.wav",
+    "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +7,-3,+3 semitones, just starting on a different note)",
+    "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +7,-2,+2, not the original +7,-3,+3), even though it starts similarly",
+    "tool_report_a": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]",
+    "tool_report_b": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]"
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: something about it is actually different\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: A melodic transposition requires all intervals between consecutive notes to remain identical in quality (major, minor, perfect, augmented, diminished) and size. The first phrase contained two consecutive major seconds upwards, while the second phrase contained a major second followed by a minor second upwards.\nconfidence: high",
+      "elapsed_s": 6.09
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "raw_response": "claim: same melodic idea, just shifted higher or lower (transposed)\nevidence_span_seconds: 0:00-0:05\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 6.85
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_altered.wav",
+      "raw_response": "claim: actually different\nevidence_span_seconds: 0:00-0:05\nmeasurement_or_tool_output: Phrase 1: C5, G5, F5, E5. Intervals: P5 up, M2 down, M2 down. Phrase 2: D5, A5, G5, F#5. Intervals: P5 up, M2 down, m2 down.\ntheory_rule_or_source_id: For a melodic idea to be a pure transposition, all interval qualities and directions must be preserved.\nconfidence: high",
+      "elapsed_s": 10.65
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "raw_response": "claim: The second phrase is the same melodic idea as the first, just shifted higher or lower (transposed).\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]\ntheory_rule_or_source_id: A melodic idea is considered the same when its sequence of intervals (melodic contour and step sizes) is preserved, regardless of the starting pitch. If the starting pitch differs, it is transposed.\nconfidence: high",
+      "elapsed_s": 5.33
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "raw_response": "claim: The second phrase is a different melodic idea from the first.\nevidence_span_seconds: 00:00-00:06\nmeasurement_or_tool_output: phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]\ntheory_rule_or_source_id: For a melody to be a transposition of another, the sequence of intervals (in semitones) between consecutive notes must be identical. In this case, the interval sequences differ.\nconfidence: high",
+      "elapsed_s": 6.2
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "You hear two short phrases. Is the second phrase the EXACT same sequence of pitch intervals as the first (just started on a different note), or is at least one interval different? Answer 'same intervals' or 'different intervals'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "raw_response": "same intervals",
+      "elapsed_s": 4.63
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]\n\nThe tool report above lists an interval sequence for phrase 1 and for phrase 2. Are the two sequences identical or not? Answer 'identical' or 'not identical'.",
+      "audio": null,
+      "raw_response": "identical",
+      "elapsed_s": 2.2
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "You hear two short phrases. Is the second phrase the EXACT same sequence of pitch intervals as the first (just started on a different note), or is at least one interval different? Answer 'same intervals' or 'different intervals'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_altered.wav",
+      "raw_response": "same intervals",
+      "elapsed_s": 6.2
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]\n\nThe tool report above lists an interval sequence for phrase 1 and for phrase 2. Are the two sequences identical or not? Answer 'identical' or 'not identical'.",
+      "audio": null,
+      "raw_response": "not identical",
+      "elapsed_s": 1.65
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "raw_response": "claim: The second phrase is the same melodic idea as the first, just shifted higher (transposed).\nevidence_span_seconds: 0:00-0:02, 0:03-0:05\nmeasurement_or_tool_output: phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -3, 3]\ntheory_rule_or_source_id: n/a\nconfidence: high\n\n(1) I read the interval sequence `[7, -3, 3]` for the first phrase and `[7, -3, 3]` for the second phrase from the tool report.\n(2) I heard the first phrase beginning on C4 (0:00) and the second phrase beginning on F4 (0:03). Both phrases had the same melodic contour: an upward jump, a smaller downward step, and then a smaller upward step.\n(3) The interval sequences provided by the tool for both phrases are identical: `[7, -3, 3]`. This indicates that the exact melodic steps and directions are preserved between the two phrases. Although the starting pitches are different (C4 for the first phrase and F4 for the second phrase), the internal relationships between the notes are maintained. This combination of identical interval sequences and different starting pitches means the second phrase is a transposition of the first. My listening confirmed the identical contour and different starting pitches, agreeing with the tool output.",
+      "elapsed_s": 9.78
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v4_t+0_transposed.wav",
+      "raw_response": "claim: The second phrase is actually different.\nevidence_span_seconds: 00:00-00:05\nmeasurement_or_tool_output: phrase1_intervals_semitones: [7, -3, 3] | phrase2_intervals_semitones: [7, -2, 2]\ntheory_rule_or_source_id: For a melody to be a transposition of another, the exact sequence of intervals between consecutive notes must be maintained.\nconfidence: high\n\n(1) I read the following values from the tool report: `phrase1_intervals_semitones: [7, -3, 3]` and `phrase2_intervals_semitones: [7, -2, 2]`.\n(2) The provided tool output represents the measured melodic intervals from the audio.\n(3) I compared the sequence of semitone intervals for both phrases. For phrase 1, the sequence is [7 semitones up, 3 semitones down, 3 semitones up]. For phrase 2, the sequence is [7 semitones up, 2 semitones down, 2 semitones up]. Although the first interval (7 semitones) is the same in both phrases, the subsequent intervals are different (-3 vs -2, and 3 vs 2). Since the sequence of intervals is not identical, the second phrase is not a transposition of the first; something about it is different. They disagree.",
+      "elapsed_s": 8.04
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-2.5-flash",
+    "tag": "gemini25flash",
+    "ts": "2026-09-09T17:14:49Z"
+  }
+}

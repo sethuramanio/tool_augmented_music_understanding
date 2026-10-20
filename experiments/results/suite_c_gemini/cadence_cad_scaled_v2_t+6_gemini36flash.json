@@ -1,0 +1,31 @@
+{
+  "item": {
+    "item_id": "cad_scaled_v2_t+6",
+    "transpose": 6,
+    "variant": 2,
+    "audio_a": "stimuli/suite_c/cadence/cad_scaled_v2_t+6_authentic.wav",
+    "audio_b": "stimuli/suite_c/cadence/cad_scaled_v2_t+6_deceptive.wav",
+    "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+    "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+    "tool_report_a": "chord_report: bar1=F#, bar2=C#7, bar3=B, bar4=F#, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+    "tool_report_b": "chord_report: bar1=F#, bar2=C#7, bar3=B, bar4=F#, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+    "bar8_span": [
+      10.75,
+      12.25
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: The progression and resolution cannot be determined because no audio file, musical score, or chord sequence was provided.\nevidence_span_seconds: n/a\nmeasurement_or_",
+      "elapsed_s": 5.46
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-3.6-flash",
+    "tag": "gemini36flash",
+    "ts": "2026-09-24T02:13:33Z"
+  }
+}

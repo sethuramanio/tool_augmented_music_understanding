@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "strgen_F_d9_maj_044",
+  "home_key": "F major",
+  "tool_report_a": "structure_report: section1_vs_section2=0.56, section1_vs_section3=0.95, section2_vs_section3=0.6 | home_key=F major | s13_label=identical material | s13=0.95 | section1_pitches=F,A,C | section3_pitches=F,A,C",
+  "ground_truth_a": "ABA / ternary -- the third section returns to the opening material",
+  "tool_report_b": "structure_report: section1_vs_section2=0.48, section1_vs_section3=0.1, section2_vs_section3=0.72 | home_key=F major | s13_label=unrelated material | s13=0.1 | section1_pitches=F,A,C | section3_pitches=D,F#,A",
+  "ground_truth_b": "through-composed -- the third section is new material"
+ },
+ "phenom": "structure_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

@@ -1,0 +1,16 @@
+{
+ "item": {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "home_key": "F# major",
+  "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=Db, bar5=F#, bar6=B, bar7=Db, bar8=F#, bar9=B7, bar10=E, bar11=A, bar12=B, bar13=E, bar14=A, bar15=E, bar16=B | target_key=E major | pivot_bar9=B7 | pivot_pitches=B,D#,F#,A | home_key=F# major | relationship=bVII",
+  "ground_truth_a": "modulates from F# major to E major at bar 9 (pivot B7 = V7/bVII)",
+  "audio_a": "stimuli/suite_gen/modgen_Fs_bVII_vi_058_a.wav",
+  "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=Db, bar5=F#, bar6=B, bar7=Db, bar8=F#, bar9=Bb7, bar10=Ebm, bar11=G#m, bar12=Bb, bar13=Ebm, bar14=G#m, bar15=Ebm, bar16=Bb | target_key=Eb minor | pivot_bar9=Bb7 | pivot_pitches=Bb,D,F,Ab | home_key=F# major | relationship=vi",
+  "ground_truth_b": "modulates from F# major to Eb minor at bar 9 (pivot Bb7 = V7/vi)",
+  "audio_b": "stimuli/suite_gen/modgen_Fs_bVII_vi_058_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

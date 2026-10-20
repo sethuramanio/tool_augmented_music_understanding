@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+.env
+*.log
+.DS_Store
+.ipynb_checkpoints/
+
+# Rendered stimuli: 264 wav files, ~544 MB. Regenerate with
+# experiments/scripts/generate_suite_c_*.py (see README).
+experiments/stimuli/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls

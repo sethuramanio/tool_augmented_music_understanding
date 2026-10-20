@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "03_SS1-100-C#_comp",
+    "question": "key",
+    "ground_truth": "C# major",
+    "true_key": "C# major",
+    "annotation": "annotation_report -- key: C# major | chords: 0.0s:C#:maj, 0.0s:C#:maj/1, 9.6s:F#:maj, 9.6s:F#:maj/1, 14.4s:C#:maj, 14.4s:C#:maj6/1, 19.2s:G#:maj, 19.2s:G#:maj/1, 21.6s:F#:maj, 21.6s:F#:maj/1, 24.0s:C#:maj, 24.0s:C#:maj6(#9)/b3",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/03_SS1-100-C#_comp_mic.wav",
+      "raw_response": "E major",
+      "elapsed_s": 2.82
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: C# major | chords: 0.0s:C#:maj, 0.0s:C#:maj/1, 9.6s:F#:maj, 9.6s:F#:maj/1, 14.4s:C#:maj, 14.4s:C#:maj6/1, 19.2s:G#:maj, 19.2s:G#:maj/1, 21.6s:F#:maj, 21.6s:F#:maj/1, 24.0s:C#:maj, 24.0s:C#:maj6(#9)/b3\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/03_SS1-100-C#_comp_mic.wav",
+      "raw_response": "C# major",
+      "elapsed_s": 2.48
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: C# major | chords: 0.0s:C#:maj, 0.0s:C#:maj/1, 9.6s:F#:maj, 9.6s:F#:maj/1, 14.4s:C#:maj, 14.4s:C#:maj6/1, 19.2s:G#:maj, 19.2s:G#:maj/1, 21.6s:F#:maj, 21.6s:F#:maj/1, 24.0s:C#:maj, 24.0s:C#:maj6(#9)/b3\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": null,
+      "raw_response": "C# major",
+      "elapsed_s": 1.5
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/03_SS1-100-C#_comp_mic.wav",
+      "raw_response": "Eb major",
+      "elapsed_s": 2.47
+    }
+  ],
+  "meta": {
+    "model": "gemini-3.6-flash",
+    "ts": "2026-09-24T02:42:05Z"
+  }
+}

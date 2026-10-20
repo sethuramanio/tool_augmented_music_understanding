@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "cadgen_Ab_vi_056",
+  "home_key": "Ab major",
+  "tool_report_a": "chord_report: bar5=Ab, bar6=Fm, bar7=Eb, bar8=Ab | home_key=Ab major | bar7=Eb | bar8=Ab | bar8_function=tonic (I) | bar8_pitches=Ab,C,Eb",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=Ab, bar6=Fm, bar7=Eb, bar8=Fm | home_key=Ab major | bar7=Eb | bar8=Fm | bar8_function=submediant (vi) | bar8_pitches=F,Ab,C",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

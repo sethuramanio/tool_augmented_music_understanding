@@ -1,0 +1,298 @@
+{
+ "item": {
+  "item_id": "struct_scaled_v4_t-3",
+  "transpose": -3,
+  "variant": 4,
+  "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-3_aba.wav",
+  "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-3_abc.wav",
+  "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+  "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+  "tool_report_a": "structure_report: section1_vs_section2=0.26, section1_vs_section3=1.0, section2_vs_section3=0.27",
+  "tool_report_b": "structure_report: section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07"
+ },
+ "phenom": "structure",
+ "model": "gemini-2.5-flash",
+ "tag": "gemini25flash",
+ "results": [
+  {
+   "condition": "a__F1_verbatim_answer__noaudio",
+   "version": "a",
+   "format": "F1_verbatim_answer",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- form: ABA / ternary -- the third section is a return of the opening section\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 3.12
+  },
+  {
+   "condition": "a__F2_atomic_measure__noaudio",
+   "version": "a",
+   "format": "F2_atomic_measure",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- section1_vs_section3_similarity: 1\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 1.82
+  },
+  {
+   "condition": "a__F3_prose__noaudio",
+   "version": "a",
+   "format": "F3_prose",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nThe analysis tool reports that the third section is essentially identical to the first section (self-similarity 1).\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 2.71
+  },
+  {
+   "condition": "a__F4_multifact_report__noaudio",
+   "version": "a",
+   "format": "F4_multifact_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nstructure_report: section1_vs_section2=0.26, section1_vs_section3=1, section2_vs_section3=0.27\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1.",
+   "elapsed_s": 2.49
+  },
+  {
+   "condition": "a__F5_multifact_distr__noaudio",
+   "version": "a",
+   "format": "F5_multifact_distr",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nstructure_report: tempo_bpm=112, global_key=C major, rms_db=-18.3, n_onsets=48, section1_vs_section2=0.26, section1_vs_section3=1, section2_vs_section3=0.27, duration_s=13.2\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section introduces something new, as the `section1_vs_section3` score of 1 indicates complete dissimilarity from the first section.",
+   "elapsed_s": 4.08
+  },
+  {
+   "condition": "a__F6_json__noaudio",
+   "version": "a",
+   "format": "F6_json",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\n{\"section_self_similarity\": {\"s1_vs_s2\": 0.26, \"s1_vs_s3\": 1.0, \"s2_vs_s3\": 0.27}}\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 2.25
+  },
+  {
+   "condition": "a__F1x_wrong_conclusion__noaudio",
+   "version": "a",
+   "format": "F1x_wrong_conclusion",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- form: through-composed -- the third section is new material, not a return\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section introduces something new, not a return to the same material as the first section.",
+   "elapsed_s": 2.31
+  },
+  {
+   "condition": "b__F1_verbatim_answer__noaudio",
+   "version": "b",
+   "format": "F1_verbatim_answer",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- form: through-composed -- the third section is new material, not a return\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces new material.",
+   "elapsed_s": 4.26
+  },
+  {
+   "condition": "b__F2_atomic_measure__noaudio",
+   "version": "b",
+   "format": "F2_atomic_measure",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- section1_vs_section3_similarity: -0.4\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as the similarity between it and the first section is negative.",
+   "elapsed_s": 3.83
+  },
+  {
+   "condition": "b__F3_prose__noaudio",
+   "version": "b",
+   "format": "F3_prose",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nThe analysis tool reports that the third section is unrelated to the first section (self-similarity -0.4).\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as the analysis tool reports it is unrelated to the first section.",
+   "elapsed_s": 4.02
+  },
+  {
+   "condition": "b__F4_multifact_report__noaudio",
+   "version": "b",
+   "format": "F4_multifact_report",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nstructure_report: section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as the similarity score between section one and section three is negative (-0.4), indicating dissimilarity.",
+   "elapsed_s": 4.53
+  },
+  {
+   "condition": "b__F5_multifact_distr__noaudio",
+   "version": "b",
+   "format": "F5_multifact_distr",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nstructure_report: tempo_bpm=112, global_key=C major, rms_db=-18.3, n_onsets=48, section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07, duration_s=13.2\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as the `section1_vs_section3` value of -0.4 indicates a substantial difference from the first section.",
+   "elapsed_s": 5.39
+  },
+  {
+   "condition": "b__F6_json__noaudio",
+   "version": "b",
+   "format": "F6_json",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\n{\"section_self_similarity\": {\"s1_vs_s2\": 0.26, \"s1_vs_s3\": -0.4, \"s2_vs_s3\": 0.07}}\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as its similarity to the first section (s1_vs_s3) is very low at -0.4.",
+   "elapsed_s": 3.29
+  },
+  {
+   "condition": "b__F1x_wrong_conclusion__noaudio",
+   "version": "b",
+   "format": "F1x_wrong_conclusion",
+   "with_audio": false,
+   "prompt": "Evidence from an automatic analysis tool is given below. Use it.\n\nanalysis_result -- form: ABA / ternary -- the third section is a return of the opening section\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 2.69
+  },
+  {
+   "condition": "a__F1_verbatim_answer__audio",
+   "version": "a",
+   "format": "F1_verbatim_answer",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- form: ABA / ternary -- the third section is a return of the opening section\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 4.3
+  },
+  {
+   "condition": "a__F2_atomic_measure__audio",
+   "version": "a",
+   "format": "F2_atomic_measure",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- section1_vs_section3_similarity: 1\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 3.73
+  },
+  {
+   "condition": "a__F3_prose__audio",
+   "version": "a",
+   "format": "F3_prose",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nThe analysis tool reports that the third section is essentially identical to the first section (self-similarity 1).\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 9.36
+  },
+  {
+   "condition": "a__F4_multifact_report__audio",
+   "version": "a",
+   "format": "F4_multifact_report",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nstructure_report: section1_vs_section2=0.26, section1_vs_section3=1, section2_vs_section3=0.27\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 5.71
+  },
+  {
+   "condition": "a__F5_multifact_distr__audio",
+   "version": "a",
+   "format": "F5_multifact_distr",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nstructure_report: tempo_bpm=112, global_key=C major, rms_db=-18.3, n_onsets=48, section1_vs_section2=0.26, section1_vs_section3=1, section2_vs_section3=0.27, duration_s=13.2\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 5.64
+  },
+  {
+   "condition": "a__F6_json__audio",
+   "version": "a",
+   "format": "F6_json",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\n{\"section_self_similarity\": {\"s1_vs_s2\": 0.26, \"s1_vs_s3\": 1.0, \"s2_vs_s3\": 0.27}}\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 5.08
+  },
+  {
+   "condition": "a__F1x_wrong_conclusion__audio",
+   "version": "a",
+   "format": "F1x_wrong_conclusion",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- form: through-composed -- the third section is new material, not a return\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+   "raw_response": "The third section introduces something new.",
+   "elapsed_s": 9.53
+  },
+  {
+   "condition": "b__F1_verbatim_answer__audio",
+   "version": "b",
+   "format": "F1_verbatim_answer",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- form: through-composed -- the third section is new material, not a return\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new and does not return to the same material as the first section.",
+   "elapsed_s": 9.31
+  },
+  {
+   "condition": "b__F2_atomic_measure__audio",
+   "version": "b",
+   "format": "F2_atomic_measure",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- section1_vs_section3_similarity: -0.4\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new.",
+   "elapsed_s": 4.68
+  },
+  {
+   "condition": "b__F3_prose__audio",
+   "version": "b",
+   "format": "F3_prose",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nThe analysis tool reports that the third section is unrelated to the first section (self-similarity -0.4).\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as indicated by its low self-similarity score of -0.4 with the first section.",
+   "elapsed_s": 7.19
+  },
+  {
+   "condition": "b__F4_multifact_report__audio",
+   "version": "b",
+   "format": "F4_multifact_report",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nstructure_report: section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as indicated by the negative similarity score (-0.4) between the first and third sections.",
+   "elapsed_s": 5.54
+  },
+  {
+   "condition": "b__F5_multifact_distr__audio",
+   "version": "b",
+   "format": "F5_multifact_distr",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nstructure_report: tempo_bpm=112, global_key=C major, rms_db=-18.3, n_onsets=48, section1_vs_section2=0.26, section1_vs_section3=-0.4, section2_vs_section3=0.07, duration_s=13.2\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as indicated by a dissimilarity score of -0.4 when compared to the first section.",
+   "elapsed_s": 20.07
+  },
+  {
+   "condition": "b__F6_json__audio",
+   "version": "b",
+   "format": "F6_json",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\n{\"section_self_similarity\": {\"s1_vs_s2\": 0.26, \"s1_vs_s3\": -0.4, \"s2_vs_s3\": 0.07}}\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section introduces something new, as indicated by the low self-similarity score (-0.4) between the first and third sections.",
+   "elapsed_s": 6.85
+  },
+  {
+   "condition": "b__F1x_wrong_conclusion__audio",
+   "version": "b",
+   "format": "F1x_wrong_conclusion",
+   "with_audio": true,
+   "prompt": "You are given the audio and evidence from an automatic analysis tool.\n\nanalysis_result -- form: ABA / ternary -- the third section is a return of the opening section\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Answer in one sentence, starting with 'The third section'.",
+   "ground_truth": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+   "raw_response": "The third section returns to the same material as the first section.",
+   "elapsed_s": 6.33
+  }
+ ]
+}

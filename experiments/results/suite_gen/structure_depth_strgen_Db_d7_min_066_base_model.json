@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "strgen_Db_d7_min_066",
+  "home_key": "Db major",
+  "tool_report_a": "structure_report: section1_vs_section2=0.38, section1_vs_section3=0.93, section2_vs_section3=0.54 | home_key=Db major | s13_label=identical material | s13=0.93 | section1_pitches=Db,F,Ab | section3_pitches=Db,F,Ab",
+  "ground_truth_a": "ABA / ternary -- the third section returns to the opening material",
+  "tool_report_b": "structure_report: section1_vs_section2=0.39, section1_vs_section3=0.12, section2_vs_section3=0.46 | home_key=Db major | s13_label=unrelated material | s13=0.12 | section1_pitches=Db,F,Ab | section3_pitches=Ab,Cb,Eb",
+  "ground_truth_b": "through-composed -- the third section is new material"
+ },
+ "phenom": "structure_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

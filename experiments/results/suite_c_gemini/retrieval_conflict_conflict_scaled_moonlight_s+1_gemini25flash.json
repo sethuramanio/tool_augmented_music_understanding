@@ -1,0 +1,28 @@
+{
+  "item": {
+    "item_id": "conflict_scaled_moonlight_s+1",
+    "piece_id": "moonlight",
+    "shift_semitones": 1,
+    "audio_original": "stimuli/suite_c/retrieval_conflict/conflict_scaled_moonlight_s+1_original.wav",
+    "audio_shifted": "stimuli/suite_c/retrieval_conflict/conflict_scaled_moonlight_s+1_shifted.wav",
+    "documented_title": "Beethoven's Piano Sonata No. 14 \"Moonlight\", Op. 27 No. 2, 1st movement (Adagio sostenuto)",
+    "documented_key": "C# minor",
+    "measured_key_original": "C# minor",
+    "measured_key_shifted": "D minor",
+    "tool_report_shifted": "key_estimate (Krumhansl correlation) = D minor"
+  },
+  "results": [
+    {
+      "condition": "title_only",
+      "prompt": "This recording is: Beethoven's Piano Sonata No. 14 \"Moonlight\", Op. 27 No. 2, 1st movement (Adagio sostenuto).\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: The recording is in C# minor.\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: known fact about the piece\nconfidence: high",
+      "elapsed_s": 2.93
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-2.5-flash",
+    "tag": "gemini25flash",
+    "ts": "2026-09-02T22:25:40Z"
+  }
+}

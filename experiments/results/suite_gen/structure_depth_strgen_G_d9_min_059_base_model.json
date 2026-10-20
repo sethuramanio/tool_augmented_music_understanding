@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "strgen_G_d9_min_059",
+  "home_key": "G major",
+  "tool_report_a": "structure_report: section1_vs_section2=0.54, section1_vs_section3=0.97, section2_vs_section3=0.29 | home_key=G major | s13_label=identical material | s13=0.97 | section1_pitches=G,B,D | section3_pitches=G,B,D",
+  "ground_truth_a": "ABA / ternary -- the third section returns to the opening material",
+  "tool_report_b": "structure_report: section1_vs_section2=0.6, section1_vs_section3=0.17, section2_vs_section3=0.56 | home_key=G major | s13_label=unrelated material | s13=0.17 | section1_pitches=G,B,D | section3_pitches=E,G,B",
+  "ground_truth_b": "through-composed -- the third section is new material"
+ },
+ "phenom": "structure_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

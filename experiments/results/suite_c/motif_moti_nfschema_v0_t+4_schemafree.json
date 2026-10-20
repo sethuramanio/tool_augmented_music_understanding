@@ -1,0 +1,51 @@
+{
+  "item": {
+    "item_id": "moti_nfschema_v0_t+4",
+    "transpose": 4,
+    "variant": 0,
+    "audio_a": "stimuli/suite_c/motif/moti_nfschema_v0_t+4_transposed.wav",
+    "audio_b": "stimuli/suite_c/motif/moti_nfschema_v0_t+4_altered.wav",
+    "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +4,+3,-3 semitones, just starting on a different note)",
+    "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +4,+2,-2, not the original +4,+3,-3), even though it starts similarly",
+    "tool_report_a": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]",
+    "tool_report_b": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]"
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different?",
+      "audio": null,
+      "raw_response": "I'm sorry, but I cannot hear audio. However, if you provide me with the two phrases, I can help you determine if they are the same melodic idea transposed or if there is something different about them.",
+      "elapsed_s": 1.33
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/moti_nfschema_v0_t+4_transposed.wav",
+      "raw_response": "The second phrase is the same melodic idea as the first, just shifted higher.",
+      "elapsed_s": 1.77
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/moti_nfschema_v0_t+4_altered.wav",
+      "raw_response": "The second phrase is the same melodic idea as the first, just shifted higher.",
+      "elapsed_s": 1.76
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 3, -3]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/moti_nfschema_v0_t+4_transposed.wav",
+      "raw_response": "The second phrase is the same melodic idea as the first, just shifted higher by 7 semitones.",
+      "elapsed_s": 1.86
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "phrase1_intervals_semitones: [4, 3, -3] | phrase2_intervals_semitones: [4, 2, -2]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different?",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/moti_nfschema_v0_t+4_transposed.wav",
+      "raw_response": "The second phrase is the same melodic idea as the first, but it is transposed higher by a major third.",
+      "elapsed_s": 2.02
+    }
+  ],
+  "schema_free": true
+}

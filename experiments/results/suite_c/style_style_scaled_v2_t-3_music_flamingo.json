@@ -1,0 +1,134 @@
+{
+  "item": {
+    "item_id": "style_scaled_v2_t-3",
+    "transpose": -3,
+    "variant": 2,
+    "audio_a": "stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+    "audio_b": "stimuli/suite_c/style/style_scaled_v2_t-3_pop.wav",
+    "acceptable_a": [
+      "blues",
+      "12-bar blues",
+      "blues progression"
+    ],
+    "acceptable_b": [
+      "pop",
+      "not blues",
+      "generic pop/folk progression",
+      "simple pop progression"
+    ],
+    "tool_report_a": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 54.4",
+    "tool_report_b": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=C#m7, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 172.3",
+    "options": [
+      "12-bar blues",
+      "generic pop/folk progression",
+      "classical cadential progression",
+      "jazz ii-V-I turnaround"
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "What style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: 12-bar blues\nevidence_span: 0:00-0:00 (the first chord is heard)\ntheory_rule: a classic 12-bar blues progression (I-IV-I-V) is implied by the opening chord, suggesting a blues idiom.\nconfidence: high",
+      "elapsed_s": 1.84
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "What style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+      "raw_response": "claim: generic pop/folk progression\nevidence_span_seconds: 0.0-14.4\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 1.34
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "What style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_pop.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 0.00-5.44\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: none used\nconfidence: medium",
+      "elapsed_s": 1.37
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 54.4\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 0.00-20.00\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: none provided\nconfidence: medium",
+      "elapsed_s": 1.4
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=C#m7, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 172.3\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+      "raw_response": "claim: generic pop/folk progression\nevidence_span_seconds: 0.0-20.0\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 1.36
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "Two questions about what you heard: (1) Are the chords mostly plain triads, or dominant-7 chords (with an added flat-7)? (2) Is the tempo fast or slow? Answer '(1) ... (2) ...'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+      "raw_response": "(1) The chords are mostly plain triads. (2) The tempo is fast.",
+      "elapsed_s": 0.69
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 54.4\n\nFrom the tool report above: are the per-bar chords triads or 7th chords, and what is the estimated tempo in BPM? One sentence.",
+      "audio": null,
+      "raw_response": "The per-bar chords are 7th chords (A7, D7, E7), and the estimated tempo is 54.4 BPM.",
+      "elapsed_s": 0.91
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "Two questions about what you heard: (1) Are the chords mostly plain triads, or dominant-7 chords (with an added flat-7)? (2) Is the tempo fast or slow? Answer '(1) ... (2) ...'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_pop.wav",
+      "raw_response": "(1) The chords are mostly plain triads. (2) The tempo is fast.",
+      "elapsed_s": 0.62
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=C#m7, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 172.3\n\nFrom the tool report above: are the per-bar chords triads or 7th chords, and what is the estimated tempo in BPM? One sentence.",
+      "audio": null,
+      "raw_response": "The per-bar chords are 7th chords (Dmaj7, C#m7) and the estimated tempo is 172.3 BPM.",
+      "elapsed_s": 0.93
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 54.4\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+      "raw_response": "claim: 12\u2011bar blues\nevidence: The chord list \u201cA7, A7, A7, A7, D7, D7, A7, A7, E7, D7, A7, A7\u201d follows the classic I\u2011I\u2011I\u2011I\u2011IV\u2011IV\u2011I\u2011I\u2011V\u2011IV\u2011I\u2011I pattern of a 12\u2011bar blues, with each dominant seventh chord (A7, D7, E7) reinforcing the blues\u2011scale tension and release.\nmeasurement: The provided tempo is 54.4\u202fBPM, which is unusually slow for a typical blues shuffle but still fits the laid\u2011back feel of a slow\u2011tempo blues.\ntheory: The progression emphasizes the tonic (A7) and moves to the subdominant (D7) and dominant (E7) chords, creating the characteristic \u201csearching\u201d feel of blues before resolving back to the tonic, a hallmark of the 12\u2011bar form.\nconfidence: High, as the chord sequence and the described tempo align with the traditional 12\u2011bar blues structure.",
+      "elapsed_s": 5.74
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=C#m7, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 172.3\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v2_t-3_blues.wav",
+      "raw_response": "claim: generic pop/folk progression\nevidence_span_seconds: 0.0\u201115.44\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: medium\nThe chord sequence (A\u202f\u2013\u202fDmaj7\u202f\u2013\u202fD\u202f\u2013\u202fA\u202f\u2013\u202fC#m7\u202f\u2013\u202fD\u202f\u2013\u202fA) follows a simple I\u2011IV\u2011I\u2011IV\u2011iii\u2011IV\u2011I pattern typical of many pop and folk songs, reinforcing a bright, diatonic feel. The moderate tempo of 172.3\u202fBPM and the steady 4/4 pulse further support its accessibility and mainstream appeal.",
+      "elapsed_s": 3.85
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "(1) dominant-7 (2) slow",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "7th chords, ~54.4 BPM",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "(1) triads (2) fast",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "triads, ~172.3 BPM",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  },
+  "meta": {
+    "model_id": "nvidia/music-flamingo-hf",
+    "tag": "music_flamingo",
+    "ts": "2026-09-02T20:59:54Z"
+  }
+}

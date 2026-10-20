@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "03_Jazz1-130-D_solo",
+    "question": "key",
+    "ground_truth": "D major",
+    "true_key": "D major",
+    "annotation": "annotation_report -- key: D major | chords: 0.0s:D:(5,2,b7,4)/4, 0.0s:D:maj, 7.4s:G:maj, 7.4s:G:maj6(*5)/1, 11.1s:D:9(*1)/b7, 11.1s:D:maj, 14.8s:A:7(13,*1,*5)/b7, 14.8s:A:maj, 16.6s:G:9(13,*1,*5)/b7, 16.6s:G:maj, 18.5s:D:9/1, 18.5s:D:maj",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/03_Jazz1-130-D_solo_mic.wav",
+      "raw_response": "G major",
+      "elapsed_s": 0.16
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: D major | chords: 0.0s:D:(5,2,b7,4)/4, 0.0s:D:maj, 7.4s:G:maj, 7.4s:G:maj6(*5)/1, 11.1s:D:9(*1)/b7, 11.1s:D:maj, 14.8s:A:7(13,*1,*5)/b7, 14.8s:A:maj, 16.6s:G:9(13,*1,*5)/b7, 16.6s:G:maj, 18.5s:D:9/1, 18.5s:D:maj\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/03_Jazz1-130-D_solo_mic.wav",
+      "raw_response": "D major",
+      "elapsed_s": 0.17
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: D major | chords: 0.0s:D:(5,2,b7,4)/4, 0.0s:D:maj, 7.4s:G:maj, 7.4s:G:maj6(*5)/1, 11.1s:D:9(*1)/b7, 11.1s:D:maj, 14.8s:A:7(13,*1,*5)/b7, 14.8s:A:maj, 16.6s:G:9(13,*1,*5)/b7, 16.6s:G:maj, 18.5s:D:9/1, 18.5s:D:maj\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": null,
+      "raw_response": "D major",
+      "elapsed_s": 0.08
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat key is this piece in? Answer with just the key (e.g. 'E major' or 'F# minor').",
+      "audio": "/workspace/guitarset/audio_mic/03_Jazz1-130-D_solo_mic.wav",
+      "raw_response": "Eb major",
+      "elapsed_s": 0.17
+    }
+  ],
+  "meta": {
+    "model": "music_flamingo",
+    "ts": "2026-09-03T09:05:59Z"
+  }
+}

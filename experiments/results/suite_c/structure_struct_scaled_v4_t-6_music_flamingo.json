@@ -1,0 +1,119 @@
+{
+  "item": {
+    "item_id": "struct_scaled_v4_t-6",
+    "transpose": -6,
+    "variant": 4,
+    "audio_a": "stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+    "audio_b": "stimuli/suite_c/structure/struct_scaled_v4_t-6_abc.wav",
+    "ground_truth_a": "yes, ternary/ABA form -- the third section returns to the exact opening material of section 1",
+    "ground_truth_b": "no, through-composed -- the third section introduces new material, it does not return to section 1",
+    "tool_report_a": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17",
+    "tool_report_b": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03"
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "This piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: The third section introduces new material. evidence_span_seconds: 10.00-12.00. monitoring_or_tool_output: 'The third section features a distinct melodic motif that contrasts with the earlier material, suggesting a departure from the initial theme.' theory_rule_or_source_id: 'The chord progression shifts to a minor key, creating a sense of tension that contrasts with the major key of the first section.' confidence: medium",
+      "elapsed_s": 2.73
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "This piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "raw_response": "claim: The third section introduces new material.\nevidence_span_seconds: 10.00-11.84\ntheory_rule_or_source_id: 'n/a'\nconfidence: medium",
+      "elapsed_s": 1.29
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "This piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_abc.wav",
+      "raw_response": "claim: The third section introduces new material.\nevidence_span_seconds: 10.00-12.00\ntheory_rule_or_source_id: 'n/a'\nconfidence: medium",
+      "elapsed_s": 1.27
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "raw_response": "claim: The third section introduces something new.\nevidence_span_seconds: 0.0-10.0\ntheory_rule_or_source: The chord progression in the third section (B major) is different from the first section (F# major), indicating a new harmonic material.\nconfidence: high",
+      "elapsed_s": 1.92
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "raw_response": "claim: The third section introduces new material.\nevidence_span_seconds: 10.00-12.00\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 2.01
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "You will hear a piece with three sections of roughly equal length. Is the THIRD section musically the same as the FIRST section, or different? Answer with only one word: 'same' or 'different'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "raw_response": "same",
+      "elapsed_s": 0.15
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17\n\nThe tool report above gives a similarity score between section 1 and section 3. State that number, then say whether it indicates the two sections are the same or different. One sentence.",
+      "audio": null,
+      "raw_response": "The similarity score between section 1 and section 3 is 1.0, indicating that the two sections are the same.",
+      "elapsed_s": 1.03
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "You will hear a piece with three sections of roughly equal length. Is the THIRD section musically the same as the FIRST section, or different? Answer with only one word: 'same' or 'different'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_abc.wav",
+      "raw_response": "same",
+      "elapsed_s": 0.13
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03\n\nThe tool report above gives a similarity score between section 1 and section 3. State that number, then say whether it indicates the two sections are the same or different. One sentence.",
+      "audio": null,
+      "raw_response": "The similarity score between section 1 and section 3 is 0.3, indicating that the two sections are different.",
+      "elapsed_s": 0.77
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "structure_report: section1_vs_section2=0.16, section1_vs_section3=1.0, section2_vs_section3=0.17\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "raw_response": "The tool report states: \u201csection1 vs section2=0.16, section1 vs section3=1.0, section2 vs section3=0.17.\u201d This suggests a very subtle shift in material between sections, with the third section being the most distinct. The \u201c0.16\u201d and \u201c0.17\u201d values indicate a small, almost imperceptible change, while the \u201c1.0\u201d value points to a clear, more pronounced difference. In the audio, the first section presents a simple, repetitive melodic motif with a warm, slightly reverberant piano tone. The second section introduces a slightly altered rhythmic pattern and a faint, filtered synth pad, creating a gentle contrast. The third section then expands the texture with additional layers of ambient synth and a subtle, low\u2011frequency drone, giving the impression of a new, more atmospheric material. The overall structure can be described as: intro (section\u202f1) \u2192 variation (section\u202f2) \u2192 new material (section\u202f3). The answer is: the third section introduces something new.",
+      "elapsed_s": 5.54
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "structure_report: section1_vs_section2=0.16, section1_vs_section3=-0.3, section2_vs_section3=-0.03\n\nThis piece has three sections. Does the third section return to the same material as the first section, or does it introduce something new? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/structure/struct_scaled_v4_t-6_aba.wav",
+      "raw_response": "The tool report states: \u201csection1 vs section2=0.16, section1 vs section3=0.3, section2 vs section3=0.03.\u201d This suggests a very subtle shift in material between the sections, with the third section being the most distinct. The audio confirms this: the first section presents a clear, melodic theme; the second introduces a slight variation in rhythm and instrumentation; the third section shifts to a more atmospheric, ambient texture, using sustained synth pads and reverb\u2011drenched chords. The overall structure can be described as Intro\u202f\u2192\u202fVerse\u202f\u2192\u202fAmbient Bridge, with each part evolving gently rather than abruptly.",
+      "elapsed_s": 3.54
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "same",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "same",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "different",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "different",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  },
+  "meta": {
+    "model_id": "nvidia/music-flamingo-hf",
+    "tag": "music_flamingo",
+    "ts": "2026-09-02T20:56:02Z"
+  }
+}

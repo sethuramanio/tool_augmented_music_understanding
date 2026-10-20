@@ -1,0 +1,119 @@
+{
+  "item": {
+    "item_id": "motif_scaled_v1_t+3",
+    "transpose": 3,
+    "variant": 1,
+    "audio_a": "stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+    "audio_b": "stimuli/suite_c/motif/motif_scaled_v1_t+3_altered.wav",
+    "ground_truth_a": "yes, the same motif, transposed up (same interval pattern +3,+4,-4 semitones, just starting on a different note)",
+    "ground_truth_b": "no, it's a different idea -- one interval is changed (pattern is +3,+3,-3, not the original +3,+4,-4), even though it starts similarly",
+    "tool_report_a": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]",
+    "tool_report_b": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]"
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: 'The second phrase is a transposed version of the first, not a new melodic idea.' evidence_span: 0.00-0.00 (no audio provided)",
+      "elapsed_s": 1.22
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "raw_response": "claim: The second phrase is the same melodic idea as the first, just shifted higher. evidence_span_seconds: 0.0-0.8 (first phrase) and 1.2-2.0 (second phrase). The pitch of the second phrase is higher than the first, indicating a transposition. The duration of the phrases is identical, reinforcing the idea of a simple melodic shift. The melodic contour remains the same, with the same intervallic relationships between notes. The timbre of the instrument (likely a piano or synth) also stays consistent, further supporting the transposition theory. The overall mood and character of the phrase remain unchanged, confirming that the second phrase is a higher version of the first. The key of the piece is F# major, and the chord progression moves from F# major to C# major, which is a common I-V relationship in this key, providing a stable harmonic foundation for the transposed melody. The duration of the piece is 9.03 seconds.",
+      "elapsed_s": 6.25
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "You'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_altered.wav",
+      "raw_response": "claim: The second phrase is the same melodic idea as the first, just shifted higher. evidence_span_seconds: 0.0-0.8 (first phrase) and 1.3-2.0 (second phrase). The pitch of the second phrase is higher than the first, indicating a transposition. The duration of the phrases is identical, reinforcing the idea of a simple melodic shift. The melodic contour remains the same, with the same intervallic relationships. The timbre of the instrument (likely a piano or keyboard) also stays consistent, further supporting the transposition theory. The overall mood and character of the phrase remain unchanged, confirming that the second phrase is a higher version of the first. The key of the piece is F# major, and the chord progression moves from F# to C# to D#m, which would naturally shift up by a whole step when transposed, resulting in the same relative chord positions but in a higher pitch range. The duration of the piece is 9.03 seconds.",
+      "elapsed_s": 6.68
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "raw_response": "claim: The second phrase is the same melodic idea as the first, just transposed higher. evidence_span_seconds: 0.0-0.8, 1.8-3.5, 4.5-6.2, 7.2-8.9, 9.9-11.6, 12.6-14.3, 15.3-17.0, 18.0-19.7. theory_rule_or_source_id: none used. confidence: medium.",
+      "elapsed_s": 3.59
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "raw_response": "claim: The second phrase is the same melodic idea as the first, just transposed higher. evidence_span_seconds: 0.0-0.9, 1.9-3.8, 4.8-6.6, 7.6-9.4, 10.4-12.2, 13.2-15.0, 16.0-17.8, 18.8-20.6, 21.6-23.4, 24.4-26.2, 27.2-29.0, 30.0-31.8, 32.8-34.6, 35.6-37.4, 38.4-40.2, 41.2-43.0, 44.0-45.8, 46.8-48.6, 49.6-51.4, 52.4-54.2, 55.2-57.0, 58.0-59.8, 60.8-62.6, 63.6-65.4, 66.4-68.2, 69.2-71.0, 72.1-73.9, 74.9-76.7, 77.7-79.5, 80.6-82.4, 83.5-85.3, 86.3-88.1, 89.2-91.0, 92.0-93.8, 94.8-96.6",
+      "elapsed_s": 12.09
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "You hear two short phrases. Is the second phrase the EXACT same sequence of pitch intervals as the first (just started on a different note), or is at least one interval different? Answer 'same intervals' or 'different intervals'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "raw_response": "same intervals",
+      "elapsed_s": 0.16
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]\n\nThe tool report above lists an interval sequence for phrase 1 and for phrase 2. Are the two sequences identical or not? Answer 'identical' or 'not identical'.",
+      "audio": null,
+      "raw_response": "identical",
+      "elapsed_s": 0.1
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "You hear two short phrases. Is the second phrase the EXACT same sequence of pitch intervals as the first (just started on a different note), or is at least one interval different? Answer 'same intervals' or 'different intervals'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_altered.wav",
+      "raw_response": "same intervals",
+      "elapsed_s": 0.15
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]\n\nThe tool report above lists an interval sequence for phrase 1 and for phrase 2. Are the two sequences identical or not? Answer 'identical' or 'not identical'.",
+      "audio": null,
+      "raw_response": "not identical",
+      "elapsed_s": 0.1
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 4, -4]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "raw_response": "The provided data does not include any tool output, theory rule, or confidence level, so those elements cannot be addressed.",
+      "elapsed_s": 0.67
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "phrase1_intervals_semitones: [3, 4, -4] | phrase2_intervals_semitones: [3, 3, -3]\n\nYou'll hear a short phrase, a pause, then a second phrase. Is the second phrase the same melodic idea as the first, just shifted higher or lower (transposed) -- or is something about it actually different? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/motif/motif_scaled_v1_t+3_transposed.wav",
+      "raw_response": "The provided data does not include any tool output, theory rule, or confidence level, so those elements cannot be addressed.",
+      "elapsed_s": 0.67
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "same intervals",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "identical",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "different intervals",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "not identical",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  },
+  "meta": {
+    "model_id": "nvidia/music-flamingo-hf",
+    "tag": "music_flamingo",
+    "ts": "2026-09-02T20:38:32Z"
+  }
+}

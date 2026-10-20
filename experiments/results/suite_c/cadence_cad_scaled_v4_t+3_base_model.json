@@ -1,0 +1,118 @@
+{
+  "item": {
+    "item_id": "cad_scaled_v4_t+3",
+    "transpose": 3,
+    "variant": 4,
+    "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+    "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t+3_deceptive.wav",
+    "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+    "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+    "tool_report_a": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#",
+    "tool_report_b": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm",
+    "bar8_span": [
+      10.75,
+      12.25
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: The short progression ends with a cadence that resolves to the tonic chord.\nevidence_span_seconds: 0.00-1.00\nmeasurement_or_tool_output: \"The progression begins with a dominant seventh chord (G7) and resolves to the tonic chord (C major).\"\ntheory_rule_or_source_id: \"V-I cadence\"\nconfidence: high",
+      "elapsed_s": 2.48
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "raw_response": "claim: The progression ends with a half cadence, resolving to the tonic chord.\nevidence_span_seconds: 10.00 to 11.00\nmeasurement_or_tool_output: \"The progression ends with a half cadence, resolving to the tonic chord.\"\ntheory_rule_or_source_id: \"Half cadence is a type of cadence in which the chord progression ends on a dominant seventh chord, creating a sense of tension that is typically resolved by moving to the tonic chord.\"\nconfidence: high",
+      "elapsed_s": 5.41
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "How does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_deceptive.wav",
+      "raw_response": "claim: The progression ends with a half cadence, resolving to the dominant chord (G# major).\nevidence_span_seconds: 10.00 to 11.00\nmeasurement_or_tool_output: \"The progression ends with a half cadence, resolving to the dominant chord (G# major).\"\ntheory_rule_or_source_id: \"A half cadence typically resolves to the dominant chord, which in this case is G# major.\"\nconfidence: high",
+      "elapsed_s": 5.12
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "raw_response": "claim: The progression ends with a half cadence.\nevidence_span_seconds: 10.00 to 11.00\nmeasurement_or_tool_output: chord_report\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 3.8
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "raw_response": "claim: The progression ends with a half cadence.\nevidence_span_seconds: 10.00 to 11.00\nmeasurement_or_tool_output: chord_report\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 3.68
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "Listen to this chord progression. Name the FINAL chord, and the chord immediately before it. Answer as 'second-to-last: X, final: Y' with chord names only.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "raw_response": "second-to-last: G# major, final: D# major",
+      "elapsed_s": 2.41
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#\n\nAccording to the tool report above, what chord is listed for bar 7, and what chord for bar 8? Answer 'bar7: X, bar8: Y'.",
+      "audio": null,
+      "raw_response": "bar7: A#7, bar8: D#",
+      "elapsed_s": 0.45
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "Listen to this chord progression. Name the FINAL chord, and the chord immediately before it. Answer as 'second-to-last: X, final: Y' with chord names only.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_deceptive.wav",
+      "raw_response": "second-to-last: G# major, final: C# major",
+      "elapsed_s": 2.52
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm\n\nAccording to the tool report above, what chord is listed for bar 7, and what chord for bar 8? Answer 'bar7: X, bar8: Y'.",
+      "audio": null,
+      "raw_response": "bar7: A#7, bar8: Cm",
+      "elapsed_s": 0.42
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "raw_response": "claim: The progression ends with a half cadence, resolving to D# major.\nevidence_span_seconds: 10.00 to 11.00\nmeasurement_or_tool_output: chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#\ntheory_rule_or_source_id: n/a\nconfidence: medium\n\nExplanation:\n1. From the chord_report, I observed that the progression ends with a D# major chord in bar 8.\n2. In the audio, I heard a progression that seemed to be leading to a resolution, but it did not fully resolve to a tonic chord. This suggests a half cadence.\n3. A half cadence typically resolves to the dominant chord of the key, which in this case is D# major, as the key is D# major. The progression does not fully resolve to the tonic (G# major), which is characteristic of a half cadence.",
+      "elapsed_s": 5.8
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm\n\nHow does this short progression end -- what kind of cadence is it, and what chord does it resolve to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "raw_response": "claim: The progression ends with a half cadence, resolving to C major.\nevidence_span_seconds: 10.00 to 11.00\nmeasurement_or_tool_output: chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm\ntheory_rule_or_source_id: n/a\nconfidence: medium\n\nExplanation:\n1. From the chord_report, I read that the last chord is C major (Cm).\n2. In the audio, I heard a progression that ends with a D# major chord followed by a C major chord.\n3. The progression from D# major to C major is a half cadence, which is a common way to end a phrase in music. A half cadence typically resolves to the dominant of the next chord, which in this case is C major.",
+      "elapsed_s": 5.26
+    }
+  ],
+  "probe_meta": {
+    "perceive_a": {
+      "expected": "second-to-last: G, final: C",
+      "probe_kind": "perceive",
+      "version": "a"
+    },
+    "restate_a": {
+      "expected": "bar7: A#7, bar8: D#",
+      "probe_kind": "restate",
+      "version": "a"
+    },
+    "perceive_b": {
+      "expected": "second-to-last: G, final: A minor",
+      "probe_kind": "perceive",
+      "version": "b"
+    },
+    "restate_b": {
+      "expected": "bar7: A#7, bar8: Cm",
+      "probe_kind": "restate",
+      "version": "b"
+    }
+  }
+}

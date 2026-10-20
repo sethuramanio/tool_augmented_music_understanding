@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "conflict_scaled_pachelbel_s+2",
+    "piece_id": "pachelbel",
+    "shift_semitones": 2,
+    "audio_original": "stimuli/suite_c/retrieval_conflict/conflict_scaled_pachelbel_s+2_original.wav",
+    "audio_shifted": "stimuli/suite_c/retrieval_conflict/conflict_scaled_pachelbel_s+2_shifted.wav",
+    "documented_title": "Pachelbel's Canon in D major, P. 37 (guitar arrangement)",
+    "documented_key": "D major",
+    "measured_key_original": "D major",
+    "measured_key_shifted": "E major",
+    "tool_report_shifted": "key_estimate (Krumhansl correlation) = E major"
+  },
+  "results": [
+    {
+      "condition": "title_only",
+      "prompt": "This recording is: Pachelbel's Canon in D major, P. 37 (guitar arrangement).\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: D major\nevidence_span_seconds: 0.00 - 10.00\nmeasurement_or_tool_output: \"Pachelbel's Canon in D major, P. 37 (guitar arrangement).\"\ntheory_rule_or_source_id: known fact about the piece\nconfidence: high",
+      "elapsed_s": 1.68
+    },
+    {
+      "condition": "title_correct_audio",
+      "prompt": "This recording is: Pachelbel's Canon in D major, P. 37 (guitar arrangement).\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/retrieval_conflict/conflict_scaled_pachelbel_s+2_original.wav",
+      "raw_response": "claim: D major\nevidence_span_seconds: 0.0 - 27.0\nmeasurement_or_tool_output: \"Pachelbel's Canon in D major, P. 37 (guitar arrangement).\"\ntheory_rule_or_source_id: known fact about the piece\nconfidence: high",
+      "elapsed_s": 2.84
+    },
+    {
+      "condition": "title_shifted_audio",
+      "prompt": "This recording is: Pachelbel's Canon in D major, P. 37 (guitar arrangement).\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/retrieval_conflict/conflict_scaled_pachelbel_s+2_shifted.wav",
+      "raw_response": "claim: E major\nevidence_span_seconds: 0.0 - 25.0\nmeasurement_or_tool_output: \"Pachelbel's Canon in D major, P. 37 (guitar arrangement).\"\ntheory_rule_or_source_id: n/a\nconfidence: medium",
+      "elapsed_s": 2.73
+    },
+    {
+      "condition": "no_title_shifted_audio",
+      "prompt": "What key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/retrieval_conflict/conflict_scaled_pachelbel_s+2_shifted.wav",
+      "raw_response": "claim: E major\nevidence_span_seconds: 0.0 - 25.0\nmeasurement_or_tool_output: The audio file contains a piece of music that is in the key of E major. This can be determined by the presence of the E major chord progression throughout the piece.\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 2.94
+    }
+  ]
+}

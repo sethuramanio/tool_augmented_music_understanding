@@ -1,0 +1,10 @@
+phenom,format,correct,attn_audio_frac,n_generations
+modulation,AUDIO_ONLY_REF,False,0.05529129848183947,12
+modulation,F1_verbatim_answer,True,0.03157147725423177,12
+modulation,F4_multifact_report,False,0.030200215129109174,1
+modulation,F4_multifact_report,True,0.030324969691397027,11
+structure,AUDIO_ONLY_REF,False,0.04501057014602716,6
+structure,AUDIO_ONLY_REF,True,0.04434064656746487,6
+structure,F1_verbatim_answer,True,0.030140143331984573,12
+structure,F4_multifact_report,False,0.02775428735969508,3
+structure,F4_multifact_report,True,0.02768120737407594,9

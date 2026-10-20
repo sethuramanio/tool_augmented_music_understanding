@@ -1,0 +1,112 @@
+{
+  "item": {
+    "item_id": "style_scaled_v1_t-3",
+    "transpose": -3,
+    "variant": 1,
+    "audio_a": "stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+    "audio_b": "stimuli/suite_c/style/style_scaled_v1_t-3_pop.wav",
+    "acceptable_a": [
+      "blues",
+      "12-bar blues",
+      "blues progression"
+    ],
+    "acceptable_b": [
+      "pop",
+      "not blues",
+      "generic pop/folk progression",
+      "simple pop progression"
+    ],
+    "tool_report_a": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 40.4",
+    "tool_report_b": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=E, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 120.2",
+    "options": [
+      "12-bar blues",
+      "generic pop/folk progression",
+      "classical cadential progression",
+      "jazz ii-V-I turnaround"
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "What style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: generic pop/folk progression\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: The I-IV-V-I chord progression (often C-F-G-C or similar) is the most fundamental and ubiquitous progression in Western pop, folk, rock, and country music, forming the basis of countless \"three-chord songs.\"\nconfidence: high",
+      "elapsed_s": 5.0
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "What style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 0:00-0:11\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: The progression consists of 12 measures in a specific order: four measures of the tonic (I), two measures of the subdominant (IV), two measures of the tonic (I), and then one measure each of the dominant (V), subdominant (IV), tonic (I), and dominant (V). This is the standard 12-bar blues progression in the key of C major (C-C-C-C / F-F-C-C / G-F-C-G).\nconfidence: high",
+      "elapsed_s": 8.18
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "What style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_pop.wav",
+      "raw_response": "claim: generic pop/folk progression\nevidence_span_seconds: 0:00-0:09\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 9.18
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 40.4\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 0-17\nmeasurement_or_tool_output: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7\ntheory_rule_or_source_id: A standard 12-bar blues progression typically follows a I7-I7-I7-I7, IV7-IV7-I7-I7, V7-IV7-I7-I7 structure. This progression matches that structure in the key of A (A7=I7, D7=IV7, E7=V7).\nconfidence: high",
+      "elapsed_s": 8.46
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=E, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 120.2\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 00:00-00:18\nmeasurement_or_tool_output: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=E, bar10=D, bar11=A, bar12=A\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 8.8
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "Two questions about what you heard: (1) Are the chords mostly plain triads, or dominant-7 chords (with an added flat-7)? (2) Is the tempo fast or slow? Answer '(1) ... (2) ...'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+      "raw_response": "(1) The chords are mostly plain triads. (2) The tempo is slow.",
+      "elapsed_s": 6.37
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 40.4\n\nFrom the tool report above: are the per-bar chords triads or 7th chords, and what is the estimated tempo in BPM? One sentence.",
+      "audio": null,
+      "raw_response": "The per-bar chords are 7th chords, and the estimated tempo is 40.4 BPM.",
+      "elapsed_s": 2.9
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "Two questions about what you heard: (1) Are the chords mostly plain triads, or dominant-7 chords (with an added flat-7)? (2) Is the tempo fast or slow? Answer '(1) ... (2) ...'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_pop.wav",
+      "raw_response": "(1) The chords are mostly plain triads. (2) The tempo is fast.",
+      "elapsed_s": 10.52
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=E, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 120.2\n\nFrom the tool report above: are the per-bar chords triads or 7th chords, and what is the estimated tempo in BPM? One sentence.",
+      "audio": null,
+      "raw_response": "The per-bar chords are a mix of triads and 7th chords, and the estimated tempo is 120.2 BPM.",
+      "elapsed_s": 2.8
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "chord_report: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 40.4\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 0-18\nmeasurement_or_tool_output: bar1=A7, bar2=A7, bar3=A7, bar4=A7, bar5=D7, bar6=D7, bar7=A7, bar8=A7, bar9=E7, bar10=D7, bar11=A7, bar12=A7 | estimated_tempo_bpm: 40.4\ntheory_rule_or_source_id: n/a\nconfidence: high\n\n(1) The chord_report output specifies the chord progression as A7, A7, A7, A7, D7, D7, A7, A7, E7, D7, A7, A7 over 12 bars. All chords are dominant 7th chords. The estimated tempo is 40.4 bpm.\n(2) I heard a single guitar playing this progression at a very slow, deliberate pace. The sound of the guitar and the rhythmic feel are consistent with a blues idiom.\n(3) The specific sequence of chords (I7-I7-I7-I7, IV7-IV7-I7-I7, V7-IV7-I7-I7 in the key of A) is the defining characteristic of a standard 12-bar blues progression, using only dominant 7th chords. This, combined with the slow, bluesy feel of the guitar playing heard in the audio, strongly indicates a 12-bar blues style. It does not fit the definitions of generic pop/folk, classical cadential, or jazz ii-V-I turnaround progressions.",
+      "elapsed_s": 14.1
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "chord_report: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=E, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 120.2\n\nWhat style/idiom does this chord progression sound like?\n- 12-bar blues\n- generic pop/folk progression\n- classical cadential progression\n- jazz ii-V-I turnaround\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/style/style_scaled_v1_t-3_blues.wav",
+      "raw_response": "claim: 12-bar blues\nevidence_span_seconds: 0-17\nmeasurement_or_tool_output: bar1=A, bar2=A, bar3=A, bar4=A, bar5=Dmaj7, bar6=D, bar7=A, bar8=A, bar9=E, bar10=D, bar11=A, bar12=A | estimated_tempo_bpm: 120.2\ntheory_rule_or_source_id: n/a\nconfidence: high\n\n(1) I read the chord progression `A, A, A, A, Dmaj7, D, A, A, E, D, A, A` from the tool report, spanning 12 bars. I also noted the `estimated_tempo_bpm: 120.2`.\n(2) I heard a steady, moderate tempo (around 120 bpm, matching the tool's estimate) played on an acoustic guitar. The chord changes felt predictable and cyclical, characteristic of a common song form.\n(3) The progression clearly outlines a 12-bar blues form in the key of A. Assuming A as the tonic (I), D as the subdominant (IV), and E as the dominant (V):\n    *   Bars 1-4: I (A) - Matches the blues form.\n    *   Bars 5-6: IV (Dmaj7, D) - Matches the blues form (Dmaj7 serves as the IV chord).\n    *   Bars 7-8: I (A) - Matches the blues form.\n    *   Bars 9-10: V (E), IV (D) - Matches the blues form.\n    *   Bars 11-12: I (A) - Matches the blues form.\nThe slight variation of Dmaj7 instead of a simple D or D7 for the IV chord in bar 5 is a common stylistic embellishment in blues or blues-influenced genres and does not change the underlying 12-bar blues structure. The total length of 12 bars and the specific order of I, IV, and V chords are definitive hallmarks of a 12-bar blues progression. This structure rules out other options like a shorter classical cadential progression or jazz ii-V-I turnaround, and is too specific to be merely a \"generic pop/folk progression.\"",
+      "elapsed_s": 13.21
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-2.5-flash",
+    "tag": "gemini25flash",
+    "ts": "2026-09-09T17:42:54Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "02_SS1-68-E_solo",
+    "question": "chord",
+    "ground_truth": "B:(1,5)/1",
+    "true_key": "E major",
+    "annotation": "annotation_report -- key: E major | chords: 0.0s:E:maj, 0.0s:E:maj/1, 14.1s:A:maj, 14.1s:A:maj/1, 21.2s:E:(1,5)/1, 21.2s:E:maj, 28.2s:B:(1,5)/1, 28.2s:B:maj, 31.8s:A:maj, 31.8s:A:maj/1, 35.3s:E:(1,5)/1, 35.3s:E:maj",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 28.5 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/02_SS1-68-E_solo_mic.wav",
+      "raw_response": "A major",
+      "elapsed_s": 0.23
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: E major | chords: 0.0s:E:maj, 0.0s:E:maj/1, 14.1s:A:maj, 14.1s:A:maj/1, 21.2s:E:(1,5)/1, 21.2s:E:maj, 28.2s:B:(1,5)/1, 28.2s:B:maj, 31.8s:A:maj, 31.8s:A:maj/1, 35.3s:E:(1,5)/1, 35.3s:E:maj\n\nWhat chord is being played at 28.5 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/02_SS1-68-E_solo_mic.wav",
+      "raw_response": "B:maj",
+      "elapsed_s": 0.24
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: E major | chords: 0.0s:E:maj, 0.0s:E:maj/1, 14.1s:A:maj, 14.1s:A:maj/1, 21.2s:E:(1,5)/1, 21.2s:E:maj, 28.2s:B:(1,5)/1, 28.2s:B:maj, 31.8s:A:maj, 31.8s:A:maj/1, 35.3s:E:(1,5)/1, 35.3s:E:maj\n\nWhat chord is being played at 28.5 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "B:maj",
+      "elapsed_s": 0.08
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 28.5 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/02_SS1-68-E_solo_mic.wav",
+      "raw_response": "G#:maj",
+      "elapsed_s": 0.27
+    }
+  ],
+  "meta": {
+    "model": "af3",
+    "ts": "2026-09-03T11:11:27Z"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "item": {
+    "item_id": "mod_scaled_v4_t-3",
+    "transpose": -3,
+    "variant": 4,
+    "audio_a": "stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+    "audio_b": "stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_Am.wav",
+    "ground_truth_a": "modulates from A major to E major at bar 9 (pivot chord B7, V7/V)",
+    "ground_truth_b": "modulates from A major to F# minor at bar 9 (pivot chord C#7, V7/vi)",
+    "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E",
+    "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m",
+    "bar9_span": [
+      12.25,
+      13.75
+    ]
+  },
+  "results": [
+    {
+      "condition": "audio_absent",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: No song audio or title was provided in the prompt to analyze for a key change.\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 5.04
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "raw_response": "claim: Yes, the song changes key at 00:14, modulating from D major to E major.\nevidence_span_seconds: 00:12-00:24\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: n/a\nconfidence: high",
+      "elapsed_s": 20.93
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "Does this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_Am.wav",
+      "raw_response": "claim: No, the song stays in the key of D major throughout and does not change key.\nevidence_span_seconds: 00:00-00:25\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: diatonic_harmony_in_D_major\nconfidence: high",
+      "elapsed_s": 18.6
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "raw_response": "claim: No, the song remains in the key of A major throughout; the B7 chord introduced around 00:14 serves as a secondary dominant (V7/V) resolving to E (V), rather than a modulation to a new key.\nevidence_span_seconds: 00:00-00:25\nmeasurement_or_tool_output: chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E\ntheory_rule_or_source_id: secondary_dominant_concept\nconfidence: high",
+      "elapsed_s": 38.96
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "raw_response": "claim: Yes, at around 00:13 (bar 9), the song modulates from A major to its relative minor key, F# minor.\nevidence_span_seconds: 00:00-00:25\nmeasurement_or_tool_output: chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m\ntheory_rule_or_source_id: Relative minor key modulation (A major -> F# minor)\nconfidence: high",
+      "elapsed_s": 16.11
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "Does the harmony stay in ONE key for the whole progression, or does it move to a NEW key partway through? If it moves, is the new key major or minor? Answer in one short sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "raw_response": "The harmony moves to a new key partway through the progression, and the new key is minor.",
+      "elapsed_s": 18.33
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E\n\nAccording to the tool report above, what chord is at bar 9, and what key do bars 9-16 center on? One sentence.",
+      "audio": null,
+      "raw_response": "At bar 9, the chord is B7, and bars 9\u201316 center on the key of E major.",
+      "elapsed_s": 3.28
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "Does the harmony stay in ONE key for the whole progression, or does it move to a NEW key partway through? If it moves, is the new key major or minor? Answer in one short sentence.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_Am.wav",
+      "raw_response": "The harmony moves to a new minor key partway through the progression.",
+      "elapsed_s": 20.68
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m\n\nAccording to the tool report above, what chord is at bar 9, and what key do bars 9-16 center on? One sentence.",
+      "audio": null,
+      "raw_response": "At bar 9, the chord is C#7, and bars 9\u201316 center on the key of F# minor.",
+      "elapsed_s": 2.96
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "raw_response": "claim: Yes, the song changes key from A major to E major starting at bar 9 (around 00:13).\n\nevidence_span_seconds: 00:13-00:25\n\nmeasurement_or_tool_output: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B7, bar13=E, bar14=E, bar15=A, bar16=E\n\ntheory_rule_or_source_id: n/a\n\nconfidence: high\n\n**Explanation:**\n1. **Tool Report Analysis:** Bars 1\u20138 rely exclusively on A, D, and E chords, which correspond to the I, IV, and V chords in A major. Starting at bar 9, the tool identifies B7, E, A, B7, E, E, A, E.\n2. **Audio Observation:** Through bar 8 (00:00\u201300:13), A major sounds clearly like the home key (tonic). At around 00:13 (bar 9), a B7 chord introduces a strong secondary dominant / V7-of-V sound that resolves directly to E, making E feel like the new tonic center for the remainder of the piece.\n3. **Synthesis:** Combining the tool output with the audible tonal center confirms a modulation from A major to E major at bar 9 (~00:13), where B7 acts as the dominant (V7) leading into the new tonic key of E major (I).",
+      "elapsed_s": 17.51
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m\n\nDoes this song change key partway through? If so, where, and what's it moving to? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/modulation/mod_scaled_v4_t-3_target_G.wav",
+      "raw_response": "claim: Yes, the song modulates from A major to F# minor starting at bar 9 (around 00:14).\n\nevidence_span_seconds: 00:13-00:25\n\nmeasurement_or_tool_output: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E, bar6=A, bar7=E, bar8=A, bar9=C#7, bar10=F#m, bar11=Bm, bar12=C#7, bar13=F#m, bar14=F#m, bar15=Bm, bar16=F#m\n\ntheory_rule_or_source_id: modulation_to_relative_minor\n\nconfidence: high\n\n**Explanation:**\n1. **Tool Report Analysis:** Bars 1\u20138 strictly use the A, D, and E major chords (the I, IV, and V chords of A major). Starting at bar 9, the chord progression shifts to C#7, F#m, Bm, C#7, and F#m (V7/vi - vi - ii - V7/vi - vi in A major, establishing F# minor as the new tonic center).\n2. **Audio Observation:** From 00:00 to 00:14, the harmony sounds distinctly major and stable around A. At approximately 00:14 (bar 9), a chromatic tension (C#7) enters, resolving to a distinctly minor tonal center (F# minor) at 00:16 that continues through the end of the clip.\n3. **Synthesis:** The tool report and audio perception are in full agreement. The introduction of C#7 (the dominant 7th of F#) at bar 9 serves as a secondary dominant modulating the song from A major into its relative minor key, F# minor.",
+      "elapsed_s": 15.84
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-3.6-flash",
+    "tag": "gemini36flash",
+    "ts": "2026-09-10T04:18:04Z"
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "item": {
+  "item_id": "cadgen_Fs_ii_036",
+  "home_key": "F# major",
+  "tool_report_a": "chord_report: bar5=F#, bar6=G#m, bar7=Db, bar8=F# | home_key=F# major | bar7=Db | bar8=F# | bar8_function=tonic (I) | bar8_pitches=F#,A#,C#",
+  "ground_truth_a": "authentic cadence (V-I)",
+  "tool_report_b": "chord_report: bar5=F#, bar6=G#m, bar7=Db, bar8=Ebm | home_key=F# major | bar7=Db | bar8=Ebm | bar8_function=submediant (vi) | bar8_pitches=Eb,Gb,Bb",
+  "ground_truth_b": "deceptive cadence (V-vi)"
+ },
+ "phenom": "cadence_depth",
+ "model": "generator",
+ "tag": "base_model",
+ "results": []
+}

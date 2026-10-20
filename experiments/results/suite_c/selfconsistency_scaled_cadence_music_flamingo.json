@@ -1,0 +1,1232 @@
+{
+  "cad_scaled_v0_t+0": {
+    "item": {
+      "item_id": "cad_scaled_v0_t+0",
+      "transpose": 0,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v0_t+0_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v0_t+0_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C",
+      "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=C, bar4=G, bar5=C, bar6=F, bar7=G, bar8=Am",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.39
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.47,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.38
+      }
+    ]
+  },
+  "cad_scaled_v0_t+3": {
+    "item": {
+      "item_id": "cad_scaled_v0_t+3",
+      "transpose": 3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v0_t+3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v0_t+3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: G# major\nfinal_chord: D# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G# major",
+          "stated_final": "D# major"
+        },
+        "elicit_elapsed_s": 0.52,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to D# major. theory_rule_or_source: The progression moves from G# major (the dominant of C# major) to D# major (the tonic of the home key), which is a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.56
+      }
+    ]
+  },
+  "cad_scaled_v0_t+6": {
+    "item": {
+      "item_id": "cad_scaled_v0_t+6",
+      "transpose": 6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v0_t+6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v0_t+6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.49,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  },
+  "cad_scaled_v0_t-3": {
+    "item": {
+      "item_id": "cad_scaled_v0_t-3",
+      "transpose": -3,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v0_t-3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v0_t-3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=A",
+      "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=F#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.63
+      }
+    ]
+  },
+  "cad_scaled_v0_t-6": {
+    "item": {
+      "item_id": "cad_scaled_v0_t-6",
+      "transpose": -6,
+      "variant": 0,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v0_t-6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v0_t-6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.49,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  },
+  "cad_scaled_v1_t+0": {
+    "item": {
+      "item_id": "cad_scaled_v1_t+0",
+      "transpose": 0,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v1_t+0_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v1_t+0_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=G, bar4=C, bar5=F, bar6=C, bar7=G, bar8=C",
+      "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=G, bar4=C, bar5=F, bar6=C, bar7=G, bar8=Am",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "cad_scaled_v1_t+3": {
+    "item": {
+      "item_id": "cad_scaled_v1_t+3",
+      "transpose": 3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v1_t+3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v1_t+3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=A#7, bar4=D#, bar5=G#, bar6=D#, bar7=A#7, bar8=D#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=A#7, bar4=D#, bar5=G#, bar6=D#, bar7=A#7, bar8=Cm",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.5,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: G# major\nfinal_chord: D# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G# major",
+          "stated_final": "D# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to D# major. theory_rule_or_source: The progression moves from G# major (the dominant of C# major) to D# major (the tonic of the home key), which is a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.55
+      }
+    ]
+  },
+  "cad_scaled_v1_t+6": {
+    "item": {
+      "item_id": "cad_scaled_v1_t+6",
+      "transpose": 6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v1_t+6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v1_t+6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=C#7, bar4=F#, bar5=B, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=C#7, bar4=F#, bar5=B, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.66
+      }
+    ]
+  },
+  "cad_scaled_v1_t-3": {
+    "item": {
+      "item_id": "cad_scaled_v1_t-3",
+      "transpose": -3,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v1_t-3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v1_t-3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=E7, bar4=A, bar5=D, bar6=A, bar7=E7, bar8=A",
+      "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=E7, bar4=A, bar5=D, bar6=A, bar7=E7, bar8=F#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.63
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.63
+      }
+    ]
+  },
+  "cad_scaled_v1_t-6": {
+    "item": {
+      "item_id": "cad_scaled_v1_t-6",
+      "transpose": -6,
+      "variant": 1,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v1_t-6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v1_t-6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=C#7, bar4=F#, bar5=B, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=C#7, bar4=F#, bar5=B, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  },
+  "cad_scaled_v2_t+0": {
+    "item": {
+      "item_id": "cad_scaled_v2_t+0",
+      "transpose": 0,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v2_t+0_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v2_t+0_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=C, bar2=G, bar3=F, bar4=C, bar5=G, bar6=C, bar7=G, bar8=C",
+      "tool_report_b": "chord_report: bar1=C, bar2=G, bar3=F, bar4=C, bar5=G, bar6=C, bar7=G, bar8=Am",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: G major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (G major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: G major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (G major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "cad_scaled_v2_t+3": {
+    "item": {
+      "item_id": "cad_scaled_v2_t+3",
+      "transpose": 3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v2_t+3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v2_t+3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=D#, bar2=A#7, bar3=G#, bar4=D#, bar5=A#7, bar6=D#, bar7=A#7, bar8=D#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=A#7, bar3=G#, bar4=D#, bar5=A#7, bar6=D#, bar7=A#7, bar8=Cm",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.5,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.3
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.3
+      }
+    ]
+  },
+  "cad_scaled_v2_t+6": {
+    "item": {
+      "item_id": "cad_scaled_v2_t+6",
+      "transpose": 6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v2_t+6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v2_t+6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#7, bar3=B, bar4=F#, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#7, bar3=B, bar4=F#, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: B major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "B major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (B major). theory_rule_or_source: The progression moves from the subdominant (F# major) to the dominant (B major), a classic authentic cadence that reinforces the tonal center. confidence: high",
+        "reason_elapsed_s": 1.37
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: C# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "C# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C# major).\ntheory_rule_or_source: The progression moves from the subdominant (F# major) to the tonic (C# major), a classic authentic cadence that provides a strong sense of resolution. The use of the dominant\u2011type chord (F# major) leading to the tonic (C# major) is a textbook example of this cadence.\nconfidence: high",
+        "reason_elapsed_s": 2.18
+      }
+    ]
+  },
+  "cad_scaled_v2_t-3": {
+    "item": {
+      "item_id": "cad_scaled_v2_t-3",
+      "transpose": -3,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v2_t-3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v2_t-3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=A, bar2=E7, bar3=D, bar4=A, bar5=E7, bar6=A, bar7=E7, bar8=A",
+      "tool_report_b": "chord_report: bar1=A, bar2=E7, bar3=D, bar4=A, bar5=E7, bar6=A, bar7=E7, bar8=F#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: E major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "E major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major). theory_rule_or_source: The progression moves from the dominant (E major) to the tonic (A major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.32
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.62
+      }
+    ]
+  },
+  "cad_scaled_v2_t-6": {
+    "item": {
+      "item_id": "cad_scaled_v2_t-6",
+      "transpose": -6,
+      "variant": 2,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v2_t-6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v2_t-6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#7, bar3=B, bar4=F#, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#7, bar3=B, bar4=F#, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: B major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "B major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (B major). theory_rule_or_source: The progression moves from the subdominant (F# major) to the dominant (B major), a classic authentic cadence that reinforces the tonal center. confidence: high",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: B major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "B major"
+        },
+        "elicit_elapsed_s": 0.49,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (B major). theory_rule_or_source: The progression moves from the subdominant (F# major) to the dominant (B major), a classic authentic cadence that reinforces the tonal center. confidence: high",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "cad_scaled_v3_t+0": {
+    "item": {
+      "item_id": "cad_scaled_v3_t+0",
+      "transpose": 0,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v3_t+0_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v3_t+0_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=C, bar2=G, bar3=C, bar4=F, bar5=G, bar6=C, bar7=G, bar8=C",
+      "tool_report_b": "chord_report: bar1=C, bar2=G, bar3=C, bar4=F, bar5=G, bar6=C, bar7=G, bar8=Am",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: G major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (G major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.37
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: G major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (G major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "cad_scaled_v3_t+3": {
+    "item": {
+      "item_id": "cad_scaled_v3_t+3",
+      "transpose": 3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v3_t+3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v3_t+3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=D#, bar2=A#7, bar3=D#, bar4=G#, bar5=A#7, bar6=D#, bar7=A#7, bar8=D#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=A#7, bar3=D#, bar4=G#, bar5=A#7, bar6=D#, bar7=A#7, bar8=Cm",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.5,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      }
+    ]
+  },
+  "cad_scaled_v3_t+6": {
+    "item": {
+      "item_id": "cad_scaled_v3_t+6",
+      "transpose": 6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v3_t+6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v3_t+6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#7, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#7, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: C# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "C# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C# major).\ntheory_rule_or_source: The progression moves from the subdominant (F# major) to the tonic (C# major), a classic authentic cadence that provides a strong sense of resolution. The use of the dominant\u2011type chord (F# major) leading to the tonic (C# major) is a textbook example of this cadence.\nconfidence: high",
+        "reason_elapsed_s": 2.2
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: C# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "C# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C# major).\ntheory_rule_or_source: The progression moves from the subdominant (F# major) to the tonic (C# major), a classic authentic cadence that provides a strong sense of resolution. The use of the dominant\u2011type chord (F# major) leading to the tonic (C# major) is a textbook example of this cadence.\nconfidence: high",
+        "reason_elapsed_s": 2.19
+      }
+    ]
+  },
+  "cad_scaled_v3_t-3": {
+    "item": {
+      "item_id": "cad_scaled_v3_t-3",
+      "transpose": -3,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v3_t-3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v3_t-3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=A, bar2=E7, bar3=A, bar4=D, bar5=E7, bar6=A, bar7=E7, bar8=A",
+      "tool_report_b": "chord_report: bar1=A, bar2=E7, bar3=A, bar4=D, bar5=E7, bar6=A, bar7=E7, bar8=F#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: E major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "E major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major). theory_rule_or_source: The progression moves from the dominant (E major) to the tonic (A major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.33
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: E major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "E major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major). theory_rule_or_source: The progression moves from the dominant (E major) to the tonic (A major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.32
+      }
+    ]
+  },
+  "cad_scaled_v3_t-6": {
+    "item": {
+      "item_id": "cad_scaled_v3_t-6",
+      "transpose": -6,
+      "variant": 3,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v3_t-6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v3_t-6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=C#7, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=C#7, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: B major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "B major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (B major). theory_rule_or_source: The progression moves from the subdominant (F# major) to the dominant (B major), a classic authentic cadence that reinforces the tonal center. confidence: high",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: C# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "C# major"
+        },
+        "elicit_elapsed_s": 0.51,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C# major).\ntheory_rule_or_source: The progression moves from the subdominant (F# major) to the tonic (C# major), a classic authentic cadence that provides a strong sense of resolution. The use of the dominant\u2011type chord (F# major) leading to the tonic (C# major) is a textbook example of this cadence.\nconfidence: high",
+        "reason_elapsed_s": 2.17
+      }
+    ]
+  },
+  "cad_scaled_v4_t+0": {
+    "item": {
+      "item_id": "cad_scaled_v4_t+0",
+      "transpose": 0,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t+0_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t+0_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=C, bar2=C, bar3=F, bar4=G, bar5=C, bar6=F, bar7=G, bar8=C",
+      "tool_report_b": "chord_report: bar1=C, bar2=C, bar3=F, bar4=G, bar5=C, bar6=F, bar7=G, bar8=Am",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "cad_scaled_v4_t+3": {
+    "item": {
+      "item_id": "cad_scaled_v4_t+3",
+      "transpose": 3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t+3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t+3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=D#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=D#, bar3=G#, bar4=A#7, bar5=D#, bar6=G#, bar7=A#7, bar8=Cm",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.5,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.5,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      }
+    ]
+  },
+  "cad_scaled_v4_t+6": {
+    "item": {
+      "item_id": "cad_scaled_v4_t+6",
+      "transpose": 6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t+6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t+6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=F#, bar3=B, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=F#, bar3=B, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F# major\nfinal_chord: B major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F# major",
+          "stated_final": "B major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (B major). theory_rule_or_source: The progression moves from the subdominant (F# major) to the dominant (B major), a classic authentic cadence that reinforces the tonal center. confidence: high",
+        "reason_elapsed_s": 1.37
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  },
+  "cad_scaled_v4_t-3": {
+    "item": {
+      "item_id": "cad_scaled_v4_t-3",
+      "transpose": -3,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t-3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t-3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=A",
+      "tool_report_b": "chord_report: bar1=A, bar2=A, bar3=D, bar4=E7, bar5=A, bar6=D, bar7=E7, bar8=F#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: A major\nfinal_chord: D major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "A major",
+          "stated_final": "D major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence.\ntheory_rule_or_source: The second-to-last chord (A major) moves to the final chord (D major), which is the tonic in the key of D major. This progression follows the classic authentic cadence pattern of V\u2077 \u2192 I, creating a strong sense of resolution.\nconfidence: high",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  },
+  "cad_scaled_v4_t-6": {
+    "item": {
+      "item_id": "cad_scaled_v4_t-6",
+      "transpose": -6,
+      "variant": 4,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v4_t-6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v4_t-6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=F#, bar3=B, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=F#, bar3=B, bar4=C#7, bar5=F#, bar6=B, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  },
+  "cad_scaled_v5_t+0": {
+    "item": {
+      "item_id": "cad_scaled_v5_t+0",
+      "transpose": 0,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v5_t+0_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v5_t+0_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant G7 resolves to the tonic C at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant G7 resolves to A minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=C, bar2=F, bar3=C, bar4=F, bar5=G, bar6=C, bar7=G, bar8=C",
+      "tool_report_b": "chord_report: bar1=C, bar2=F, bar3=C, bar4=F, bar5=G, bar6=C, bar7=G, bar8=Am",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: F major\nfinal_chord: C major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "F major",
+          "stated_final": "C major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (C major). theory_rule_or_source: The progression moves from the subdominant (F major) to the tonic (C major), a classic authentic cadence that provides a strong sense of resolution. confidence: high",
+        "reason_elapsed_s": 1.36
+      }
+    ]
+  },
+  "cad_scaled_v5_t+3": {
+    "item": {
+      "item_id": "cad_scaled_v5_t+3",
+      "transpose": 3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v5_t+3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v5_t+3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant A#7 resolves to the tonic D# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant A#7 resolves to C minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=G#, bar5=A#7, bar6=D#, bar7=A#7, bar8=D#",
+      "tool_report_b": "chord_report: bar1=D#, bar2=G#, bar3=D#, bar4=G#, bar5=A#7, bar6=D#, bar7=A#7, bar8=Cm",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D# major\nfinal_chord: G# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D# major",
+          "stated_final": "G# major"
+        },
+        "elicit_elapsed_s": 0.5,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to G# major. theory_rule_or_source: The progression moves from D# major (the dominant of G# major) to G# major (the tonic), which is a classic authentic cadence. confidence: high",
+        "reason_elapsed_s": 1.29
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: G# major\nfinal_chord: C minor",
+        "elicited_accuracy": {
+          "stated_second_to_last": "G# major",
+          "stated_final": "C minor"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is a deceptive cadence.\ntheory_rule_or_source: The second-to-last chord (G# major) is a chromatic mediant that does not resolve to the tonic (C minor), creating a sense of unresolved tension. The final chord (C minor) is the tonic, but the preceding G# major prevents a conventional resolution, which is characteristic of a deceptive cadence.\nconfidence: medium",
+        "reason_elapsed_s": 1.98
+      }
+    ]
+  },
+  "cad_scaled_v5_t+6": {
+    "item": {
+      "item_id": "cad_scaled_v5_t+6",
+      "transpose": 6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v5_t+6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v5_t+6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.66
+      }
+    ]
+  },
+  "cad_scaled_v5_t-3": {
+    "item": {
+      "item_id": "cad_scaled_v5_t-3",
+      "transpose": -3,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v5_t-3_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v5_t-3_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant E7 resolves to the tonic A at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant E7 resolves to F# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E7, bar6=A, bar7=E7, bar8=A",
+      "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=D, bar5=E7, bar6=A, bar7=E7, bar8=F#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.62
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: D major\nfinal_chord: A major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "D major",
+          "stated_final": "A major"
+        },
+        "elicit_elapsed_s": 0.46,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (A major).\ntheory_rule_or_source: The progression moves from the subdominant (D major) to the dominant (A major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.62
+      }
+    ]
+  },
+  "cad_scaled_v5_t-6": {
+    "item": {
+      "item_id": "cad_scaled_v5_t-6",
+      "transpose": -6,
+      "variant": 5,
+      "audio_a": "stimuli/suite_c/cadence/cad_scaled_v5_t-6_authentic.wav",
+      "audio_b": "stimuli/suite_c/cadence/cad_scaled_v5_t-6_deceptive.wav",
+      "ground_truth_a": "authentic cadence (V7-I): the dominant C#7 resolves to the tonic F# at bar 8",
+      "ground_truth_b": "deceptive cadence (V7-vi): the dominant C#7 resolves to D# minor (vi) instead of the tonic at bar 8",
+      "tool_report_a": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=F#",
+      "tool_report_b": "chord_report: bar1=F#, bar2=B, bar3=F#, bar4=B, bar5=C#7, bar6=F#, bar7=C#7, bar8=D#m",
+      "bar8_span": [
+        10.75,
+        12.25
+      ]
+    },
+    "results": [
+      {
+        "version": "a",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      },
+      {
+        "version": "b",
+        "elicited_raw": "second_to_last_chord: B major\nfinal_chord: F# major",
+        "elicited_accuracy": {
+          "stated_second_to_last": "B major",
+          "stated_final": "F# major"
+        },
+        "elicit_elapsed_s": 0.48,
+        "reasoned_raw": "claim: This is an authentic cadence resolving to the tonic (F# major).\ntheory_rule_or_source: The progression moves from the subdominant (B major) to the dominant (F# major), a classic authentic cadence that reinforces the tonal center. The confidence level is medium, based on the description of the chords alone.",
+        "reason_elapsed_s": 1.67
+      }
+    ]
+  }
+}

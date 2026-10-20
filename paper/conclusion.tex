@@ -1,0 +1,6 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+Audio-language models placed downstream of MIR tools copy a stated conclusion reliably and derive one poorly. Three takeaways follow. First, the failure is ordered by reasoning distance, not by surface form: one elementary step already costs up to 43 points, and the collapse depth differs by task. Second, it is not a knowledge gap at the first step, since every model answers the required fact perfectly when asked alone; at deeper steps a genuine gap (chord spelling) is mixed in for every model, frontier included. Third, the failure has two mechanisms: for modulation the conclusion is never formed, for structure it is formed and lost, and only the second is even in principle recoverable by prompting. A frontier model that reasons before answering closes most of the gap, so the missing ingredient is computation at inference time, not information. For system builders the recommendation is immediate: have the tool deliver the conclusion, and label every measurement it emits.
+
+Next, we will extend the ladder and the mechanistic probes to the remaining tasks and to the Flamingo models, replace the synthetic battery with annotated real-recording corpora (DCML, Bach chorales) to reach thousands of independent items, and test whether short, targeted fine-tuning on derivation chains moves the collapse point.

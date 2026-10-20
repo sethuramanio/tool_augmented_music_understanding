@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "05_BN2-166-Ab_solo",
+    "question": "chord",
+    "ground_truth": "C#:min",
+    "true_key": "Ab minor",
+    "annotation": "annotation_report -- key: Ab minor | chords: 0.0s:C#:min, 0.0s:C#:min9/5, 1.4s:F#:7, 1.4s:F#:7(13,*5)/1, 2.9s:B:maj, 2.9s:B:maj7/1, 4.3s:E:maj, 4.3s:E:maj7(*1)/5, 5.8s:A#:hdim7, 5.8s:A#:hdim7/1, 7.2s:D#:7, 7.2s:D#:7(b9,*5)/1, 8.7s:G#:aug(b7)/1, 8.7s:G#:min, 11.6s:C#:min, 11.6s:C#:min9(*5)/1, 13.0s:F#:7, 13.0s:F#:7(13,*5)/1, 14.5s:B:maj, 14.5s:B:maj7/1, 15.9s:E:maj, 15.9s:E:maj7/1, 17.3s:A#:hdim7, 17.3s:A#:hdim7/1",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 11.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/05_BN2-166-Ab_solo_mic.wav",
+      "raw_response": "E major",
+      "elapsed_s": 0.26
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: Ab minor | chords: 0.0s:C#:min, 0.0s:C#:min9/5, 1.4s:F#:7, 1.4s:F#:7(13,*5)/1, 2.9s:B:maj, 2.9s:B:maj7/1, 4.3s:E:maj, 4.3s:E:maj7(*1)/5, 5.8s:A#:hdim7, 5.8s:A#:hdim7/1, 7.2s:D#:7, 7.2s:D#:7(b9,*5)/1, 8.7s:G#:aug(b7)/1, 8.7s:G#:min, 11.6s:C#:min, 11.6s:C#:min9(*5)/1, 13.0s:F#:7, 13.0s:F#:7(13,*5)/1, 14.5s:B:maj, 14.5s:B:maj7/1, 15.9s:E:maj, 15.9s:E:maj7/1, 17.3s:A#:hdim7, 17.3s:A#:hdim7/1\n\nWhat chord is being played at 11.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/05_BN2-166-Ab_solo_mic.wav",
+      "raw_response": "C# minor",
+      "elapsed_s": 0.32
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: Ab minor | chords: 0.0s:C#:min, 0.0s:C#:min9/5, 1.4s:F#:7, 1.4s:F#:7(13,*5)/1, 2.9s:B:maj, 2.9s:B:maj7/1, 4.3s:E:maj, 4.3s:E:maj7(*1)/5, 5.8s:A#:hdim7, 5.8s:A#:hdim7/1, 7.2s:D#:7, 7.2s:D#:7(b9,*5)/1, 8.7s:G#:aug(b7)/1, 8.7s:G#:min, 11.6s:C#:min, 11.6s:C#:min9(*5)/1, 13.0s:F#:7, 13.0s:F#:7(13,*5)/1, 14.5s:B:maj, 14.5s:B:maj7/1, 15.9s:E:maj, 15.9s:E:maj7/1, 17.3s:A#:hdim7, 17.3s:A#:hdim7/1\n\nWhat chord is being played at 11.9 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "C#:min",
+      "elapsed_s": 0.13
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 11.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/workspace/guitarset/audio_mic/05_BN2-166-Ab_solo_mic.wav",
+      "raw_response": "G#:maj",
+      "elapsed_s": 0.3
+    }
+  ],
+  "meta": {
+    "model": "qwen",
+    "ts": "2026-09-03T08:18:22Z"
+  }
+}

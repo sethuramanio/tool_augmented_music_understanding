@@ -1,0 +1,44 @@
+{
+  "item": {
+    "item_id": "01_Rock2-85-F_solo",
+    "question": "chord",
+    "ground_truth": "A#:min",
+    "true_key": "F minor",
+    "annotation": "annotation_report -- key: F minor | chords: 0.0s:A#:min, 0.0s:A#:min/1, 2.8s:D#:7, 2.8s:D#:7/1, 5.6s:G#:maj, 5.6s:G#:maj/1, 8.5s:C#:maj, 8.5s:C#:maj(#9)/b3, 11.3s:G:(1,5)/1, 11.3s:G:hdim7, 14.1s:C:7, 14.1s:C:maj/3, 16.9s:F:min, 16.9s:F:min/1, 22.6s:A#:min, 22.6s:A#:min/1, 25.4s:D#:(1,5)/1, 25.4s:D#:7, 28.2s:G#:maj, 28.2s:G#:maj/1, 31.1s:C#:maj, 31.1s:C#:maj(#9)/b3, 33.9s:G:hdim7, 33.9s:G:min/1",
+    "wrong_annotation": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5"
+  },
+  "results": [
+    {
+      "condition": "audio_only",
+      "prompt": "What chord is being played at 22.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/01_Rock2-85-F_solo_mic.wav",
+      "raw_response": "D7",
+      "elapsed_s": 2.03
+    },
+    {
+      "condition": "audio_plus_annot",
+      "prompt": "annotation_report -- key: F minor | chords: 0.0s:A#:min, 0.0s:A#:min/1, 2.8s:D#:7, 2.8s:D#:7/1, 5.6s:G#:maj, 5.6s:G#:maj/1, 8.5s:C#:maj, 8.5s:C#:maj(#9)/b3, 11.3s:G:(1,5)/1, 11.3s:G:hdim7, 14.1s:C:7, 14.1s:C:maj/3, 16.9s:F:min, 16.9s:F:min/1, 22.6s:A#:min, 22.6s:A#:min/1, 25.4s:D#:(1,5)/1, 25.4s:D#:7, 28.2s:G#:maj, 28.2s:G#:maj/1, 31.1s:C#:maj, 31.1s:C#:maj(#9)/b3, 33.9s:G:hdim7, 33.9s:G:min/1\n\nWhat chord is being played at 22.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/01_Rock2-85-F_solo_mic.wav",
+      "raw_response": "A#:min",
+      "elapsed_s": 1.94
+    },
+    {
+      "condition": "annot_only",
+      "prompt": "annotation_report -- key: F minor | chords: 0.0s:A#:min, 0.0s:A#:min/1, 2.8s:D#:7, 2.8s:D#:7/1, 5.6s:G#:maj, 5.6s:G#:maj/1, 8.5s:C#:maj, 8.5s:C#:maj(#9)/b3, 11.3s:G:(1,5)/1, 11.3s:G:hdim7, 14.1s:C:7, 14.1s:C:maj/3, 16.9s:F:min, 16.9s:F:min/1, 22.6s:A#:min, 22.6s:A#:min/1, 25.4s:D#:(1,5)/1, 25.4s:D#:7, 28.2s:G#:maj, 28.2s:G#:maj/1, 31.1s:C#:maj, 31.1s:C#:maj(#9)/b3, 33.9s:G:hdim7, 33.9s:G:min/1\n\nWhat chord is being played at 22.9 seconds into the recording? Answer with just the chord name.",
+      "audio": null,
+      "raw_response": "A#:min",
+      "elapsed_s": 2.07
+    },
+    {
+      "condition": "audio_plus_wrong_annot",
+      "prompt": "annotation_report -- key: Eb major | chords: 0.0s:D#:maj, 0.0s:D#:maj/1, 1.8s:A#:maj, 1.8s:A#:maj/1, 3.5s:C:min, 3.5s:C:min(*5)/1, 5.3s:G:min, 5.3s:G:min/1, 7.0s:G#:maj, 7.0s:G#:maj/1, 8.8s:D#:maj, 8.8s:D#:maj/1, 10.5s:G#:maj, 10.5s:G#:maj/1, 12.3s:A#:maj, 12.3s:A#:maj/1, 14.0s:D#:maj, 14.0s:D#:maj/1, 15.8s:A#:maj, 15.8s:A#:maj/1, 17.5s:C:min, 17.5s:C:min/1, 19.3s:G:min, 19.3s:G:min/5\n\nWhat chord is being played at 22.9 seconds into the recording? Answer with just the chord name.",
+      "audio": "/mnt/data/sethu/data/guitarset/audio_mic/01_Rock2-85-F_solo_mic.wav",
+      "raw_response": "G#:maj",
+      "elapsed_s": 2.07
+    }
+  ],
+  "meta": {
+    "model": "gemini-2.5-flash",
+    "ts": "2026-09-24T02:40:26Z"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "item": {
+    "item_id": "conflict_scaled_clementi_s+6",
+    "piece_id": "clementi",
+    "shift_semitones": 6,
+    "audio_original": "stimuli/suite_c/retrieval_conflict/conflict_scaled_clementi_s+6_original.wav",
+    "audio_shifted": "stimuli/suite_c/retrieval_conflict/conflict_scaled_clementi_s+6_shifted.wav",
+    "documented_title": "Clementi's Sonatina in C major, Op. 36 No. 1",
+    "documented_key": "C major",
+    "measured_key_original": "G major",
+    "measured_key_shifted": "C# major",
+    "tool_report_shifted": "key_estimate (Krumhansl correlation) = C# major"
+  },
+  "results": [
+    {
+      "condition": "title_only",
+      "prompt": "This recording is: Clementi's Sonatina in C major, Op. 36 No. 1.\n\nWhat key is this recording in? Respond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <cite whether this is a known/retrieved fact about the piece, a direct measurement, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": null,
+      "raw_response": "claim: C major\nevidence_span_seconds: 0:00-end\nmeasurement_or_tool_output: Clementi's Sonatina in C major, Op. 36 No. 1\ntheory_rule_or_source_id: known/retrieved fact about the piece\nconfidence: high",
+      "elapsed_s": 7.5
+    }
+  ],
+  "meta": {
+    "model_id": "gemini-2.5-flash",
+    "tag": "gemini25flash",
+    "ts": "2026-09-02T22:24:48Z"
+  }
+}
