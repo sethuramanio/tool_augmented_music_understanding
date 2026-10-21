@@ -61,7 +61,7 @@ experiments/
   genmodel/     generation-side probes
 paper/          LaTeX source, figures, and refs for the submission
 notes/          handoff notes, PINNED_NUMBERS.md (every number in the paper, with its source file)
-web/            the project page (self-contained index.html + figures)
+docs/           the public project page, served at GitHub Pages
 ```
 
 ## Reproducing
