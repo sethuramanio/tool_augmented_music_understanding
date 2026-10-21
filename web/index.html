@@ -12,7 +12,11 @@
   --line:#dbdbdb; --line-soft:#ededed;
   --bg:#ffffff; --bg-soft:#fafafa; --dark:#363636; --link:#3273dc;
   --good:#1f7a3f; --warn:#9a6700; --bad:#b4332a;
-  --a1:#0f6cbd; --a2:#e84a27; --a3:#6b7280; --a4:#5aa25f;
+  --a1:#9E1B32; --a1-bg:#f8eaec;   /* IIT Madras  */
+  --a2:#E84A27; --a2-bg:#fdece6;   /* UIUC        */
+  --a3:#5A6472; --a3-bg:#eef0f3;   /* Independent */
+  --a4:#C77A04; --a4-bg:#fdf4e2;   /* Amazon      */
+  --a5:#1A73E8; --a5-bg:#e9f1fe;   /* Google      */
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -54,6 +58,13 @@ hr.rule{border:0;border-top:1px solid var(--line-soft);margin:0}
 .publication-authors .author-block{white-space:nowrap;margin-right:.12rem}
 .publication-authors sup{font-size:.72em;font-weight:700}
 .affil-line{font-size:.95rem;margin-top:.5rem}
+.affil-chips{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-top:.95rem}
+.affil-chip{
+  display:inline-flex;align-items:baseline;gap:.26rem;
+  font-size:.82rem;font-weight:600;line-height:1;
+  padding:.33rem .7rem;border-radius:999px;border:1px solid;
+}
+.affil-chip sup{font-size:.78em;font-weight:700}
 .note-line{font-size:.9rem;color:var(--muted);margin-top:.9rem}
 
 .publication-links{margin-top:1.7rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
@@ -232,16 +243,18 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
             <span class="author-block">Rupali Rajesh<sup style="color:var(--a1)">*,1</sup>,</span>
             <span class="author-block">Sethuraman T V<sup style="color:var(--a2)">*,2</sup>,</span>
             <span class="author-block">Savya Khosla<sup style="color:var(--a2)">2</sup>,</span>
+            <span class="author-block">Srinidhi Sunkara<sup style="color:var(--a5)">5</sup>,</span>
             <span class="author-block">Aditya Shanmugham<sup style="color:var(--a4)">4</sup>,</span>
             <span class="author-block">Rohan Maheshwari<sup style="color:var(--a3)">3</sup>,</span>
             <span class="author-block">Derek Hoiem<sup style="color:var(--a2)">2</sup></span>
           </div>
 
-          <div class="publication-authors affil-line">
-            <span class="author-block"><sup style="color:var(--a1)">1</sup>IIT Madras,</span>
-            <span class="author-block"><sup style="color:var(--a2)">2</sup>UIUC,</span>
-            <span class="author-block"><sup style="color:var(--a3)">3</sup>Independent,</span>
-            <span class="author-block"><sup style="color:var(--a4)">4</sup>Amazon Science</span>
+          <div class="affil-chips">
+            <span class="affil-chip" style="color:var(--a1);background:var(--a1-bg);border-color:var(--a1)"><sup>1</sup>IIT Madras</span>
+            <span class="affil-chip" style="color:var(--a2);background:var(--a2-bg);border-color:var(--a2)"><sup>2</sup>UIUC</span>
+            <span class="affil-chip" style="color:var(--a3);background:var(--a3-bg);border-color:var(--a3)"><sup>3</sup>Independent</span>
+            <span class="affil-chip" style="color:var(--a4);background:var(--a4-bg);border-color:var(--a4)"><sup>4</sup>Amazon Science</span>
+            <span class="affil-chip" style="color:var(--a5);background:var(--a5-bg);border-color:var(--a5)"><sup>5</sup>Google</span>
           </div>
 
           <div class="note-line"><span class="author-block">*Equal contribution</span></div>
@@ -789,7 +802,8 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
   title     = {Derivation Depth Exposes Reasoning Failures in
                Tool-Augmented Music Analysis},
   author    = {Rajesh, Rupali and T V, Sethuraman and Khosla, Savya and
-               Shanmugham, Aditya and Maheshwari, Rohan and Hoiem, Derek},
+               Sunkara, Srinidhi and Shanmugham, Aditya and
+               Maheshwari, Rohan and Hoiem, Derek},
   booktitle = {ICASSP},
   year      = {2026},
 }</code></pre>

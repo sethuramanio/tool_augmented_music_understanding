@@ -1,8 +1,8 @@
 # Derivation Depth Exposes Reasoning Failures in Tool-Augmented Music Analysis
 
-Rupali Rajesh<sup>1\*</sup>, Sethuraman T V<sup>2\*</sup>, Savya Khosla<sup>2</sup>, Aditya Shanmugham<sup>4</sup>, Rohan Maheshwari<sup>3</sup>, Derek Hoiem<sup>2</sup>
+Rupali Rajesh<sup>1\*</sup>, Sethuraman T V<sup>2\*</sup>, Savya Khosla<sup>2</sup>, Srinidhi Sunkara<sup>5</sup>, Aditya Shanmugham<sup>4</sup>, Rohan Maheshwari<sup>3</sup>, Derek Hoiem<sup>2</sup>
 
-<sup>1</sup>IIT Madras &middot; <sup>2</sup>UIUC &middot; <sup>3</sup>Independent &middot; <sup>4</sup>Amazon Science &middot; <sup>\*</sup>Equal contribution
+<sup>1</sup>IIT Madras &middot; <sup>2</sup>UIUC &middot; <sup>3</sup>Independent &middot; <sup>4</sup>Amazon Science &middot; <sup>5</sup>Google &middot; <sup>\*</sup>Equal contribution
 
 ---
 
