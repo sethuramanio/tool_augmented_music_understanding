@@ -1,0 +1,40 @@
+{
+ "item": {
+  "item_id": "modgen_Ds_V_iii_039",
+  "home_key": "Eb major",
+  "tool_report_a": "chord_report: bar1=Eb, bar2=Ab, bar3=Eb, bar4=Bb, bar5=Eb, bar6=Ab, bar7=Bb, bar8=Eb, bar9=F7, bar10=Bb, bar11=Eb, bar12=F, bar13=Bb, bar14=Eb, bar15=Bb, bar16=F | target_key=Bb major | pivot_bar9=F7 | pivot_pitches=F,A,C,Eb | home_key=Eb major | relationship=V",
+  "ground_truth_a": "modulates from Eb major to Bb major at bar 9 (pivot F7 = V7/V)",
+  "audio_a": "stimuli/suite_gen/modgen_Ds_V_iii_039_a.wav",
+  "tool_report_b": "chord_report: bar1=Eb, bar2=Ab, bar3=Eb, bar4=Bb, bar5=Eb, bar6=Ab, bar7=Bb, bar8=Eb, bar9=D7, bar10=Gm, bar11=Cm, bar12=D, bar13=Gm, bar14=Cm, bar15=Gm, bar16=D | target_key=G minor | pivot_bar9=D7 | pivot_pitches=D,F#,A,C | home_key=Eb major | relationship=iii",
+  "ground_truth_b": "modulates from Eb major to G minor at bar 9 (pivot D7 = V7/iii)",
+  "audio_b": "stimuli/suite_gen/modgen_Ds_V_iii_039_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen3omni_instruct",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key at bar 9, and the new key is minor."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to the key of C major at bar 9, as indicated by the pivot chord D7."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to the key of C major, as the pitches D, F#, A, and C in bar 9 suggest a C major seventh chord, which is a secondary dominant leading to F major, but the presence of F# indicates a modulation to a key with an F# (such as G major or E minor), however, given the home key of Eb major, the most likely interpretation is a modulation to the key of C major, which is a common modulation from Eb major via the circle of fifths."
+  }
+ ]
+}

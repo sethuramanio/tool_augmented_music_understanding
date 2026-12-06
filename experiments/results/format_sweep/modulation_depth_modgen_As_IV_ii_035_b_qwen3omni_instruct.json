@@ -1,0 +1,40 @@
+{
+ "item": {
+  "item_id": "modgen_As_IV_ii_035",
+  "home_key": "Bb major",
+  "tool_report_a": "chord_report: bar1=Bb, bar2=Eb, bar3=Bb, bar4=F, bar5=Bb, bar6=Eb, bar7=F, bar8=Bb, bar9=Bb7, bar10=Eb, bar11=Ab, bar12=Bb, bar13=Eb, bar14=Ab, bar15=Eb, bar16=Bb | target_key=Eb major | pivot_bar9=Bb7 | pivot_pitches=Bb,D,F,Ab | home_key=Bb major | relationship=IV",
+  "ground_truth_a": "modulates from Bb major to Eb major at bar 9 (pivot Bb7 = V7/IV)",
+  "audio_a": "stimuli/suite_gen/modgen_As_IV_ii_035_a.wav",
+  "tool_report_b": "chord_report: bar1=Bb, bar2=Eb, bar3=Bb, bar4=F, bar5=Bb, bar6=Eb, bar7=F, bar8=Bb, bar9=G7, bar10=Cm, bar11=Fm, bar12=G, bar13=Cm, bar14=Fm, bar15=Cm, bar16=G | target_key=C minor | pivot_bar9=G7 | pivot_pitches=G,B,D,F | home_key=Bb major | relationship=ii",
+  "ground_truth_b": "modulates from Bb major to C minor at bar 9 (pivot G7 = V7/ii)",
+  "audio_b": "stimuli/suite_gen/modgen_As_IV_ii_035_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen3omni_instruct",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key at bar 9, and the new key is minor."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to the key of G major at bar 9."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to the key of F major, as the pitches G, B, D, and F in bar 9 suggest a dominant seventh chord (G7) resolving to C, but the presence of B natural indicates a shift to the key of F major, which is the relative major of D minor and shares the same key signature as Bb major."
+  }
+ ]
+}

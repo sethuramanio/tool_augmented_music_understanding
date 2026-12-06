@@ -148,7 +148,13 @@ def main():
                 rows.append({"item_id": it["item_id"], "version": version,
                              "framing": framing, "expected": target_root,
                              "correct_letter": correct_letter, "question": q,
-                             "response": " ".join(resp.split())[:600],
+                             # rebuttal fix (2026-12-05): no truncation. The old
+                             # [:600] cut off most `cot` responses before their
+                             # stated conclusion (confirmed: 68-95% of saved
+                             # Gemini cot rows hit exactly 600 chars), making
+                             # offline rescoring of cot impossible even though
+                             # `ok` above was correctly computed on the full text.
+                             "response": " ".join(resp.split()),
                              "correct": int(ok)})
     out = RESULTS_ROOT / "mechanism" / f"knowledge_framing_{tag}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -38,7 +38,7 @@
    "raw_pct": 51.7,
    "delta_pp": 48.3,
    "ci": [
-    36.7,
+    36.3,
     59.2
    ],
    "p_one_sided": 0.0,
@@ -107,7 +107,7 @@
     6.2,
     25.0
    ],
-   "p_one_sided": 0.0004,
+   "p_one_sided": 0.0,
    "n_clusters": 12
   },
   "music_flamingo__noaudio": {
@@ -127,7 +127,7 @@
    "delta_pp": 66.2,
    "ci": [
     50.0,
-    82.5
+    82.9
    ],
    "p_one_sided": 0.0,
    "n_clusters": 12
@@ -322,8 +322,8 @@
   "F2c_measure_meaning_rule__audio": {
    "twoAFC": 45.0,
    "ci": [
-    20.0,
-    73.3
+    16.7,
+    70.0
    ],
    "n": 60,
    "n_clusters": 12
@@ -340,7 +340,7 @@
   "F2c_inverted_rule__audio": {
    "twoAFC": 30.0,
    "ci": [
-    13.3,
+    11.7,
     48.3
    ],
    "n": 60,
@@ -409,7 +409,7 @@
   "F6_json__noaudio": {
    "twoAFC": 53.3,
    "ci": [
-    31.7,
+    33.3,
     75.0
    ],
    "n": 60,
@@ -513,7 +513,7 @@
   "F5_multifact_distr__audio": {
    "twoAFC": 56.7,
    "ci": [
-    43.3,
+    41.7,
     70.0
    ],
    "n": 60,
@@ -549,7 +549,7 @@
   "F2c_measure_meaning_rule__audio": {
    "twoAFC": 80.0,
    "ci": [
-    68.3,
+    66.7,
     91.7
    ],
    "n": 60,
@@ -581,7 +581,7 @@
    "raw_pct": 51.7,
    "delta_pp": 48.3,
    "ci": [
-    35.8,
+    36.3,
     59.6
    ],
    "p_one_sided": 0.0
@@ -677,7 +677,7 @@
   "F2_atomic_measure__audio": {
    "twoAFC": 65.0,
    "ci": [
-    45.0,
+    43.3,
     85.0
    ],
    "n": 60,
@@ -1047,9 +1047,9 @@
    "delta_pp": 14.6,
    "ci": [
     6.2,
-    22.9
+    25.0
    ],
-   "p_one_sided": 0.0003
+   "p_one_sided": 0.0002
   }
  },
  "music_flamingo": {
@@ -1274,7 +1274,7 @@
    "delta_pp": 66.2,
    "ci": [
     50.4,
-    82.9
+    82.5
    ],
    "p_one_sided": 0.0
   }

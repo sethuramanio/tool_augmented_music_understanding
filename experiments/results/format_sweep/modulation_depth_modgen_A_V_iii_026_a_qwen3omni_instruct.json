@@ -1,0 +1,40 @@
+{
+ "item": {
+  "item_id": "modgen_A_V_iii_026",
+  "home_key": "A major",
+  "tool_report_a": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E, bar5=A, bar6=D, bar7=E, bar8=A, bar9=B7, bar10=E, bar11=A, bar12=B, bar13=E, bar14=A, bar15=E, bar16=B | target_key=E major | pivot_bar9=B7 | pivot_pitches=B,D#,F#,A | home_key=A major | relationship=V",
+  "ground_truth_a": "modulates from A major to E major at bar 9 (pivot B7 = V7/V)",
+  "audio_a": "stimuli/suite_gen/modgen_A_V_iii_026_a.wav",
+  "tool_report_b": "chord_report: bar1=A, bar2=D, bar3=A, bar4=E, bar5=A, bar6=D, bar7=E, bar8=A, bar9=G#7, bar10=C#m, bar11=F#m, bar12=Ab, bar13=C#m, bar14=F#m, bar15=C#m, bar16=Ab | target_key=C# minor | pivot_bar9=G#7 | pivot_pitches=G#,B#,D#,F# | home_key=A major | relationship=iii",
+  "ground_truth_b": "modulates from A major to C# minor at bar 9 (pivot G#7 = V7/iii)",
+  "audio_b": "stimuli/suite_gen/modgen_A_V_iii_026_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen3omni_instruct",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to a new key at bar 9, and the new key is major."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to E major, which is a major key."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to the key of E major at bar 9, as indicated by the B7 chord acting as a dominant leading to the new key."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to the key of D major, which is a major key."
+  }
+ ]
+}

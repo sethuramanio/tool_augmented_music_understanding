@@ -46,22 +46,20 @@ sys.path.insert(0, str(EXP))
 from musicprobe.config import RESULTS_ROOT  # noqa: E402
 from eval_format_sweep import FMT, build_prompt, QUESTION  # noqa: E402
 from score_format_sweep import is_correct  # noqa: E402
+# (rebuttal fix, 2026-12-05) R2-M5, second model: reuse the verified loader.
+from logit_lens_ladder import load_model as _load_model, MODEL_NAMES  # noqa: E402
 
-MODEL_NAME = "Qwen/Qwen2.5-Omni-7B"
 PHENOM = "modulation_depth"
 FAIL_FMT = "d2_pivot_chord"
 DONOR_FMT = "d0_verdict"   # see --donor; d2r was measured and has NO gap to give
 MAX_NEW = 60
 
 
-def load():
-    import torch
-    from transformers import Qwen2_5OmniForConditionalGeneration, AutoProcessor
-    proc = AutoProcessor.from_pretrained(MODEL_NAME)
-    model = Qwen2_5OmniForConditionalGeneration.from_pretrained(
-        MODEL_NAME, torch_dtype="auto", device_map="auto").eval()
-    thinker = getattr(model, "thinker", model)
+def load(which="qwen"):
+    model, proc, thinker, _lm_head, _norm = _load_model(which)
     inner = getattr(thinker, "model", thinker)
+    if not hasattr(inner, "layers") and hasattr(inner, "language_model"):
+        inner = inner.language_model
     layers = inner.layers
     return model, proc, thinker, layers
 
@@ -75,6 +73,7 @@ def prompt_text(proc, phenom, fmt_string):
 def main():
     import torch
     ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default="qwen", choices=list(MODEL_NAMES))
     ap.add_argument("--layers", default="8,12,16,20,24,27")
     ap.add_argument("--scale", type=float, default=1.0)
     ap.add_argument("--limit", type=int, default=None)
@@ -85,6 +84,18 @@ def main():
     # the default patches the VERDICT direction, not a rule direction. Pass
     # --donor d2r_pivot_chord_rule to run the original (expected null) version.
     ap.add_argument("--donor", default=DONOR_FMT)
+    # rebuttal fix (2026-12-05), Reviewer 7111-M5: the original leave-one-out
+    # mean pooled over BOTH versions (major-target and minor-target items).
+    # For modulation those are opposite answers, so the component of the
+    # diff vector that encodes WHICH mode is correct has opposite sign
+    # between the two classes and cancels in the pooled average -- the
+    # patched vector could only ever carry whatever is common to both
+    # classes (e.g. "a verdict was given"), never the mode itself. Default
+    # is now per-class (leave-one-out within the SAME version only);
+    # --pooled reproduces the original (expected-null) behaviour for
+    # comparison.
+    ap.add_argument("--pooled", action="store_true",
+                     help="old behaviour: average the diff vector over both classes")
     a = ap.parse_args()
     want_layers = [int(x) for x in a.layers.split(",")]
     donor_fmt = a.donor      # local: DONOR_FMT is only the argparse default
@@ -96,7 +107,7 @@ def main():
         items = items[:a.limit]
     print(f"{len(items)} items", flush=True)
 
-    model, proc, thinker, layers = load()
+    model, proc, thinker, layers = load(a.model)
     tok = proc.tokenizer
     n_layers = len(layers)
     print(f"{n_layers} decoder layers", flush=True)
@@ -145,9 +156,11 @@ def main():
                 return out + scale * v.to(out.dtype)
             handle = layers[layer].register_forward_hook(hook)
         inp = tok(text, return_tensors="pt").to(model.device)
+        gen_kwargs = {"max_new_tokens": MAX_NEW, "do_sample": False}
+        if a.model == "qwen":
+            gen_kwargs["return_audio"] = False  # AF3 doesn't accept this kwarg
         with torch.no_grad():
-            o = model.generate(**inp, max_new_tokens=MAX_NEW, do_sample=False,
-                               return_audio=False)
+            o = model.generate(**inp, **gen_kwargs)
         if isinstance(o, tuple):
             o = o[0]
         if handle is not None:
@@ -168,9 +181,14 @@ def main():
                 text = prompt_text(proc, PHENOM, fmts[FAIL_FMT])
                 resp = gen(text)
             else:
-                # leave-one-out mean: never use this item's own difference
+                # leave-one-out mean: never use this item's own difference.
+                # Per-class (default): only average over items of the SAME
+                # version, so the vector carries the direction specific to
+                # THIS item's correct answer rather than cancelling across
+                # major/minor. --pooled restores the original behaviour.
                 others = [o["diff"][layer] for o in recs
-                          if o["item_id"] != r["item_id"]]
+                          if o["item_id"] != r["item_id"]
+                          and (a.pooled or o["version"] == version)]
                 v = torch.stack(others).mean(0)
                 text = prompt_text(proc, PHENOM, fmts[FAIL_FMT])
                 resp = gen(text, layer=layer, vec=v, scale=a.scale)
@@ -187,7 +205,9 @@ def main():
     # silently replaced an earlier one's data -- the verdict-donor result was
     # overwritten by the null-donor run and a figure built from the CSV then
     # mislabelled the null as the verdict. Key the file by donor and scale.
-    p = out_dir / f"rule_vector_patch_{donor_fmt}_s{a.scale:g}.csv"
+    tagp = "_pooled" if a.pooled else "_perclass"
+    model_tag = "" if a.model == "qwen" else f"_{a.model}"
+    p = out_dir / f"rule_vector_patch_{donor_fmt}_s{a.scale:g}{tagp}{model_tag}.csv"
     with open(p, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out_rows[0].keys()))
         w.writeheader()

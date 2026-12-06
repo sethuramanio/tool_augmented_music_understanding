@@ -1,0 +1,962 @@
+[
+ {
+  "stimulus_id": "tempo_bpm/tempo_000",
+  "condition": "with_audio",
+  "truth_bpm": 140.8,
+  "guess_bpm": 120.0,
+  "abs_error": 20.80000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_000",
+  "condition": "no_audio",
+  "truth_bpm": 140.8,
+  "guess_bpm": 120.0,
+  "abs_error": 20.80000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_001",
+  "condition": "with_audio",
+  "truth_bpm": 146.8,
+  "guess_bpm": 120.0,
+  "abs_error": 26.80000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_001",
+  "condition": "no_audio",
+  "truth_bpm": 146.8,
+  "guess_bpm": 120.0,
+  "abs_error": 26.80000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_002",
+  "condition": "with_audio",
+  "truth_bpm": 125.4,
+  "guess_bpm": 120.0,
+  "abs_error": 5.400000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_002",
+  "condition": "no_audio",
+  "truth_bpm": 125.4,
+  "guess_bpm": 120.0,
+  "abs_error": 5.400000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_003",
+  "condition": "with_audio",
+  "truth_bpm": 133.4,
+  "guess_bpm": 120.0,
+  "abs_error": 13.400000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_003",
+  "condition": "no_audio",
+  "truth_bpm": 133.4,
+  "guess_bpm": 120.0,
+  "abs_error": 13.400000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_004",
+  "condition": "with_audio",
+  "truth_bpm": 143.1,
+  "guess_bpm": 120.0,
+  "abs_error": 23.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_004",
+  "condition": "no_audio",
+  "truth_bpm": 143.1,
+  "guess_bpm": 120.0,
+  "abs_error": 23.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_005",
+  "condition": "with_audio",
+  "truth_bpm": 128.2,
+  "guess_bpm": 120.0,
+  "abs_error": 8.199999999999989,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_005",
+  "condition": "no_audio",
+  "truth_bpm": 128.2,
+  "guess_bpm": 120.0,
+  "abs_error": 8.199999999999989,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_006",
+  "condition": "with_audio",
+  "truth_bpm": 122.9,
+  "guess_bpm": 120.0,
+  "abs_error": 2.9000000000000057,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_006",
+  "condition": "no_audio",
+  "truth_bpm": 122.9,
+  "guess_bpm": 120.0,
+  "abs_error": 2.9000000000000057,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_007",
+  "condition": "with_audio",
+  "truth_bpm": 149.9,
+  "guess_bpm": 120.0,
+  "abs_error": 29.900000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_007",
+  "condition": "no_audio",
+  "truth_bpm": 149.9,
+  "guess_bpm": 120.0,
+  "abs_error": 29.900000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_008",
+  "condition": "with_audio",
+  "truth_bpm": 106.9,
+  "guess_bpm": 120.0,
+  "abs_error": 13.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_008",
+  "condition": "no_audio",
+  "truth_bpm": 106.9,
+  "guess_bpm": 120.0,
+  "abs_error": 13.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_009",
+  "condition": "with_audio",
+  "truth_bpm": 114.7,
+  "guess_bpm": 120.0,
+  "abs_error": 5.299999999999997,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_009",
+  "condition": "no_audio",
+  "truth_bpm": 114.7,
+  "guess_bpm": 120.0,
+  "abs_error": 5.299999999999997,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_010",
+  "condition": "with_audio",
+  "truth_bpm": 150.1,
+  "guess_bpm": 120.0,
+  "abs_error": 30.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_010",
+  "condition": "no_audio",
+  "truth_bpm": 150.1,
+  "guess_bpm": 120.0,
+  "abs_error": 30.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_011",
+  "condition": "with_audio",
+  "truth_bpm": 148.9,
+  "guess_bpm": 120.0,
+  "abs_error": 28.900000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_011",
+  "condition": "no_audio",
+  "truth_bpm": 148.9,
+  "guess_bpm": 120.0,
+  "abs_error": 28.900000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_012",
+  "condition": "with_audio",
+  "truth_bpm": 100.4,
+  "guess_bpm": 120.0,
+  "abs_error": 19.599999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_012",
+  "condition": "no_audio",
+  "truth_bpm": 100.4,
+  "guess_bpm": 120.0,
+  "abs_error": 19.599999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_013",
+  "condition": "with_audio",
+  "truth_bpm": 147.3,
+  "guess_bpm": 120.0,
+  "abs_error": 27.30000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_013",
+  "condition": "no_audio",
+  "truth_bpm": 147.3,
+  "guess_bpm": 120.0,
+  "abs_error": 27.30000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_014",
+  "condition": "with_audio",
+  "truth_bpm": 120.4,
+  "guess_bpm": 120.0,
+  "abs_error": 0.4000000000000057,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_014",
+  "condition": "no_audio",
+  "truth_bpm": 120.4,
+  "guess_bpm": 120.0,
+  "abs_error": 0.4000000000000057,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_015",
+  "condition": "with_audio",
+  "truth_bpm": 71.1,
+  "guess_bpm": 120.0,
+  "abs_error": 48.900000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_015",
+  "condition": "no_audio",
+  "truth_bpm": 71.1,
+  "guess_bpm": 120.0,
+  "abs_error": 48.900000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_016",
+  "condition": "with_audio",
+  "truth_bpm": 137.3,
+  "guess_bpm": 120.0,
+  "abs_error": 17.30000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_016",
+  "condition": "no_audio",
+  "truth_bpm": 137.3,
+  "guess_bpm": 120.0,
+  "abs_error": 17.30000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_017",
+  "condition": "with_audio",
+  "truth_bpm": 117.2,
+  "guess_bpm": 120.0,
+  "abs_error": 2.799999999999997,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_017",
+  "condition": "no_audio",
+  "truth_bpm": 117.2,
+  "guess_bpm": 120.0,
+  "abs_error": 2.799999999999997,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_018",
+  "condition": "with_audio",
+  "truth_bpm": 181.0,
+  "guess_bpm": 120.0,
+  "abs_error": 61.0,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_018",
+  "condition": "no_audio",
+  "truth_bpm": 181.0,
+  "guess_bpm": 120.0,
+  "abs_error": 61.0,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_019",
+  "condition": "with_audio",
+  "truth_bpm": 162.0,
+  "guess_bpm": 120.0,
+  "abs_error": 42.0,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_019",
+  "condition": "no_audio",
+  "truth_bpm": 162.0,
+  "guess_bpm": 120.0,
+  "abs_error": 42.0,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_020",
+  "condition": "with_audio",
+  "truth_bpm": 70.2,
+  "guess_bpm": 120.0,
+  "abs_error": 49.8,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_020",
+  "condition": "no_audio",
+  "truth_bpm": 70.2,
+  "guess_bpm": 120.0,
+  "abs_error": 49.8,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_021",
+  "condition": "with_audio",
+  "truth_bpm": 164.1,
+  "guess_bpm": 120.0,
+  "abs_error": 44.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_021",
+  "condition": "no_audio",
+  "truth_bpm": 164.1,
+  "guess_bpm": 120.0,
+  "abs_error": 44.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_022",
+  "condition": "with_audio",
+  "truth_bpm": 90.9,
+  "guess_bpm": 120.0,
+  "abs_error": 29.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_022",
+  "condition": "no_audio",
+  "truth_bpm": 90.9,
+  "guess_bpm": 120.0,
+  "abs_error": 29.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_023",
+  "condition": "with_audio",
+  "truth_bpm": 125.1,
+  "guess_bpm": 120.0,
+  "abs_error": 5.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_023",
+  "condition": "no_audio",
+  "truth_bpm": 125.1,
+  "guess_bpm": 120.0,
+  "abs_error": 5.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_024",
+  "condition": "with_audio",
+  "truth_bpm": 103.7,
+  "guess_bpm": 120.0,
+  "abs_error": 16.299999999999997,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_024",
+  "condition": "no_audio",
+  "truth_bpm": 103.7,
+  "guess_bpm": 120.0,
+  "abs_error": 16.299999999999997,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_025",
+  "condition": "with_audio",
+  "truth_bpm": 60.0,
+  "guess_bpm": 120.0,
+  "abs_error": 60.0,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_025",
+  "condition": "no_audio",
+  "truth_bpm": 60.0,
+  "guess_bpm": 120.0,
+  "abs_error": 60.0,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_026",
+  "condition": "with_audio",
+  "truth_bpm": 88.3,
+  "guess_bpm": 120.0,
+  "abs_error": 31.700000000000003,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_026",
+  "condition": "no_audio",
+  "truth_bpm": 88.3,
+  "guess_bpm": 120.0,
+  "abs_error": 31.700000000000003,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_027",
+  "condition": "with_audio",
+  "truth_bpm": 173.2,
+  "guess_bpm": 120.0,
+  "abs_error": 53.19999999999999,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_027",
+  "condition": "no_audio",
+  "truth_bpm": 173.2,
+  "guess_bpm": 120.0,
+  "abs_error": 53.19999999999999,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_028",
+  "condition": "with_audio",
+  "truth_bpm": 137.3,
+  "guess_bpm": 120.0,
+  "abs_error": 17.30000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_028",
+  "condition": "no_audio",
+  "truth_bpm": 137.3,
+  "guess_bpm": 120.0,
+  "abs_error": 17.30000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_029",
+  "condition": "with_audio",
+  "truth_bpm": 87.3,
+  "guess_bpm": 120.0,
+  "abs_error": 32.7,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_029",
+  "condition": "no_audio",
+  "truth_bpm": 87.3,
+  "guess_bpm": 120.0,
+  "abs_error": 32.7,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_030",
+  "condition": "with_audio",
+  "truth_bpm": 104.9,
+  "guess_bpm": 120.0,
+  "abs_error": 15.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_030",
+  "condition": "no_audio",
+  "truth_bpm": 104.9,
+  "guess_bpm": 120.0,
+  "abs_error": 15.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_031",
+  "condition": "with_audio",
+  "truth_bpm": 137.3,
+  "guess_bpm": 120.0,
+  "abs_error": 17.30000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_031",
+  "condition": "no_audio",
+  "truth_bpm": 137.3,
+  "guess_bpm": 120.0,
+  "abs_error": 17.30000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_032",
+  "condition": "with_audio",
+  "truth_bpm": 115.1,
+  "guess_bpm": 120.0,
+  "abs_error": 4.900000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_032",
+  "condition": "no_audio",
+  "truth_bpm": 115.1,
+  "guess_bpm": 120.0,
+  "abs_error": 4.900000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_033",
+  "condition": "with_audio",
+  "truth_bpm": 77.0,
+  "guess_bpm": 120.0,
+  "abs_error": 43.0,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_033",
+  "condition": "no_audio",
+  "truth_bpm": 77.0,
+  "guess_bpm": 120.0,
+  "abs_error": 43.0,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_034",
+  "condition": "with_audio",
+  "truth_bpm": 130.2,
+  "guess_bpm": 120.0,
+  "abs_error": 10.199999999999989,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_034",
+  "condition": "no_audio",
+  "truth_bpm": 130.2,
+  "guess_bpm": 120.0,
+  "abs_error": 10.199999999999989,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_035",
+  "condition": "with_audio",
+  "truth_bpm": 134.4,
+  "guess_bpm": 120.0,
+  "abs_error": 14.400000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_035",
+  "condition": "no_audio",
+  "truth_bpm": 134.4,
+  "guess_bpm": 120.0,
+  "abs_error": 14.400000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_036",
+  "condition": "with_audio",
+  "truth_bpm": 59.4,
+  "guess_bpm": 120.0,
+  "abs_error": 60.6,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_036",
+  "condition": "no_audio",
+  "truth_bpm": 59.4,
+  "guess_bpm": 120.0,
+  "abs_error": 60.6,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_037",
+  "condition": "with_audio",
+  "truth_bpm": 95.8,
+  "guess_bpm": 120.0,
+  "abs_error": 24.200000000000003,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_037",
+  "condition": "no_audio",
+  "truth_bpm": 95.8,
+  "guess_bpm": 120.0,
+  "abs_error": 24.200000000000003,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_038",
+  "condition": "with_audio",
+  "truth_bpm": 93.2,
+  "guess_bpm": 120.0,
+  "abs_error": 26.799999999999997,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_038",
+  "condition": "no_audio",
+  "truth_bpm": 93.2,
+  "guess_bpm": 120.0,
+  "abs_error": 26.799999999999997,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_039",
+  "condition": "with_audio",
+  "truth_bpm": 165.8,
+  "guess_bpm": 120.0,
+  "abs_error": 45.80000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_039",
+  "condition": "no_audio",
+  "truth_bpm": 165.8,
+  "guess_bpm": 120.0,
+  "abs_error": 45.80000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_040",
+  "condition": "with_audio",
+  "truth_bpm": 121.3,
+  "guess_bpm": 120.0,
+  "abs_error": 1.2999999999999972,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_040",
+  "condition": "no_audio",
+  "truth_bpm": 121.3,
+  "guess_bpm": 120.0,
+  "abs_error": 1.2999999999999972,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_041",
+  "condition": "with_audio",
+  "truth_bpm": 167.2,
+  "guess_bpm": 120.0,
+  "abs_error": 47.19999999999999,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_041",
+  "condition": "no_audio",
+  "truth_bpm": 167.2,
+  "guess_bpm": 120.0,
+  "abs_error": 47.19999999999999,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_042",
+  "condition": "with_audio",
+  "truth_bpm": 86.9,
+  "guess_bpm": 120.0,
+  "abs_error": 33.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_042",
+  "condition": "no_audio",
+  "truth_bpm": 86.9,
+  "guess_bpm": 120.0,
+  "abs_error": 33.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_043",
+  "condition": "with_audio",
+  "truth_bpm": 149.1,
+  "guess_bpm": 120.0,
+  "abs_error": 29.099999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_043",
+  "condition": "no_audio",
+  "truth_bpm": 149.1,
+  "guess_bpm": 120.0,
+  "abs_error": 29.099999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_044",
+  "condition": "with_audio",
+  "truth_bpm": 147.8,
+  "guess_bpm": 120.0,
+  "abs_error": 27.80000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_044",
+  "condition": "no_audio",
+  "truth_bpm": 147.8,
+  "guess_bpm": 120.0,
+  "abs_error": 27.80000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_045",
+  "condition": "with_audio",
+  "truth_bpm": 141.3,
+  "guess_bpm": 120.0,
+  "abs_error": 21.30000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_045",
+  "condition": "no_audio",
+  "truth_bpm": 141.3,
+  "guess_bpm": 120.0,
+  "abs_error": 21.30000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_046",
+  "condition": "with_audio",
+  "truth_bpm": 138.5,
+  "guess_bpm": 120.0,
+  "abs_error": 18.5,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_046",
+  "condition": "no_audio",
+  "truth_bpm": 138.5,
+  "guess_bpm": 120.0,
+  "abs_error": 18.5,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_047",
+  "condition": "with_audio",
+  "truth_bpm": 182.5,
+  "guess_bpm": 120.0,
+  "abs_error": 62.5,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_047",
+  "condition": "no_audio",
+  "truth_bpm": 182.5,
+  "guess_bpm": 120.0,
+  "abs_error": 62.5,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_048",
+  "condition": "with_audio",
+  "truth_bpm": 148.3,
+  "guess_bpm": 120.0,
+  "abs_error": 28.30000000000001,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_048",
+  "condition": "no_audio",
+  "truth_bpm": 148.3,
+  "guess_bpm": 120.0,
+  "abs_error": 28.30000000000001,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_049",
+  "condition": "with_audio",
+  "truth_bpm": 121.8,
+  "guess_bpm": 120.0,
+  "abs_error": 1.7999999999999972,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_049",
+  "condition": "no_audio",
+  "truth_bpm": 121.8,
+  "guess_bpm": 120.0,
+  "abs_error": 1.7999999999999972,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_050",
+  "condition": "with_audio",
+  "truth_bpm": 71.8,
+  "guess_bpm": 120.0,
+  "abs_error": 48.2,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_050",
+  "condition": "no_audio",
+  "truth_bpm": 71.8,
+  "guess_bpm": 120.0,
+  "abs_error": 48.2,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_051",
+  "condition": "with_audio",
+  "truth_bpm": 88.4,
+  "guess_bpm": 120.0,
+  "abs_error": 31.599999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_051",
+  "condition": "no_audio",
+  "truth_bpm": 88.4,
+  "guess_bpm": 120.0,
+  "abs_error": 31.599999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_052",
+  "condition": "with_audio",
+  "truth_bpm": 170.9,
+  "guess_bpm": 120.0,
+  "abs_error": 50.900000000000006,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_052",
+  "condition": "no_audio",
+  "truth_bpm": 170.9,
+  "guess_bpm": 120.0,
+  "abs_error": 50.900000000000006,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_053",
+  "condition": "with_audio",
+  "truth_bpm": 150.0,
+  "guess_bpm": 120.0,
+  "abs_error": 30.0,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_053",
+  "condition": "no_audio",
+  "truth_bpm": 150.0,
+  "guess_bpm": 120.0,
+  "abs_error": 30.0,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_054",
+  "condition": "with_audio",
+  "truth_bpm": 100.4,
+  "guess_bpm": 120.0,
+  "abs_error": 19.599999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_054",
+  "condition": "no_audio",
+  "truth_bpm": 100.4,
+  "guess_bpm": 120.0,
+  "abs_error": 19.599999999999994,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_055",
+  "condition": "with_audio",
+  "truth_bpm": 61.4,
+  "guess_bpm": 120.0,
+  "abs_error": 58.6,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_055",
+  "condition": "no_audio",
+  "truth_bpm": 61.4,
+  "guess_bpm": 120.0,
+  "abs_error": 58.6,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_056",
+  "condition": "with_audio",
+  "truth_bpm": 60.5,
+  "guess_bpm": 120.0,
+  "abs_error": 59.5,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_056",
+  "condition": "no_audio",
+  "truth_bpm": 60.5,
+  "guess_bpm": 120.0,
+  "abs_error": 59.5,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_057",
+  "condition": "with_audio",
+  "truth_bpm": 175.2,
+  "guess_bpm": 120.0,
+  "abs_error": 55.19999999999999,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_057",
+  "condition": "no_audio",
+  "truth_bpm": 175.2,
+  "guess_bpm": 120.0,
+  "abs_error": 55.19999999999999,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_058",
+  "condition": "with_audio",
+  "truth_bpm": 58.5,
+  "guess_bpm": 120.0,
+  "abs_error": 61.5,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_058",
+  "condition": "no_audio",
+  "truth_bpm": 58.5,
+  "guess_bpm": 120.0,
+  "abs_error": 61.5,
+  "response": "120.0"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_059",
+  "condition": "with_audio",
+  "truth_bpm": 133.6,
+  "guess_bpm": 120.0,
+  "abs_error": 13.599999999999994,
+  "response": "120"
+ },
+ {
+  "stimulus_id": "tempo_bpm/tempo_059",
+  "condition": "no_audio",
+  "truth_bpm": 133.6,
+  "guess_bpm": 120.0,
+  "abs_error": 13.599999999999994,
+  "response": "120.0"
+ }
+]

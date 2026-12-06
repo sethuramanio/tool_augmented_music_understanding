@@ -48,7 +48,12 @@ DEGREE_WORD = {"V": "fifth", "IV": "fourth", "ii": "second",
                "iii": "third", "vi": "sixth"}
 DEGREE_QUALITY = {"V": "major", "IV": "major", "ii": "minor",
                   "iii": "minor", "vi": "minor"}
-NOTE_RE = re.compile(r"\b([A-G])\s*(#|b|sharp|flat)?\b")
+# (rebuttal fix, 2026-12-05) the old pattern ended in \b, which asserts a
+# non-word char after the optional accidental -- but a digit (chord quality,
+# e.g. the "7" in "A7") IS a word char, so "A7" never matched at all and every
+# chord name written with its quality was scored as if no note were present.
+# A lookahead that only excludes a following LETTER (not a digit) fixes this.
+NOTE_RE = re.compile(r"\b([A-G])\s*(#|b|sharp|flat)?(?![A-Za-z])")
 
 
 def norm_note(letter, acc):

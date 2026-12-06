@@ -1,0 +1,40 @@
+{
+ "item": {
+  "item_id": "modgen_F_bVII_ii_070",
+  "home_key": "F major",
+  "tool_report_a": "chord_report: bar1=F, bar2=Bb, bar3=F, bar4=C, bar5=F, bar6=Bb, bar7=C, bar8=F, bar9=Bb7, bar10=Eb, bar11=Ab, bar12=Bb, bar13=Eb, bar14=Ab, bar15=Eb, bar16=Bb | target_key=Eb major | pivot_bar9=Bb7 | pivot_pitches=Bb,D,F,Ab | home_key=F major | relationship=bVII",
+  "ground_truth_a": "modulates from F major to Eb major at bar 9 (pivot Bb7 = V7/bVII)",
+  "audio_a": "stimuli/suite_gen/modgen_F_bVII_ii_070_a.wav",
+  "tool_report_b": "chord_report: bar1=F, bar2=Bb, bar3=F, bar4=C, bar5=F, bar6=Bb, bar7=C, bar8=F, bar9=D7, bar10=Gm, bar11=Cm, bar12=D, bar13=Gm, bar14=Cm, bar15=Gm, bar16=D | target_key=G minor | pivot_bar9=D7 | pivot_pitches=D,F#,A,C | home_key=F major | relationship=ii",
+  "ground_truth_b": "modulates from F major to G minor at bar 9 (pivot D7 = V7/ii)",
+  "audio_b": "stimuli/suite_gen/modgen_F_bVII_ii_070_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen3omni_instruct",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to a new key at bar 9, and the new key is major."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to the key of Eb major, which is a major key."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to the key of B-flat major at bar 9."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to the key of B-flat major."
+  }
+ ]
+}
