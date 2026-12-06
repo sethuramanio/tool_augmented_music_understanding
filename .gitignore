@@ -15,6 +15,12 @@ experiments/stimuli/
 *.flac
 *.ogg
 
+# Internal rebuttal strategy/writeups -- local only, NEVER committed or
+# pushed to this public repo (reviewers may see this repo).
+notes/REBUTTAL_TRACKER.md
+notes/REBUTTAL_VERIFICATION_*.md
+notes/overnight_logs_*/
+
 # LaTeX build artifacts
 *.aux
 *.bbl
