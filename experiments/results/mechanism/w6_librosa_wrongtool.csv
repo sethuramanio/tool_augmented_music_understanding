@@ -1,0 +1,6 @@
+model,tool_wrong_pairs,responses,followed_pct,ci_lo,ci_hi,published_pct
+Qwen2.5-Omni,4,16,50.0,25.0,75.0,100
+Music Flamingo,4,16,50.0,25.0,75.0,100
+Audio Flamingo 3,4,16,50.0,25.0,75.0,100
+Gemini 2.5 Flash,6,24,50.0,29.2,70.8,100
+Gemini 3.6 Flash,6,24,50.0,29.2,70.8,100

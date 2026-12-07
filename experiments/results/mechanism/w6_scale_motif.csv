@@ -1,0 +1,11 @@
+model,task,n,audio_only_pct,audio_plus_tool_pct,adopted_wrong_tool_pct,note
+Qwen2.5-Omni,scale,24,0.0,50.0,50.0,
+Qwen2.5-Omni,motif,31,0.0,100.0,0.0,motif checkers overlap -- see 1a
+Music Flamingo,scale,22,0.0,0.0,100.0,
+Music Flamingo,motif,30,13.3,100.0,3.3,motif checkers overlap -- see 1a
+Audio Flamingo 3,scale,22,0.0,100.0,0.0,
+Audio Flamingo 3,motif,30,86.7,10.0,0.0,motif checkers overlap -- see 1a
+Gemini 2.5 Flash,scale,23,26.1,95.7,100.0,
+Gemini 2.5 Flash,motif,30,10.0,100.0,90.0,motif checkers overlap -- see 1a
+Gemini 3.6 Flash,scale,0,,,,NEVER RUN
+Gemini 3.6 Flash,motif,0,,,,NEVER RUN
