@@ -39,6 +39,7 @@ EXP = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(EXP / "gpu"))
 from score_suite_c import CHECKERS, by_cond, field  # noqa: E402
 from score_format_sweep import is_correct  # noqa: E402
+from score_guitarset import key_ok, chord_ok  # noqa: E402
 
 random.seed(20261207)
 OPP = {"a": "b", "b": "a"}
@@ -129,19 +130,74 @@ def scale_motif():
     return rows
 
 
+GS_TAG = re.compile(r"_(af3|flamingo|qwen|gemini25flash|gemini36flash)\.json$")
+GS_LAB = {"qwen": "Qwen2.5-Omni", "flamingo": "Music Flamingo", "af3": "Audio Flamingo 3",
+          "gemini25flash": "Gemini 2.5 Flash", "gemini36flash": "Gemini 3.6 Flash"}
+
+
 def guitarset_depth():
-    """Sub-claim 2: does GuitarSet vary derivation depth? (It does not.)"""
+    """Sub-claim 2: GuitarSet does not vary derivation depth -- and what it
+    DOES support instead.
+
+    The reviewer is right that no d0-d3 ladder exists on the real recordings.
+    But the conclusion-stated vs derive-from-audio contrast IS tested there,
+    and that is what Finding 4 should be narrowed to. Both are reported."""
     conds = collections.Counter()
     for f in glob.glob(str(EXP / "results/guitarset/*.json")):
         d = json.load(open(f))
         for r in d.get("results", []):
             conds[r.get("condition")] += 1
     ladder = [c for c in conds if c and re.search(r"\bd[0-3]\b|d\d_", str(c))]
-    print("\n2. GuitarSet conditions present (ladder rungs absent):")
+    print("\n2a. GuitarSet conditions present (ladder rungs absent):")
     for c, n in conds.most_common():
         print(f"    {c:<28} {n}")
     print(f"    -> derivation-ladder conditions found: {len(ladder)}")
-    return [{"condition": c, "n": n} for c, n in conds.most_common()], len(ladder)
+
+    agg = collections.defaultdict(list)
+    for f in glob.glob(str(EXP / "results/guitarset/*.json")):
+        m = GS_TAG.search(Path(f).name)
+        if not m:
+            continue
+        tag = m.group(1)
+        d = json.load(open(f))
+        q = d["item"].get("question")
+        it = d["item"]
+        for r in d.get("results", []):
+            c = r.get("condition")
+            if c not in ("audio_only", "annot_only", "audio_plus_annot"):
+                continue
+            resp = r.get("raw_response", "")
+            ok = key_ok(resp, it["true_key"]) if q == "key" else chord_ok(resp, it["ground_truth"])
+            agg[(tag, q, c)].append(int(bool(ok)))
+
+    rows = []
+    print("\n2b. What GuitarSet DOES test: the answer stated vs derived from audio")
+    print(f"    {'model':<19}{'task':<7}{'audio only':>22}{'annot only':>22}{'audio+annot':>22}")
+    for tag, lab in GS_LAB.items():
+        for q in ("key", "chord"):
+            cells, line, any_ = {}, f"    {lab:<19}{q:<7}", False
+            for c in ("audio_only", "annot_only", "audio_plus_annot"):
+                v = agg.get((tag, q, c))
+                if not v:
+                    line += f"{'--':>22}"
+                    continue
+                any_ = True
+                lo, hi = boot(v)
+                pct = 100 * sum(v) / len(v)
+                cells[c] = (round(pct, 1), round(lo, 1), round(hi, 1), len(v))
+                line += f"{f'{pct:.1f}% [{lo:.0f},{hi:.0f}]':>22}"
+            if any_:
+                print(line)
+                row = {"model": lab, "task": q}
+                for c, (p, lo, hi, n) in cells.items():
+                    row[f"{c}_pct"], row[f"{c}_ci_lo"], row[f"{c}_ci_hi"], row[f"{c}_n"] = p, lo, hi, n
+                if "annot_only" in cells and "audio_only" in cells:
+                    row["stated_minus_derived_pp"] = round(cells["annot_only"][0] - cells["audio_only"][0], 1)
+                rows.append(row)
+    print("\n    'annot only' states the answer; 'audio only' requires deriving it from the")
+    print("    recording. That contrast is the real-audio analogue of Table 2's")
+    print("    verdict-vs-measurement gap, and it IS tested. Derivation DEPTH is not.")
+    return [{"condition": c, "n": n} for c, n in conds.most_common()], len(ladder), rows
 
 
 def librosa_wrongtool():
@@ -218,12 +274,13 @@ if __name__ == "__main__":
     print("=" * 78)
     excl = checker_exclusivity()
     sm = scale_motif()
-    gs, n_ladder = guitarset_depth()
+    gs, n_ladder, gs_contrast = guitarset_depth()
     lb = librosa_wrongtool()
     t2 = table2_cis()
     print()
     write_csv("w6_checker_exclusivity.csv", excl)
     write_csv("w6_scale_motif.csv", sm)
     write_csv("w6_guitarset_conditions.csv", gs)
+    write_csv("w6_guitarset_stated_vs_derived.csv", gs_contrast)
     write_csv("w6_librosa_wrongtool.csv", lb)
     write_csv("w6_table2_percell_ci.csv", t2)
