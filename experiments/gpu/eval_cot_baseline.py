@@ -49,7 +49,27 @@ DEFAULT_FORMATS = {
 }
 # CoT preambles eat the token budget before reaching the answer (same issue
 # already documented for the knowledge-probe cot framing) -- generous headroom.
-COT_MAX_NEW_TOKENS = 500
+# 2026-12-08: 500 was only ever handed to Qwen (the other two silently fell
+# back to load_gen's 200-token default), and 500 is thin for a real trace.
+COT_MAX_NEW_TOKENS = 1024
+
+
+def final_answer(text):
+    """Return only the model's final answer line.
+
+    Prefers the last 'ANSWER:' marker; otherwise the last non-empty line. The
+    whole point of the CoT condition is that the trace precedes the answer, so
+    scoring the full string lets a mode word anywhere in the reasoning decide
+    the item."""
+    if not text:
+        return ""
+    lines = [x.strip() for x in text.splitlines() if x.strip()]
+    if not lines:
+        return ""
+    for ln in reversed(lines):
+        if "answer:" in ln.lower():
+            return ln.split(":", 1)[1].strip() or ln
+    return lines[-1]
 
 
 def main():
@@ -80,7 +100,7 @@ def main():
     # standard single-call generation uses the shared load_gen at its default
     # max_new_tokens; the CoT call needs its own generous-token generator.
     gen = load_gen(a.model)
-    gen_cot = load_gen(a.model, max_new_tokens=COT_MAX_NEW_TOKENS) if a.model == "qwen" else gen
+    gen_cot = load_gen(a.model, max_new_tokens=COT_MAX_NEW_TOKENS)   # every model, not just qwen
 
     rows = []
     for n, it in enumerate(items):
@@ -92,15 +112,25 @@ def main():
                     continue
                 base_prompt = build_prompt(phenom, fmts[fmt], False)
                 single = gen(base_prompt, None)
-                cot_prompt = (f"{base_prompt}\n\nThink step by step, then give "
-                              f"your final answer on the last line.")
-                cot = gen_cot(cot_prompt, None)
+                # The earlier wording ("think step by step, then give your final
+                # answer on the last line") produced one-sentence replies with no
+                # trace at all -- median ~90 characters -- so the condition was not
+                # testing chain-of-thought. Demand numbered steps, then a final line
+                # in a fixed form, and score ONLY that line.
+                cot_prompt = (f"{base_prompt}\n\nLet's think step by step. Write your "
+                              f"reasoning as numbered steps, one per line. Then write "
+                              f"the final line as exactly:\nANSWER: <one sentence>")
+                cot_full = gen_cot(cot_prompt, None)
+                cot = final_answer(cot_full)
                 rows.append({
                     "item_id": it["item_id"], "version": version, "format": fmt,
                     "single_correct": int(is_correct(phenom, version, single)),
                     "cot_correct": int(is_correct(phenom, version, cot)),
                     "single": " ".join(single.split())[:200],
-                    "cot": " ".join(cot.split())})
+                    "cot": " ".join(cot.split()),
+                    "cot_full": " ".join(cot_full.split()),
+                    "cot_full_len": len(cot_full.strip()),
+                    "cot_n_lines": len([x for x in cot_full.splitlines() if x.strip()])})
         if (n + 1) % 10 == 0:
             print(f"  {n+1}/{len(items)}", flush=True)
 
@@ -115,6 +145,18 @@ def main():
     byfmt = defaultdict(lambda: defaultdict(dict))
     for r in rows:
         byfmt[r["format"]][r["item_id"]][r["version"]] = (r["single_correct"], r["cot_correct"])
+    import statistics
+    lens = [r["cot_full_len"] for r in rows]
+    nlin = [r["cot_n_lines"] for r in rows]
+    print(f"\nTRACE CHECK -- did the model actually reason?")
+    print(f"  median cot length: {statistics.median(lens):.0f} chars "
+          f"(a one-sentence reply is ~90)")
+    print(f"  median cot lines : {statistics.median(nlin):.0f}")
+    print(f"  replies under 150 chars: {sum(1 for x in lens if x < 150)}/{len(lens)}")
+    if statistics.median(lens) < 150:
+        print("  WARNING: still one-liners -- the trace is not being produced, "
+              "do not report this as a chain-of-thought condition")
+
     print(f"\nSTANDARD CoT x DEPTH -- {tag} / {phenom} (pair-level, no-audio)")
     print(f"{'format':24s} {'single':>8s} {'cot':>7s} {'delta':>7s}")
     for fmt in formats:

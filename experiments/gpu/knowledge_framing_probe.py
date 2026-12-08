@@ -110,12 +110,26 @@ def score(framing, resp, target_root, correct_letter):
     if framing == "mcq":
         m = re.search(r"\b([ABCD])\b", resp)
         return bool(m) and m.group(1) == correct_letter
-    ns = notes_in(resp)
     if framing == "cot":
-        # reasoning answers end with the conclusion; take the LAST note named
-        ns = ns[::-1]
-    return any(enharm(n) & enharm(target_root) for n in ns[:3]) if framing == "cot" \
-        else any(enharm(n) & enharm(target_root) for n in ns)
+        # 2026-12-08: the old rule took the last three notes named anywhere in the
+        # response. In a worked derivation the model names many notes in passing
+        # ("go down a fifth from A: G, F#, E..."), so the window landed mid-working
+        # and the score tracked where the trace happened to stop rather than what
+        # the model concluded. Read the FINAL SENTENCE and take its last note; fall
+        # back to the last note overall only if that sentence names none.
+        tail = _final_sentence(resp)
+        ns = notes_in(tail) or notes_in(resp)
+        return bool(ns) and bool(enharm(ns[-1]) & enharm(target_root))
+    return any(enharm(n) & enharm(target_root) for n in notes_in(resp))
+
+
+def _final_sentence(text):
+    """Last sentence of a worked answer: the conclusion, not the working."""
+    t = " ".join((text or "").split())
+    if not t:
+        return ""
+    parts = [x for x in re.split(r"(?<=[.!?])\s+|\n+", t) if x.strip()]
+    return parts[-1] if parts else t
 
 
 def main():

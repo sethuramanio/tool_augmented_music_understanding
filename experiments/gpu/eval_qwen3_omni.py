@@ -46,7 +46,12 @@ MODEL_IDS = {"instruct": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
              "thinking": "Qwen/Qwen3-Omni-30B-A3B-Thinking"}
 # Thinking needs headroom for its reasoning preamble before the final answer --
 # same issue already documented for the cot knowledge-probe framing.
-MAX_NEW_TOKENS = {"instruct": 200, "thinking": 800}
+# 2026-12-08: 800 was far too small. A truncation audit over the 40-item run
+# found only 45% of d0 and 5% of d3 responses ever closed </think>, and the
+# unclosed ones clustered in a ~2-character band at the ceiling -- the hallmark
+# of a hard cap, not of a model declining to answer. Reporting those as 0%
+# accuracy would attribute a configuration choice to the model.
+MAX_NEW_TOKENS = {"instruct": 200, "thinking": 4096}
 
 
 def load_model(variant):
