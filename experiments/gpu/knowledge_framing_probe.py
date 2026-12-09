@@ -117,10 +117,23 @@ def score(framing, resp, target_root, correct_letter):
         # and the score tracked where the trace happened to stop rather than what
         # the model concluded. Read the FINAL SENTENCE and take its last note; fall
         # back to the last note overall only if that sentence names none.
-        tail = _final_sentence(resp)
-        ns = notes_in(tail) or notes_in(resp)
+        tail = _normalise_accidentals(_final_sentence(resp))
+        ns = notes_in(tail) or notes_in(_normalise_accidentals(resp))
         return bool(ns) and bool(enharm(ns[-1]) & enharm(target_root))
     return any(enharm(n) & enharm(target_root) for n in notes_in(resp))
+
+
+def _normalise_accidentals(text):
+    """Rewrite spelled-out accidentals to symbol form before note parsing.
+
+    Models gloss their answer -- "**F#** (F-sharp)", "Eb (E-flat)". NOTE_RE
+    stops at the hyphen, so "F-sharp" parses as a bare "F", and taking the
+    last note named then yields F instead of F#. Normalising first keeps the
+    gloss from overwriting the answer it is restating."""
+    import re as _re
+    t = _re.sub(r"\b([A-G])[-\u2010-\u2015\s]?sharp\b", r"\1#", text or "", flags=_re.I)
+    t = _re.sub(r"\b([A-G])[-\u2010-\u2015\s]?flat\b", r"\1b", t, flags=_re.I)
+    return t
 
 
 def _final_sentence(text):

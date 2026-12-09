@@ -116,7 +116,11 @@ def call_gemini_portkey(prompt: str, audio_path: Path | None, max_retries=5):
                         "input_audio": {"data": base64.b64encode(audio_path.read_bytes()).decode(),
                                         "format": fmt}})
     content.append({"type": "text", "text": prompt})
-    body = {"model": f"@{slug}/{MODEL}", "max_tokens": 1024,
+# 2026-12-08: 1024 was too small for the reasoning-permitted framings.
+    # Gemini 2.5/3.6 Flash spend output tokens on an internal thinking pass,
+    # so the visible answer was cut mid-sentence (finish_reason=MAX_TOKENS)
+    # and the probe scored a truncation as a wrong answer. 4096 returns STOP.
+    body = {"model": f"@{slug}/{MODEL}", "max_tokens": 4096,
             "messages": [{"role": "user", "content": content}]}
     for attempt in range(max_retries):
         try:
