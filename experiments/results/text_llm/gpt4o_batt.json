@@ -1,0 +1,5042 @@
+[
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G major, as indicated by the presence of the D7 chord."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to A minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to A minor, which is a minor key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major around bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to C# major, as indicated by the presence of G#7 leading to C#."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to a key centered around D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to D# minor starting from bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of E major partway through, as indicated by the presence of the B7 chord leading to E."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from A major to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F# minor starting at bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to the key of C# major around bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression does not modulate to a new key partway through; it remains in the key of F# major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to B major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to D# minor starting from bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of G major partway through, as indicated by the presence of the D7 chord."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to A minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F major, as indicated by the presence of F7 and F chords starting from bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# major, as indicated by the presence of the G#7 chord in bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to C# major, as indicated by the presence of G#7 leading into C#."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to B major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "No, the chord progression does not modulate to a new key partway through; it remains in the key of C major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression does not modulate to a new key partway through; it remains in the key of A major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from A major to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to the key of G# major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of C# major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to a key centered around D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to D# minor starting from bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to the key of G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major around bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major around bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major around bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to the key of E major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to E major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to the key of C# major starting at bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of C# major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to B major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The progression modulates to the key of G major starting at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G major, as indicated by the presence of the D7 chord."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression modulates to the key of G major partway through, as indicated by the presence of the D7 chord leading to G."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to A minor starting at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from a key centered around D# major to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# major, as indicated by the presence of the G#7 chord in bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major around bar 12."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The chord progression modulates to the key of E major partway through, as indicated by the presence of the B7 chord, which functions as the dominant in E major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression does not modulate to a new key partway through; it remains in the key of A major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor according to the analysis result."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of F# minor starting at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# major, as indicated by the presence of the G#7 chord in bars 9 and 12."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression modulates to the key of G# major at bar 9, indicated by the presence of the G#7 chord."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to a minor key, specifically D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to D# minor starting from bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to A minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of A# major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major around bar 5."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor according to the analysis result."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to a key centered around D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The chord progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of E major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of C# major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression does not modulate to a new key; it remains in the key of F# major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor according to the analysis result."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to a minor key, likely D# minor, starting around bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to the key of D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The chord progression modulates to the key of G major partway through, as indicated by the presence of D7 and the emphasis on G chords."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The progression modulates to the key of G major partway through, as indicated by the presence of the D7 chord."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of G major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to A minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F major at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F major, as indicated by the presence of F7 and F chords."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of A# major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to A minor, which is a minor key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates from the key of D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates from D# major to C minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in the key of G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G# major in bar 9 before returning to the original key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to C# major around bar 10."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to B major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from F# major to D# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The chord progression does not modulate to a new key partway through; it remains in the key of A major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to E major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The chord progression does not modulate to a new key partway through; it remains in the key of A major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to the key of F# minor starting at bar 9."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to F# minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to the key of F# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in G major throughout."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to G major, which is a major key."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to the key of C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to C# major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The progression modulates to the key of C# major partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The progression does not modulate to a new key partway through, as it remains in A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically A minor."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "Yes, the progression modulates from the key of F# major to D# minor partway through."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "Yes, the progression modulates to a new key partway through, shifting from C major to B major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "Yes, the progression modulates to a new key partway through, shifting to D# minor starting from bar 10."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by a self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.05 between the first and third sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of 0.05 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.05 between section 1 and section 3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.05 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of 0.05 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.12 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.12 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.12 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 similarity score of -0.12."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.12 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section 1 and section 3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.06 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of 0.06."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.06 between section 1 and section 3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.06 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of 0.06 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3_similarity score of 0."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section according to the analysis tool."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the structure report showing a similarity score of 0 between section 1 and section 3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 similarity score of 0."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of 0.0 between the first and third sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.02 between section one and section three."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of 0.02."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.02 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.02 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of 0.02 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.2 between the first and third sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.2 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.2 between section 1 and section 3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 similarity score of -0.2."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.2 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.24 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of -0.24."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.24 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.24, suggesting a difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.24 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the low similarity score of -0.06 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.06 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.06 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the low similarity score of -0.06 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.06 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.25 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of -0.25."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.25 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity value of -0.25 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.25 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the low similarity score of -0.03 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of -0.03."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the low similarity score of -0.03 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the similarity score of -0.03 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.03 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by a self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.29, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the low similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.55 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.55, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.55 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.55 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.55 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.39 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.39, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.39 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.39 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.39 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.46 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.46, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.46 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.46 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.46 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by a self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.32 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.32, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.32 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity scores with both the first and second sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.32 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.34 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.34, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.34 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity value of -0.34 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.34 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the structure report showing a similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.23 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.23, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation of -0.23 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.23, suggesting a difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.23 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.17 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.17, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation (-0.17) with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 similarity score of -0.17."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.17 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.42 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.42, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation of -0.42 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity value of -0.42 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.42 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.29, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation of -0.29 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.29 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.4 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.4, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.4 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.4, suggesting a significant difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.4 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.53 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.53 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation (-0.53) with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.53, which suggests a significant difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.53 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity measure of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the high self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material, not a return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.27 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.27, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation of -0.27 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.27, which suggests a significant difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.27 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the section1_vs_section3 similarity score of 1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.4 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of -0.4."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.4 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.4, suggesting a significant difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.4 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity value of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.3 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.3, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.3 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.3, suggesting a significant difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the negative self-similarity score of -0.3 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the structure_report value of section1_vs_section3=1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.2 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.2 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation values with both the first and second sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.2, which suggests a difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.2 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.12 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.12, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation values with both the first and second sections, particularly the more substantial difference with section two."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.12, suggesting a difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.12 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.28 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.28, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative similarity scores with both the first and second sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the difference in structure between section 1 and section 3, which is -0.28."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.28 when compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the low similarity score of 0.02 with the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as it is unrelated to the first section with a self-similarity score of 0.02."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the minimal similarity score of 0.02 between section 1 and section 3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the minimal difference of 0.02 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of 0.02 between the first and third sections."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F3_prose",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F4_multifact_report",
+  "response": "The third section returns to the same material as the first section, as indicated by the structure_report value of section1_vs_section3=1."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section returns to the same material as the first section, as indicated by the similarity score of 1 between section1 and section3."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "fmt": "F6_json",
+  "response": "The third section returns to the same material as the first section, as indicated by the self-similarity score of 1.0 between them."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F1_verbatim_answer",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F2_atomic_measure",
+  "response": "The third section introduces something new, as indicated by the negative similarity score of -0.17 compared to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F3_prose",
+  "response": "The third section introduces something new, as indicated by the self-similarity score of -0.17, which suggests it is unrelated to the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F4_multifact_report",
+  "response": "The third section introduces something new, as indicated by the negative correlation values with both the first and second sections, particularly the more substantial difference with section two."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F5_multifact_distr",
+  "response": "The third section introduces something new, as indicated by the section1_vs_section3 value of -0.17, suggesting a difference from the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "fmt": "F6_json",
+  "response": "The third section introduces something new, as indicated by the low self-similarity score of -0.17 compared to the first section."
+ }
+]

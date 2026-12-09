@@ -1,0 +1,722 @@
+[
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, not a return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, not a return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "response": "The third section introduces something new, as it does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "response": "The third section introduces new material and does not return to the same material as the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section."
+ }
+]

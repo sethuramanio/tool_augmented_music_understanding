@@ -1,0 +1,4322 @@
+[
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is D major."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D major."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression does not modulate to a new key partway through, as the pitches A, C#, E, and G suggest a continuation in A major with the addition of a G natural, which could imply a temporary use of the A7 chord without a full modulation."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F# minor)."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is B minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B minor partway through."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression modulates to a new key partway through, specifically to F# minor."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of C# minor partway through."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G# minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is B minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B minor partway through."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression modulates to a new key partway through, specifically to F# minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F# minor)."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is a major key (Eb major)."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is C minor."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is a major key (Eb major)."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A major."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Eb major)."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor, specifically Bb minor."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G minor."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F major)."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is C minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is F major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F major)."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F major."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is a major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (specifically, Eb minor)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is a major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Ab major)."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (specifically, Eb minor)."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from B major to C# minor."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# minor."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G# minor)."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to the key of Eb minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from B major to C# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# minor."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from B major to E\u266d minor."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E-flat major."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to B-flat minor."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (A major)."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to E minor."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G# minor)."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to the key of Eb minor."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is F major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is likely minor, as indicated by the presence of the Bb, suggesting a modulation to C minor or a related minor key."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is likely D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is F major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is likely minor, as indicated by the presence of the Bb, suggesting a modulation to C minor or a related minor key."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is minor (E minor) at bar 9."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is F major."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is likely minor, as indicated by the presence of the Bb, suggesting a modulation to C minor or a related minor key."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is E minor."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (E minor)."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from Db major to Eb minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Eb major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Ab major)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression does not modulate to a new key partway through, as the pitches provided (Eb, G, Bb, Db) are all diatonic to the home key of Db major."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from Db major to Eb minor."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major, specifically Eb major, as indicated by the pivot chord Bb7 acting as V7 of Eb major."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (B major)."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B major partway through."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is minor (E minor) at bar 9."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (G major)."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F# minor)."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from D major to F# minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (B minor)."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (A major)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to E major."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (E minor)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Ab major)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Ab major)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (specifically, it modulates to C minor, which is the relative minor of Eb major)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F major."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb major."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor, as indicated by the presence of the pitches G, B, D, and F in bar 9, which form a G minor 7 chord."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Db major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Gb major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Db major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Db major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Gb major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (A major)."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F# minor)."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (A major)."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G# minor)."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from E major to G# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (A major)."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to a minor key, as indicated by the presence of the pitches E, G#, B, and D, which form an E7 chord suggesting a modulation to A minor."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of C# minor partway through, as the pivot chord G#7 acts as the V7 of C# minor, which is the vi degree in the home key of E major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# minor."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (B major)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B major partway through."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to B major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (B major)."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B major partway through, as the pivot chord F#7 acts as the dominant seventh (V7) of B major, which is the key on the V degree of the home key E major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to B major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from E major to G# minor."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (B major)."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B major partway through."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to B major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from E major to C# minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of C# minor partway through, as the pivot chord G#7 acts as the V7 of C# minor, which is the vi degree in the home key of E major."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (D major)."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D major."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F# minor)."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is D major."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D major."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from E major to C# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of C# minor partway through, as the pivot chord G#7 acts as V7 of C# minor, which is the vi degree in the home key of E major."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G# minor."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B-flat major."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D minor, as indicated by the presence of the pitches F, A, C, and Eb in bar 9, which suggests a modulation to the relative minor key."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G minor."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D minor."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B-flat major."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D minor, as indicated by the presence of the pitches F, A, C, and Eb in bar 9, which suggests a modulation to the relative minor key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A major."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (C major)."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C major."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (D minor)."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to A major."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Eb major)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Eb major)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is G minor."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to D minor."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (B major)."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of B major partway through."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F# major."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from F# major to Eb minor."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of E-flat major partway through."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Ab minor)."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G# minor)."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Ab minor)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from F# major to Bb minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (G# minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Ab major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from F# major to Bb minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, changing from F# major to Eb minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of E-flat major partway through."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Bb minor."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (A minor)."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A minor."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to E minor."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C major."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is B minor."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C major."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is G minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is E minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is D major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is D major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is A major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is E minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is F major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to C minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is B minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to a major key, as indicated by the pitches F#, A#, C#, and E, which form an F# major 7 chord."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F major)."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to C minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is E minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is E minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to C minor."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (Eb major)."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is Eb major."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "The progression does not modulate to a new key; it remains in the key of Ab major throughout."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is B\u266d major."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to F minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of F# major partway through, as the pivot chord C#7 acts as V7 of F# major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates partway through to a new key, which is C minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, specifically to G minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to the key of F# major partway through, as the pivot chord C#7 acts as V7 of F# major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C# minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes, the progression modulates to a new key partway through, and the new key is C minor."
+ }
+]

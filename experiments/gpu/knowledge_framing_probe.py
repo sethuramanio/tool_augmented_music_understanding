@@ -110,12 +110,39 @@ def score(framing, resp, target_root, correct_letter):
     if framing == "mcq":
         m = re.search(r"\b([ABCD])\b", resp)
         return bool(m) and m.group(1) == correct_letter
-    ns = notes_in(resp)
     if framing == "cot":
-        # reasoning answers end with the conclusion; take the LAST note named
-        ns = ns[::-1]
-    return any(enharm(n) & enharm(target_root) for n in ns[:3]) if framing == "cot" \
-        else any(enharm(n) & enharm(target_root) for n in ns)
+        # 2026-12-08: the old rule took the last three notes named anywhere in the
+        # response. In a worked derivation the model names many notes in passing
+        # ("go down a fifth from A: G, F#, E..."), so the window landed mid-working
+        # and the score tracked where the trace happened to stop rather than what
+        # the model concluded. Read the FINAL SENTENCE and take its last note; fall
+        # back to the last note overall only if that sentence names none.
+        tail = _normalise_accidentals(_final_sentence(resp))
+        ns = notes_in(tail) or notes_in(_normalise_accidentals(resp))
+        return bool(ns) and bool(enharm(ns[-1]) & enharm(target_root))
+    return any(enharm(n) & enharm(target_root) for n in notes_in(resp))
+
+
+def _normalise_accidentals(text):
+    """Rewrite spelled-out accidentals to symbol form before note parsing.
+
+    Models gloss their answer -- "**F#** (F-sharp)", "Eb (E-flat)". NOTE_RE
+    stops at the hyphen, so "F-sharp" parses as a bare "F", and taking the
+    last note named then yields F instead of F#. Normalising first keeps the
+    gloss from overwriting the answer it is restating."""
+    import re as _re
+    t = _re.sub(r"\b([A-G])[-\u2010-\u2015\s]?sharp\b", r"\1#", text or "", flags=_re.I)
+    t = _re.sub(r"\b([A-G])[-\u2010-\u2015\s]?flat\b", r"\1b", t, flags=_re.I)
+    return t
+
+
+def _final_sentence(text):
+    """Last sentence of a worked answer: the conclusion, not the working."""
+    t = " ".join((text or "").split())
+    if not t:
+        return ""
+    parts = [x for x in re.split(r"(?<=[.!?])\s+|\n+", t) if x.strip()]
+    return parts[-1] if parts else t
 
 
 def main():
@@ -148,7 +175,13 @@ def main():
                 rows.append({"item_id": it["item_id"], "version": version,
                              "framing": framing, "expected": target_root,
                              "correct_letter": correct_letter, "question": q,
-                             "response": " ".join(resp.split())[:600],
+                             # rebuttal fix (2026-12-05): no truncation. The old
+                             # [:600] cut off most `cot` responses before their
+                             # stated conclusion (confirmed: 68-95% of saved
+                             # Gemini cot rows hit exactly 600 chars), making
+                             # offline rescoring of cot impossible even though
+                             # `ok` above was correctly computed on the full text.
+                             "response": " ".join(resp.split()),
                              "correct": int(ok)})
     out = RESULTS_ROOT / "mechanism" / f"knowledge_framing_{tag}.csv"
     out.parent.mkdir(parents=True, exist_ok=True)

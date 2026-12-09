@@ -1,0 +1,4322 @@
+[
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (D major)."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from A major to D major in bars 9\u201316, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014per the analysis (home key A major, pivot chord A7 at bar 9), it modulates there into a major key."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the A7 at bar 9 functions as V7 of D, so it modulates from A major to D major (a major key)."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014at bar 9 the A7 (A\u2013C#\u2013E\u2013G) points to a modulation to a major key (D major)."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key (F# minor)."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014around bars 9\u201316 it modulates from A major to F# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C#7 functions as a pivot/dominant to F# minor, so the progression modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C#7 at bar 9 functions as V7 of F#, so the music modulates to F# minor."
+ },
+ {
+  "item_id": "modgen_A_IV_vi_022",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the C#, E#, G#, B sonority at bar 9 spells C#7 (V of F#), indicating a modulation to a minor key (F# minor)."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new major key (E major)."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in A major, it modulates partway through to E major (a major key)."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the B7 at bar 9 pivots into the dominant key (E major), so the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the B7 at bar 9 functions as V7 of E, indicating a modulation to E major (the dominant of A major)."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the B\u2013D#\u2013F#\u2013A (B7) at bar 9 implies a modulation to the dominant, E major (a major key)."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key, specifically B minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in A major, it modulates to B minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the F#7 pivot at bar 9 indicates a modulation to a minor key."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F#7 functions as V7 of B, indicating a modulation to B minor."
+ },
+ {
+  "item_id": "modgen_A_V_ii_047",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the F#7 sonority at bar 9 (F#, A#, C#, E) implies a shift toward B minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 into a new major key (E major)."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014it modulates from A major to E major, which is a major key."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014via the B7 pivot at bar 9, it modulates from A major into a new major key."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the B7 functions as V7 of E, so it modulates from A major to E major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the B\u2013D#\u2013F#\u2013A sonority at bar 9 (a B7) implies a move to E major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new minor key, specifically C# minor."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates from A major to C# minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via the pivot chord G#7 into a minor key (C# minor)."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the G#7 functions as V7 of C# and pivots into C# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_V_iii_026",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the G#\u2013B#\u2013D#\u2013F# sonority in bar 9 is G#7 (V of C#), indicating a modulation to a minor key (C# minor)."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key (G major)."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014this progression modulates from A major to G major partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via D7 (V7 of G) into G major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the D7 functions as V7 of G, indicating a modulation to G major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the D\u2013F#\u2013A\u2013C chord at bar 9 is D7 (V7 of G), indicating a modulation to G major."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new minor key, specifically B minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in A major, it modulates around bars 9\u201316 to B minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in A major, the F#7 at bar 9 acts as a pivot to B minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the F#7 at bar 9 functions as V7 of B, so the progression modulates to B minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_ii_033",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the F#, A#, C#, E sonority at bar 9 is F#7 functioning as V/ii in A major, implying a brief tonicization of B minor rather than a true modulation."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to G major, a major key."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in A major it modulates partway through to G major, which is a major key."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on D7 to modulate into G major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via D7 at bar 9 acting as V7 of G (flat-VII in A), it modulates to G major."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C (D7) functions as V7 of G, indicating a modulation to a major key (G major)."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to F# minor, a minor key."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis it modulates from A major to F# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C#7 acts as a pivot into the relative minor (F# minor), so the progression modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C#7 at bar 9 acts as V7 of F# minor (the vi), so it modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_A_bVII_vi_036",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the bar\u20119 pitch set C#, E#, G#, B forms C#7 (V of F#), indicating a modulation from A major to F# minor, i.e., to a minor key."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates partway through, landing at bar 9 in a new major key (E-flat major)."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates in bars 9\u201316 to Eb major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in B\u266d major, it modulates at bar 9 via the pivot chord B\u266d7 into E\u266d major (a major key)."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014partway through it modulates to E-flat major."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Bb\u2013D\u2013F\u2013Ab sonority at bar 9 is Bb7 (V7 of Eb), indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, specifically C minor."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in B-flat major it modulates around bars 9\u201316 to C minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on G7 and modulates into a minor key."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G7 at bar 9 functions as V7 of C, and since C is the ii in Bb major the modulation is to a minor key (C minor)."
+ },
+ {
+  "item_id": "modgen_As_IV_ii_035",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No; it stays in B-flat major\u2014bar 9\u2019s G\u2013B\u2013D\u2013F is G7 (V/ii), briefly tonicizing C minor rather than truly modulating."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new major key, E-flat major."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from B-flat major to E-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using Bb7 at bar 9 as a pivot, it modulates to a new key in the major mode."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the Bb7 at bar 9 functions as V7 of Eb, so it modulates to a major key (E-flat major)."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Bb7 sonority at bar 9 (Bb\u2013D\u2013F\u2013Ab) functions as V of Eb, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new minor key (D minor)."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates from B-flat major to D minor partway through (bars 9\u201316), so the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the A7 pivot at bar 9 signals a modulation from B\u266d major to a minor key (D minor)."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the A7 in bar 9 functions as V7 of D, indicating a modulation to D minor."
+ },
+ {
+  "item_id": "modgen_As_IV_iii_003",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the A\u2013C#\u2013E\u2013G at bar 9 is A7 (V of D), indicating a modulation from Bb major to a minor key (D minor)."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to a new major key (Eb major)."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from B-flat major to E-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 it pivots on Bb7 into a new, major key (likely Eb major)."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014around bar 9 it modulates to E\u266d major (a major key), with B\u266d7 functioning as V7 of E\u266d."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Bb7 sonority at bar 9 (Bb, D, F, Ab) functions as V7, indicating a modulation from Bb major to Eb major."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to G minor, a minor key."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from Bb major to G minor, which is a minor key (around bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the D7 acts as V of G, indicating a modulation from B\u266d major to G minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the D7 functions as V7 of G, indicating a modulation from B-flat major to G minor."
+ },
+ {
+  "item_id": "modgen_As_IV_vi_065",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C (a D7) implies a shift to G minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in Bb major, it modulates to F major (a major key) in bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there\u2019s a modulation at bar 9 via C7, and the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C7 at bar 9 functions as V7 of F, indicating a modulation to F major."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No; despite the C\u2013E\u2013G\u2013Bb (C7) at bar 9 indicating V/V, the music remains in Bb major rather than modulating to a new key."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key, specifically C minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the tool, it modulates partway from B-flat major to C minor, which is a minor key (around bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the G7 acts as a pivot into C minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G7 at bar 9 acts as V7 of C, and since C is the ii in Bb major, the modulation is to C minor."
+ },
+ {
+  "item_id": "modgen_As_V_ii_062",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the G\u2013B\u2013D\u2013F chord in bar 9 is G7 (V of C), implying a brief modulation/tonicization to C minor\u2014i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates partway through, at bar 9, to a new major key (F major)."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from B-flat major to F major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on C7 to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the C7 at bar 9 functions as V7 of F, and since F is the V degree in Bb major, the modulation is to F major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the C\u2013E\u2013G\u2013Bb (C7) implies a move to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to D minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, it modulates from B-flat major to D minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the A7 at bar 9 pivots from Bb major toward D minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via A7 as V of D, it modulates from B-flat major to D minor."
+ },
+ {
+  "item_id": "modgen_As_V_iii_031",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s A\u2013C#\u2013E\u2013G (A7) implies a brief modulation to D minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to F major, a major key."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from B-flat major to F major, which is a major key."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C7 functions as a pivot to the dominant key, F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014using C7 as V7 of F, it modulates from B\u266d major to F major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it modulates to the dominant key, F major."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates into a new minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from B-flat major to G minor, which is a minor key (the relative minor)."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the D7 functions as a pivot, indicating a modulation from B-flat major to a minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the D7 at bar 9 (V7 of G), it modulates to G minor."
+ },
+ {
+  "item_id": "modgen_As_V_vi_023",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the D7 sonority at bar 9 (D\u2013F#\u2013A\u2013C) functions as V7 of G, indicating a modulation to a minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates partway through\u2014at bar 9\u2014to a new major key (A\u266d major)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in B-flat major, it modulates partway through to A-flat major (a major key)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the Eb7 acts as a dominant to pivot into Ab, so the new key is major."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Eb7 functions as V7 of Ab (flat-VII of Bb), so the progression modulates to Ab major."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the Eb7 (Eb\u2013G\u2013Bb\u2013Db) acts as V7 of Ab, indicating a modulation to a major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to D minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in B-flat major, it modulates to D minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the A7 acts as a pivot to D minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the A7 functions as V7 of D, so the music modulates to D minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_As_bVII_iii_002",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the A\u2013C#\u2013E\u2013G sonority at bar 9 is A7 (V of D), implying a move from Bb major into a minor key (D minor)."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key, Ab major."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates partway through from Bb major to Ab major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the Eb7 acts as V7 of Ab, indicating a modulation to a new major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Eb7 functions as V7 of Ab, so the music modulates to Ab major."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the progression stays in B-flat major; the Eb\u2013G\u2013Bb\u2013Db at bar 9 is an Eb7 (bluesy IV7/secondary color), not a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to G minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014this progression modulates from Bb major to G minor, a minor key, around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the D7 functions as a pivot, modulating from Bb major into a minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the D7 at bar 9 functions as V7 of G, indicating a modulation to G minor."
+ },
+ {
+  "item_id": "modgen_As_bVII_vi_049",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C (D7) implies a move to G as tonic, i.e., a modulation to a minor key (the relative minor)."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to E major, a major key."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from B major to E major, and the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; starting in B major, it pivots on B7 at bar 9 to a new key that is major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the B7 at bar 9 functions as V7 of E, so it modulates to E major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014by bar 9 the chord B\u2013D#\u2013F#\u2013A (a B7 with A natural outside B major) points to a modulation to E major."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key, specifically C# minor."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis it modulates from B major to C# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates from B major to a minor key (C# minor), using G#7 as the pivot dominant."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the G#7 acts as V7 of C#, indicating a modulation from B major to C# minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_B_IV_ii_009",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the G#7 sonority at bar 9 (G#, B#, D#, F#) functions as V of C#, indicating a modulation to a minor key (C# minor)."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new major key (E major)."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes: it modulates from B major to E major, which is a major key."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via the B7 pivot to E major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the pivot B7 (V7 of E), it modulates to E major."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the pitches B, D#, F#, A form B7 (V of E), indicating a modulation to a major key (E major)."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, G# minor."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in B major, it modulates to G# minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on Eb7 and modulates, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014around bar 9 the pivot chord E\u266d7 acts as V7 of A\u266d (G\u266f) minor, so it modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_B_IV_vi_057",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the Eb\u2013G\u2013Bb\u2013Db sonority is a secondary dominant (V/iii) in B major that only tonicizes the relative minor (G# minor), not a true modulation."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new major key (F# major)."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in B major, it modulates partway through to F# major (a major key)."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 it pivots on C#7 to the dominant key of F# major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the pivot C#7 (V7 of F#), it modulates to F# major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the C#, E#, G#, B sonority at bar 9 forms C#7 (V of F#), indicating a modulation to F# major."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates at bar 9 to a new key, and the new key is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from B major to C# minor, a minor key."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on G#7 from B major into C# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G#7 at bar 9 functions as V7 of C#, indicating a modulation to C# minor."
+ },
+ {
+  "item_id": "modgen_B_V_ii_050",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it modulates from B major to C# minor, as the G#7 sonority (G#, B#, D#, F#) functions as V of C#."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014around bar 9 it modulates to a new major key, F# major."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014this progression modulates partway through to F-sharp major, a major key."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the pivot chord at bar 9 (C#7) indicates a modulation from B major to its dominant, F# major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C#7 at bar 9 functions as V7 of F#, indicating a modulation to F# major."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014given B major as the home key and bar 9\u2019s pitches C#, E#, G#, B forming C#7 (V of F#), it modulates to the dominant, which is major (F# major)."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new minor key (E-flat minor)."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from B major to E\u266d minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the Bb7 acts as a dominant pivot, indicating a modulation to a new key that is major."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the Bb7 at bar 9 functions as V7 of Eb, and since Eb is the iii in B major the modulation is to a minor key\u2014E-flat minor."
+ },
+ {
+  "item_id": "modgen_B_V_iii_059",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it modulates, with the Bb\u2013D\u2013F\u2013Ab (V7 of Eb) implying a new major key."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key (A major)."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014per the analysis, it modulates from B major to A major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via the E7 pivot to a new major key."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014around bar 9 the E7 functions as V7 of A, indicating a modulation to A major."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes: the E7 at bar 9 (E, G#, B, D) points to A as a new key area, but whether it is A major or A minor cannot be determined from these pitches alone."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates partway through at bar 9 to a new minor key, G# minor."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014midway it modulates from B major to G# minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via Eb7 to Ab major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the Eb7 at bar 9 functions as V7 of A\u266d, so it modulates to the vi key, A\u266d (G\u266f) minor."
+ },
+ {
+  "item_id": "modgen_B_bVII_vi_014",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Eb7 in bar 9 (Eb\u2013G\u2013Bb\u2013Db) functions as V of Ab, indicating a modulation to A-flat major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (F major)."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014it modulates partway through from C major to F major, a major key."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C7 acts as a pivot to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 it modulates to F major (a major key)."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s C\u2013E\u2013G\u2013Bb forms C7 (V7 of F), indicating a modulation to F major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key, specifically D minor."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in C major, it modulates partway through to D minor, a minor key (bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using the A7 pivot at bar 9, the progression modulates partway through, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the A7 at bar 9 functions as V7 of D, and since D is the ii degree in C, the modulation is to D minor."
+ },
+ {
+  "item_id": "modgen_C_IV_ii_013",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014bar 9\u2019s A\u2013C#\u2013E\u2013G is A7 (V/ii), a secondary dominant that briefly tonicizes D minor (minor) rather than a true modulation."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new key, and the new key is major (F major)."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates partway through from C major to F major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C7 functions as a pivot to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014it modulates to F major (a major key), with C7 at bar 9 acting as V7 of F."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014at bar 9 the C\u2013E\u2013G\u2013B\u266d (C7) implies a move to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new key, specifically E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes, it modulates partway through to E minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the B7 functions as a pivot to E minor, so the music modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the B7 at bar 9 functions as V7 of E, indicating a modulation to the minor key E minor."
+ },
+ {
+  "item_id": "modgen_C_IV_iii_046",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014at bar 9 the B\u2013D#\u2013F#\u2013A (B7) implies a move to E minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates partway through\u2014at bar 9\u2014to a new major key (F major)."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in C major, it modulates in bars 9\u201316 to F major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the C7 at bar 9 functions as V7 of F, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the C7 functions as V7 of F, so it modulates from C major to F major (a major key)."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s C\u2013E\u2013G\u2013Bb (C7 = V/IV) points to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to A minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from C major to A minor, which is a minor key, around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there\u2019s a midstream modulation, and the new key is minor (signaled by the E7 pivot at bar 9)."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the E7 acts as V7 of A, indicating a modulation from C major to A minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_C_IV_vi_054",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014given the home key of C major and the E\u2013G#\u2013B\u2013D (E7) sonority at bar 9, it modulates toward A minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new key, which is major (G major)."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from C major to G major, and the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the D7 functions as V of G, so it modulates to a major key."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the D7 pivot at bar 9 (V7 of G), it modulates from C major to G major (a major key)."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C (D7) implies a modulation/tonicization to G major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to a new minor key, D minor."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in C major, it modulates partway through to D minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the A7 functions as a pivot to a new minor key."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the A7 at bar 9 functions as V7 of D (the ii in C), indicating a modulation to D minor."
+ },
+ {
+  "item_id": "modgen_C_V_ii_064",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the home key remains C major; the A\u2013C#\u2013E\u2013G sonority at bar 9 is an A7 (V/ii) that briefly tonicizes D minor rather than a true modulation."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates at bar 9 to G major, a major key."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014this progression modulates partway through to G major (a major key), around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on D7 to G major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014around bar 9 the D7 functions as V7 of G, so it modulates from C major to G major."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the D\u2013F#\u2013A\u2013C sonority at bar 9 is D7 (V7 of G), indicating a modulation to G major (major)."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key (E minor)."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from C major to E minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the B7 functions as V of E, indicating a modulation to E minor (i.e., a minor key)."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014B7 functions as V7 of E, so the progression modulates from C major to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_C_V_iii_055",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014it modulates to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new major key, specifically G major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates partway through to G major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates from C major to G major (a major key), using D7 as the pivot."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the D7 (V7 of G) signals a modulation to G major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the D\u2013F#\u2013A\u2013C at bar 9 forms D7 (V of G), indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new minor key, A minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; it shifts from C major to A minor around bars 9\u201316, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in C major, the E7 at bar 9 functions as V of A and pivots into A minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the E7 at bar 9 acts as V7 of A, and since A is the vi degree in C major, the progression modulates to A minor."
+ },
+ {
+  "item_id": "modgen_C_V_vi_071",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s E\u2013G#\u2013B\u2013D (E7) indicates a shift to A minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new key, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from C major to B-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the F7 at bar 9 (per the analysis) functions as V7 of B-flat, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F7 functions as V7 of B\u266d, indicating a modulation to B\u266d major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s F7 (F, A, C, Eb) implies a modulation to B-flat, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new minor key, specifically D minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014 it modulates from C major to D minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014this progression modulates partway through, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the A7 at bar 9 functions as V7 of D, indicating a modulation to D minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_ii_001",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the A\u2013C#\u2013E\u2013G sonority at bar 9 (A7) points to a move toward D minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key (Bb major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from C major to B-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the F7 pivot chord signals a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014using the F7 at bar 9 as V7 of B\u266d, the progression modulates from C to B\u266d major (i.e., to a major key)."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the progression does not modulate; it remains in C major, and the F\u2013A\u2013C\u2013E\u266d chord in bar 9 is an F7 (borrowed/secondary) rather than establishing a new key."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014partway through it modulates at bar 9 to a minor key (E minor)."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from C major to E minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in C major, it modulates via the B7 pivot into E minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the B7 at bar 9 functions as V7 of E, indicating a modulation from C major to the minor key of E minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_iii_011",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the bar-9 pitches B, D#, F#, A form B7 (V of E), indicating a modulation to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key (Bb major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to Bb major, which is a major key."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; the F7 at bar 9 pivots from C major into B-flat major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the F7 at bar 9 acts as V7 of B\u266d (the \u266dVII in C), so it modulates to a major key (B\u266d major)."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it modulates toward a major key (B-flat major), as implied by the F\u2013A\u2013C\u2013E\u266d (F7) sonority."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to A minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from C major to A minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the E7 at bar 9 functions as V of A minor, indicating a modulation to a minor key."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the E7 functions as V7 of A, so the progression modulates to A minor."
+ },
+ {
+  "item_id": "modgen_C_bVII_vi_008",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the E\u2013G#\u2013B\u2013D sonority in bar 9 (E7, V of A) indicates a modulation to the relative minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates around bar 9, and the new key is major (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from Db major to F# major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the C#7 at bar 9 functions as V7 of F# (Gb), indicating a modulation from Db major to a new major key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the C#7 pivot in bar 9 (V7 of F#), it modulates from Db major to F# (Gb) major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the C#7 sonority in bar 9 indicates a modulation to a major key (toward F#/Gb major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, Eb minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis it modulates from D\u266d major to E\u266d minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; it modulates around bar 9 via the pivot Bb7 to Eb major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 it modulates via Bb7 to Eb minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_ii_012",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the Bb7 sonority at bar 9 (Bb, D, F, Ab) is a secondary dominant (V/ii) that briefly tonicizes E\u266d minor within D\u266d major rather than a true modulation."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new major key (F# major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014around bars 9\u201316 it modulates to F# major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots via C#7 (V7 of F#) into a new major key, F# (Gb) major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the C#7 functions as V7 of F# (Gb), so the music modulates from Db major to a major key (F#/Gb major)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the bar\u20119 pitches C#, E#, G#, and B form C#7 (V of F#/Gb), indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to F minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to F minor, which is a minor key (around bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots via C7 and modulates from Db major to a minor key (F minor)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the C7 functions as V7 of F, so it modulates from Db major to F minor, i.e., to a minor key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_iii_052",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the C7 (C\u2013E\u2013G\u2013Bb) in bar 9 implies a modulation to F minor, i.e., to a minor key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the automatic analysis, it modulates at bar 9 to F# major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014midway it modulates from Db major to F# major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in Db major, it modulates around bar 9 via C#7 into a new major key."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C#7 at bar 9 functions as V7 of F#/Gb (the IV degree of Db), so it modulates to a major key: Gb/F# major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the bar-9 C#\u2013E#\u2013G#\u2013B (C#7/Db7) moves away from the home key of Db major toward F#/Gb, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new key, and the new key is minor (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to Bb minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the F7 acts as a pivot into Bb minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F7 functions as V7 of Bb, indicating a modulation to Bb minor."
+ },
+ {
+  "item_id": "modgen_Cs_IV_vi_032",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the F\u2013A\u2013C\u2013Eb at bar 9 (F7, V of B\u266d) signals a move to the relative minor, so the new key area is minor."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to Ab major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, it modulates from Db major to Ab major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using Eb7 at bar 9 as a pivot (V of V), it modulates from Db major to the dominant key, Ab major (i.e., to a major key)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the Eb7 at bar 9 functions as V7 of Ab, so it modulates to a major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Eb\u2013G\u2013Bb\u2013Db sonority is Eb7 (V of Ab), implying a modulation to Ab major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a minor key (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from D-flat major to E-flat minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the Bb7 functions as V of Eb, indicating a modulation to a major key (Eb major)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the progression modulates at bar 9 via Bb7 (V7 of Eb), and since Eb is the ii of Db major, the new key is minor (Eb minor)."
+ },
+ {
+  "item_id": "modgen_Cs_V_ii_028",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No; Bb\u2013D\u2013F\u2013Ab at bar 9 is Bb7 (V/ii), a secondary dominant within Db major, so no new key (major or minor) is established."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key, B major."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from D-flat major to B major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the F#7 at bar 9 acts as a pivot, indicating a modulation from D\u266d major to a new major key (functioning as V of B)."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F#7 acts as V7 of B (enharmonic bVII of Db), so it modulates to a major key (B major)."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s F#7 (F#, A#, C#, E) implies V of B/Cb, so it modulates to a major key."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to B-flat minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from Db major to Bb minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on F7 to Bb minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the F7 at bar 9 functions as V7 of B-flat, so the music modulates to B-flat minor."
+ },
+ {
+  "item_id": "modgen_Cs_bVII_vi_024",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the F\u2013A\u2013C\u2013E\u266d sonority at bar 9 is F7 (V of B\u266d), indicating a modulation to B\u266d minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to G major, which is a major key."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from D major to G major, and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using D7 at bar 9 as a pivot, it modulates from D major to G major (a major key)."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the D7 at bar 9 acts as V7 of G, so it modulates from D major to G major (a major key)."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C (a D7 with C natural) functions as V7 of G, implying a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 the progression modulates to a new key, and the new key is minor (E minor)."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014around bars 9\u201316 it modulates from D major to E minor, a minor key."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the B7 at bar 9 functions as V of E, indicating a modulation from D major to a minor key (E minor)."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: at bar 9 the B7 functions as V7 of E, and since E is the ii in D major the modulation is to E minor."
+ },
+ {
+  "item_id": "modgen_D_IV_ii_038",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the B\u2013D#\u2013F#\u2013A sonority at bar 9 is a secondary dominant (V/V) within D major, not a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key, G major."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in D major, it modulates by bars 9\u201316 to G major, which is a major key."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there is a modulation partway through (via the D7 at bar 9), and the new key is major."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; it modulates to G major (a major key), via the D7 at bar 9 functioning as V7 of G."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C (D7) functions as V7 of G, indicating a modulation to G major (a major key)."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates partway through\u2014at bar 9\u2014to a new minor key, F# minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes: it modulates from D major to F# minor, a minor key."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C#7 functions as a dominant to F# minor, so it modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C#7 at bar 9 functions as V7 of F#, indicating a modulation to F# minor."
+ },
+ {
+  "item_id": "modgen_D_IV_iii_067",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s C#, E#, G#, B (a C#7) indicates a modulation to F# minor."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the automatic analysis, it modulates at bar 9 to G major, a major key."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in D major, it modulates partway through to G major, which is a major key."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the D7 functions as V7 of G, so it modulates to a new key in the major mode (G major)."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the D7 in bar 9 functioning as V7 of G, it modulates from D major to G major."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the D\u2013F#\u2013A\u2013C (D7) sonority functions as V of G, indicating a modulation to G major (a major key)."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014there\u2019s a modulation at bar 9 to B minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from D major to B minor, which is a minor key, around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014after the F#7 at bar 9 it modulates from D major to B minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the F#7 at bar 9 functions as V7 of B, indicating a modulation to B minor."
+ },
+ {
+  "item_id": "modgen_D_IV_vi_007",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the F#7 (F#, A#, C#, E) in bar 9 functions as V7 of B, indicating a modulation to the relative minor (B minor)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (A major)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from D major to A major, which is a major key."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on E7 to modulate from D major to A major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014using E7 as V7 of A, it modulates to A major (a major key)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the E7 (E\u2013G#\u2013B\u2013D) points to the dominant key A, which is major."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to E minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from D major to E minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in D major, the B7 at bar 9 (V of E) pivots into a new key, which is minor (E minor)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the B7 functions as V7 of E, so the music modulates to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_D_V_ii_061",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014bar 9\u2019s B\u2013D#\u2013F#\u2013A (a B7, V of ii) is a secondary dominant within D major, tonicizing E minor briefly rather than modulating to a new key."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates partway through, moving at bar 9 to a new major key (A\u266d major)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in Eb major, it modulates around bars 9\u201316 to Ab major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using Eb7 at bar 9 as a pivot (V7/IV), it modulates from Eb major to a new major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Eb7 acts as V7 of Ab, so the progression modulates to Ab major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s Eb7 (Eb\u2013G\u2013Bb\u2013Db) functions as V7 of Ab, indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to F minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in E-flat major, it modulates to F minor (a minor key) in bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the C7 functions as a pivot, modulating from E-flat major into F minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the C7 functions as V7 of F, and since F is the ii degree in Eb, the new key is F minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_ii_027",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it modulates to a minor key, specifically F minor (implied by the C7 chord)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E-flat major to A-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; around bar 9 the Eb7 acts as a pivot to Ab major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: at bar 9 the Eb7 functions as V7 of Ab (the IV of Eb), so it modulates to a major key\u2014Ab major."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Eb, G, Bb, Db at bar 9 spell an Eb7 (V of Ab), indicating a modulation to the major key of Ab."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, G minor."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014around bars 9\u201316 it modulates from Eb major to G minor, i.e., to a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the D7 (V of G) pivots from Eb major into a new key, which is minor (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the D7 acts as V7 of G, so the music modulates to a minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_IV_iii_063",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the D7 sonority at bar 9 (D, F#, A, C) implies a modulation to G minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new key, and the new key is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in E-flat major, it modulates partway through to B-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the F7 pivot indicates a modulation to a new major key (the dominant, B\u266d major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F7 functions as V7 of Bb, so the progression modulates to a major key (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it shifts to the dominant, B-flat major (a major key)."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, specifically F minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates from E-flat major to F minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the C7 at bar 9 (V of F) signals a modulation from Eb major to a minor key, namely F minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the C7 pivot (V7 of F) implies a modulation from Eb major to F minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_ii_043",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the C\u2013E\u2013G\u2013Bb in bar 9 is C7 (with E natural), a secondary dominant that briefly tonicizes ii (F minor) rather than a full modulation."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new key, which is major (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E-flat major to B-flat major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in E\u266d major, the F7 at bar 9 acts as a V/V pivot, indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the pivot F7 at bar 9, it modulates from Eb major to Bb major (a major key)."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No; it remains in Eb major\u2014the F-A-C-Eb at bar 9 is an F7 (V7/V) secondary dominant, not a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new key, and the new key is minor (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from E-flat major to G minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via D7 to a minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 it pivots via D7 to G minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_iii_039",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the D\u2013F#\u2013A\u2013C chord at bar 9 (V7 of G) signals a modulation to a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new major key, specifically B-flat major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from Eb major to Bb major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using the F7 at bar 9 as a pivot to the dominant (Bb), the progression modulates, and the new key is major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the progression modulates at bar 9, where F7 (V7 of Bb) pivots into the new key of Bb major."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s F\u2013A\u2013C\u2013Eb (F7) points to the dominant, indicating a modulation to a major key (Bb major)."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new minor key, C minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in E-flat major, it modulates to C minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the G7 acts as a pivot into C minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the G7 functions as V7 of C, indicating a modulation to C minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_Ds_V_vi_044",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the G\u2013B\u2013D\u2013F at bar 9 is G7 (V of C) against Eb major, implying a move to C minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates at bar 9 to a new major key (Db major)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis it modulates from Eb major to Db major (a major key) in bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using Ab7 as a pivot at bar 9, it modulates to a new key that is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the Ab7 in bar 9 functions as V7 of Db, so it modulates to the major key of Db."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s Ab\u2013C\u2013Eb\u2013Gb (Ab7) functions as V7 of Db, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, specifically F minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E-flat major to F minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via the C7 pivot to a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C7 at bar 9 acts as V7 of F, and since F is the ii in Eb major, the progression modulates to F minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_ii_030",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014by bar 9 the C\u2013E\u2013G\u2013Bb (C7) points to F as a new center, so it modulates/tonicizes to a minor key (F minor)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new key, and the new key is major (Db major)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through (bars 9\u201316) it modulates from E\u266d major to D\u266d major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the pivot chord Ab7 (V7 of Db) signals a modulation to a new major key, Db major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the Ab7 at bar 9 functions as V7 of Db, indicating a modulation to Db major."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014at bar 9 the Ab7 sonority (Ab\u2013C\u2013Eb\u2013Gb) functions as V7 of Db, implying a modulation to Db major (a major key)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new minor key (C minor)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in E-flat major, it modulates around bars 9\u201316 to C minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on G7 to modulate from Eb major to the relative minor, C minor (i.e., a minor key)."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the G7 at bar 9 functions as V7 of C, so it modulates to C minor."
+ },
+ {
+  "item_id": "modgen_Ds_bVII_vi_006",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the G\u2013B\u2013D\u2013F sonority (G7) in bar 9 points to C minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key (A major)."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to A major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014via the E7 pivot at bar 9 it modulates from E major to A major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the E7 functions as V7 of A (the IV in E major), so it modulates to A major."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the E7 at bar 9 (E\u2013G#\u2013B\u2013D) functions as V of A, indicating a modulation to A major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to F# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to F-sharp minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there\u2019s a mid-phrase modulation, and the new key is minor (to F# minor via the C#7 pivot)."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: it modulates via the C#7 pivot to a minor key\u2014specifically F# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_ii_019",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the C#\u2013E#\u2013G#\u2013B sonority at bar 9 is a C#7 (V/ii) functioning as a secondary dominant within E major, not a modulation to a new major or minor key."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key (A major)."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014there is a modulation from the home key of E major to A major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; around bar 9 the E7 acts as V7 of A, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the E7 functions as V7 of A, so the music modulates to A major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No: the E\u2013G#\u2013B\u2013D sonority in bar 9 is E7 (a secondary dominant/V of IV) within E major, not a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to G# minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates partway through from E major to G# minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the Eb7 at bar 9 pivots the harmony from E major into G# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the Eb7 at bar 9 (V7 of Ab/G#), it modulates to the key on the iii degree, which is minor (G# minor/Ab minor)."
+ },
+ {
+  "item_id": "modgen_E_IV_iii_000",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the Eb\u2013G\u2013Bb\u2013Db sonority in bar 9 is an Eb7 (V7 of A\u266d), indicating a modulation to A-flat major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (A major)."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to A major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the E7 at bar 9 functions as V of A, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the E7 functions as V7 of A (the IV in E), so it modulates to A major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the E7 sonority at bar 9 (E, G#, B, D) departs from the home key of E major and points to A major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to a new minor key (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to C# minor, which is a minor key (around bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the G#7 acts as a pivotal dominant, indicating a modulation from E major to C# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the G#7 acts as V7 of C# (the vi degree), so the progression modulates to the minor key of C# minor."
+ },
+ {
+  "item_id": "modgen_E_IV_vi_048",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the G#7 sonority (G#, B#, D#, F#) in bar 9 functions as V of C#, indicating a modulation to the relative minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key, specifically B major."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates partway from E major to B major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the progression modulates partway through, using F#7 at bar 9 as a pivot into a major key (the dominant, B major)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the F#7 at bar 9 functions as V7 of B, so it modulates to B major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s F#7 (F#, A#, C#, E) implies a modulation to the dominant, which is major."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates partway through, at bar 9, to a new minor key (F# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from E major to F-sharp minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using C#7 as a pivot at bar 9, it modulates from E major to F# minor (i.e., to a minor key)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the C#7 functions as V7 of F#, so it modulates to a minor key (F# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_ii_051",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014at bar 9 the C#\u2013E#\u2013G#\u2013B (C#7) functions as V7 of F#, indicating a modulation to a minor key (F# minor)."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates partway through at bar 9 to a new major key (B major)."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, it modulates from E major to B major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the F#7 pivot indicates a modulation from E major to a new major key (B major)."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the F#7 at bar 9 functions as V7 of B (the V degree of E), so it modulates to B major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No; it stays in E major\u2014the F#\u2013A#\u2013C#\u2013E at bar 9 is a secondary dominant (V/V), not a true modulation to a new key."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to G# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates from E major to G# minor, a minor key."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the Eb7 at bar 9 functions as V7 of Ab, indicating a modulation there to a new key, and the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the Eb7 in bar 9 acting as V7 of Ab, it modulates to the mediant, which is minor (G# minor/Ab minor)."
+ },
+ {
+  "item_id": "modgen_E_V_iii_037",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s Eb\u2013G\u2013Bb\u2013Db (Eb7) implies a modulation toward Ab, but that dominant alone doesn\u2019t reveal whether the new key is major or minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to B major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in E major it modulates around bars 9\u201316 to B major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots via F#7 to B major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the F#7 at bar 9 functions as V7 of B, so the progression modulates from E major to B major."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the E\u2011major progression modulates to its dominant at bar 9, as the F#\u2013A#\u2013C#\u2013E (F#7) sonority implies B major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, specifically C# minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to C# minor, which is a minor key (around bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014via the G#7 pivot (V of C#), it modulates from E major to the relative minor, C# minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G#7 at bar 9 functions as V7 of C#, indicating a modulation to C# minor."
+ },
+ {
+  "item_id": "modgen_E_V_vi_016",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the G#, B#, D#, F# sonority at bar 9 is G#7 (V of C#), signaling a modulation to the relative minor, C# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates at bar 9 to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the A7 pivot indicates a modulation from E major into a new major key (D major)."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014A7 functions as V7 of D, so the progression modulates to D major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No; it stays in E major\u2014the A\u2013C#\u2013E\u2013G at bar 9 is a dominant-quality IV (A7) and doesn\u2019t establish a new key."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to F# minor, a minor key."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from E major to F\u266f minor, a minor key (bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the C#7 acts as a pivot into F# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the C#7 at bar 9 (V7 of F#), it modulates from E major to F# minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_E_bVII_ii_015",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No: it stays in E major, as the bar 9 sonority C#\u2013E#\u2013G#\u2013B is a secondary dominant (V/ii) that only tonicizes F# minor rather than modulating to it."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014based on the analysis, it modulates partway through from E major to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014after the A7 pivot in bar 9 it modulates, and the new key is major (to D major)."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the A7 at bar 9 functions as V7 of D, so it modulates from E major to D major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014at bar 9 the pitches A\u2013C#\u2013E\u2013G form A7 (V7 of D), implying a brief modulation from E major to D major (a major key)."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to a new key, which is minor (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to C# minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the G#7 acts as a pivot to the relative minor, so it modulates to a minor key (C# minor)."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G#7 at bar 9 functions as V7 of C#, indicating a modulation to C# minor."
+ },
+ {
+  "item_id": "modgen_E_bVII_vi_029",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014starting in E major, the G#7 sonority at bar 9 (G#, B#, D#, F#) indicates a pivot to C# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new major key (Bb major)."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from F major to Bb major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014after starting in F major, it modulates around bar 9 via F7 to B-flat major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F7 functions as V7 of B-flat, so the music modulates to B-flat major."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014it modulates, and the new key is major (the F7 at bar 9 points to B\u266d major)."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from F major to G minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the D7 pivot at bar 9 implies a modulation from F major into a minor key (G minor)."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the D7 in bar 9 functions as V7 of G, indicating a modulation from F major to G minor."
+ },
+ {
+  "item_id": "modgen_F_IV_ii_025",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No; it does not modulate\u2014bar 9\u2019s D\u2013F#\u2013A\u2013C is a D7 (V/ii) that briefly tonicizes G minor within F major rather than establishing a new key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (Bb major)."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes, it modulates partway through to B-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the progression modulates at bar 9 via the F7 pivot, and the new key is major."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the F7 at bar 9 functions as V7 of B-flat, so the progression modulates to B-flat major."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the F\u2013A\u2013C\u2013Eb (F7) in bar 9 functions as V of Bb, indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates partway through at bar 9 to D minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through (around bars 9\u201316) it modulates from F major to D minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on A7 to D minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the A7 functions as V7 of D (the vi of F), so it modulates to D minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_F_IV_vi_042",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it pivots via A7 (A\u2013C#\u2013E\u2013G) to tonicize/modulate to D minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to C major, a major key."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Based on the automatic analysis, yes\u2014it modulates from F major to C major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using G7 as a pivot, it modulates from F major to the major key of C."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G7 at bar 9 functions as V7 of C, so it modulates to a major key (C major)."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014bar 9\u2019s G\u2013B\u2013D\u2013F forms a G7 (V/V) in F major, briefly tonicizing C major (major) but not constituting a true modulation."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new minor key (D minor)."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014there is a modulation from F major to D minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the A7 at bar 9 serves as a pivot to D minor, so it modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the A7 at bar 9 functions as V7 of D, so the music modulates to D minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_F_V_vi_034",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the A\u2013C#\u2013E\u2013G sonority is A7 (V of D), indicating a modulation to D minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (E\u266d major)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to E-flat major (a major key)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the Bb7 acts as a pivot to Eb major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the Bb7 at bar 9 functions as V7 of E\u266d, so the progression modulates to E\u266d major (a major key)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s Bb\u2013D\u2013F\u2013Ab (Bb7, V7 of E\u266d) indicates a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to G minor, a minor key."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through (bars 9\u201316) it modulates from F major to G minor, a minor key."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there\u2019s a modulation partway through, and the new key is minor (via the D7 pivot at bar 9)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes, it modulates to G minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_F_bVII_ii_070",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "It doesn\u2019t truly modulate; bar 9\u2019s D\u2013F#\u2013A\u2013C (D7) is V/ii in F major, briefly tonicizing G minor\u2014i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014this progression modulates partway through, shifting at bar 9 to a major key (B major)."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from F# major to B major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the F#7 at bar 9 acts as a pivot to B, so the modulation is to a major key."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the F#7 at bar 9 functions as V7 of B, so it modulates to a major key (B major)."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the F#7 sonority at bar 9 (F#, A#, C#, E) introduces E natural and functions as V of B, indicating a modulation to a major key (B major)."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, E-flat minor."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014there\u2019s a modulation from F# major to Eb minor, i.e., to a minor key."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there\u2019s a modulation at bar 9, using Bb7 as a pivot to the relative minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Bb7 functions as V7 of Eb, so the music modulates to the vi key, which is minor (E-flat/D-sharp minor)."
+ },
+ {
+  "item_id": "modgen_Fs_IV_vi_020",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it tonicizes the relative minor, D# minor (i.e., a modulation to minor)."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new major key (Db major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from F# major to D\u266d major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in F# major, it modulates around bar 9 via the Ab7 pivot to a new major key."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Ab7 functions as V7 of Db/C#, so it modulates to the dominant key, which is major."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the progression stays in F# major; the Ab\u2013C\u2013Eb\u2013Gb sonority in bar 9 is an Ab7 (enharmonic G#7), a secondary dominant (V/V), not a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014there\u2019s a modulation at bar 9 to G# minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014 it modulates from F# major to G# minor (a minor key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the Eb7 at bar 9 acts as V of Ab, so it modulates to a new major key (Ab major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the Eb7 as V7 of Ab, it modulates to Ab (G#) minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_ii_005",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the Eb\u2013G\u2013Bb\u2013Db sonority at bar 9 is an enharmonic D#7 (V/ii) that only tonicizes G# minor briefly, not a true modulation."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the tool, it modulates partway through at bar 9 to a new major key (D-flat major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to D-flat major, a major key."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via Ab7 (enharmonic G#7) into a new major key (Db/C# major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the Ab7 at bar 9 (V7 of Db/C#), it modulates to the dominant key, Db/C# major."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 it tonicizes/modulates to the dominant key, D-flat (C-sharp) major, as Ab\u2013C\u2013Eb\u2013Gb forms Ab7 (V of D-flat)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to B-flat minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014this progression modulates from F# major to B\u266d minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via the F7 pivot to a new key in the major mode (implying B-flat major)."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; at bar 9 the F7 serves as V7 of B-flat (the iii-related key), so it modulates to B-flat minor."
+ },
+ {
+  "item_id": "modgen_Fs_V_iii_056",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014by bar 9 the F\u2013A\u2013C\u2013E\u266d (F7) implies a modulation to a new major key (B\u266d major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key (E major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014around bars 9\u201316 it modulates from F# major to E major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via the pivot chord B7 (V of E) from F# major into a new major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the B7 functions as V7 of E, so the music modulates to E major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the B7 sonority at bar 9 (B, D#, F#, A) acts as V7 of E, indicating a modulation to a new key in E major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, G# minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates partway through to G# minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the Eb7 at bar 9 pivots away from F# major into a new major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Eb7 functions as V7 of Ab, so the music modulates from F# major to a minor key (Ab minor, enharmonically G# minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_ii_010",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014despite the Eb\u2013G\u2013Bb\u2013Db sonority (enharmonic D#7), it functions as a secondary dominant (V/ii) within F# major rather than a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new major key (E major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the analysis indicates a modulation from F# major to E major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates via B7 to E major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; at bar 9 the B7 functions as V7 of E, so it modulates from F# major to E major (a major key)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s B\u2013D#\u2013F#\u2013A (B7) implies a move to E major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key (B-flat minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates partway from F# major to B\u266d minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using the F7 pivot at bar 9, it modulates to a new major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the F7 pivot it modulates to B-flat minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_iii_060",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014by bar 9 the F\u2013A\u2013C\u2013E\u266d (F7) sonority functions as V of B\u266d, indicating a modulation to B\u266d major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes; it modulates at bar 9 to E major, a major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014this progression modulates from F# major to E major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots via B7 to a new key, and that new key is major (E major)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the B7 functions as V7 of E, so it modulates from F# major to E major (a major key)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the B\u2013D#\u2013F#\u2013A sonority in bar 9 is B7 (V of E), indicating a modulation to E major, i.e., a major key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes: it modulates at bar 9 to a new minor key\u2014E-flat minor."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in F\u266f major, it modulates to E\u266d minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it modulates away from F# major, with Bb7 functioning as V7 of Eb, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014Bb7 at bar 9 acts as V7 of Eb (D#), which is the vi degree of F# major, so the progression modulates to a minor key (Eb/D# minor)."
+ },
+ {
+  "item_id": "modgen_Fs_bVII_vi_058",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the pitches Bb\u2013D\u2013F\u2013Ab form Bb7 (enharmonic A#7), the dominant of Eb/D# minor, so it modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new major key (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014according to the analysis, it modulates from G major to C major in bars 9\u201316, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the G7 functions as a pivot to C, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G7 in bar 9 functions as V7 of C, indicating a modulation to the major key (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s G\u2013B\u2013D\u2013F (a G7) functions as V/IV, pointing to C major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key, A minor."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in G major, it modulates around bars 9\u201316 to A minor, a minor key."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014there\u2019s a mid-phrase modulation, and the new key is major (with E7 at bar 9 serving as the dominant pivot)."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the E7 pivot (V7 of A) signals a modulation from G major to A minor."
+ },
+ {
+  "item_id": "modgen_G_IV_ii_068",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the E7 (E\u2013G#\u2013B\u2013D) points to A as tonic, implying a modulation to a minor key (A minor)."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to C major, a major key."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in G major, it modulates to C major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 it pivots on G7 into C major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the G7 at bar 9 functions as V7 of C, so it modulates to a major key (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s G\u2013B\u2013D\u2013F chord is G7 (V7 of C), indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to B minor, a minor key."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from G major to B minor, a minor key (in bars 9\u201316)."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using F#7 as a pivot at bar 9, it modulates to a minor key (B minor)."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014around bar 9 it modulates, with F#7 acting as V7 of B and pointing to B minor."
+ },
+ {
+  "item_id": "modgen_G_IV_iii_069",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s F#7 (F#, A#, C#, E) functions as V of B, implying a modulation to a minor key (B minor)."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new major key (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in G major, it modulates to C major (a major key) around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the G7 functions as V of C, so it modulates to a major key (C major)."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the G7 at bar 9 functions as V7 of C, so the progression modulates to C major."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "The G\u2013B\u2013D\u2013F sonority at bar 9 (a G7 outside G major) implies a modulation toward C, but without E or E\u266d present there isn\u2019t enough evidence to tell whether the new key is major or minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014 it modulates at bar 9 to a new minor key, E minor."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from G major to E minor, a minor key."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the B7 functions as a pivot to the relative minor (E minor), so the progression modulates to a minor key."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the B7 at bar 9 functions as V7 of E, so it modulates from G major to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_G_IV_vi_045",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the B7 (B\u2013D#\u2013F#\u2013A) at bar 9 functions as V of E, indicating a modulation from G major to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new major key (D major)."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through (around bars 9\u201316) it modulates from G major to D major, which is a major key."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using A7 at bar 9 as a pivot, it modulates from G major to D major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the A7 at bar 9 functions as V7 of D, indicating a modulation to D major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the A7 chord in bar 9 signals a move to D major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to E minor, a minor key."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates from G major to E minor around bars 9\u201316, and the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014using the B7 pivot at bar 9, it modulates from G major to E minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014starting in G major, the B7 at bar 9 functions as V7 of E (the vi degree), so it modulates to E minor."
+ },
+ {
+  "item_id": "modgen_G_V_vi_040",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s B\u2013D#\u2013F#\u2013A (B7) indicates a move from G major to its relative minor, E minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates at bar 9 to a new major key, F major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in G major, it modulates partway through to F major, a major key."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014via the C7 at bar 9, it modulates away from G major into F major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the C7 (V7 of F), it modulates from G major to F major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s C\u2013E\u2013G\u2013B-flat (C7) implies V of F, indicating a modulation to F major."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the analysis, it modulates at bar 9 to a new minor key (B minor)."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from G major to B minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in G major, the F#7 at bar 9 acts as V of B and pivots to B minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F#7 acts as V7 of B, so the music modulates to B minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_iii_017",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; bar 9\u2019s F#\u2013A#\u2013C#\u2013E (F#7) points to B, indicating a modulation to a minor key (B minor)."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to F major, a major key."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014there\u2019s a modulation from G major to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots via C7 into a new key, and the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the C7 pivot (V7 of F), it modulates from G major to F major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014despite the C\u2013E\u2013G\u2013B\u266d (C7) in bar 9, it functions as a borrowed/secondary dominant (IV7) and the progression remains in G major without modulating."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new minor key (E minor)."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from G major to E minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the B7 acts as a pivot to the relative minor (E minor), so the new key is minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the B7 at bar 9 serves as V7 of E, indicating a modulation to the minor key of E minor."
+ },
+ {
+  "item_id": "modgen_G_bVII_vi_021",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes: the B\u2013D#\u2013F#\u2013A sonority at bar 9 is B7 (V7 of E), indicating a modulation from G major to E minor (a minor key)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014according to the tool, it modulates at bar 9 to a new major key (Db major)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates from A\u266d major to D\u266d major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014the Ab7 at bar 9 serves as a pivot (V of Db), indicating a modulation from Ab major to a new major key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the Ab7 acts as V7 of Db, indicating a modulation to Db major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014bar 9\u2019s Ab\u2013C\u2013Eb\u2013Gb spells Ab7 (V7 of Db), indicating a modulation to Db major (a major key)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to a new minor key, specifically Bb minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from Ab major to Bb minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in Ab major, it pivots on F7 around bar 9 to Bb major, so the new key is major."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F7 functions as V7 of Bb, indicating a modulation to Bb minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_ii_018",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes: the home key is A\u266d major, but bar 9\u2019s F\u2013A\u2013C\u2013E\u266d (F7) implies a move to B\u266d; however, those pitches alone don\u2019t determine whether the new key is B\u266d major or B\u266d minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates partway through, at bar 9, to a new major key (Db major)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014partway through it modulates to D-flat major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; it modulates around bar 9 via Ab7 to a new major key (Db major)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes: the Ab7 at bar 9 functions as V7 of Db, so the music modulates to the major key of Db."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the Ab\u2013C\u2013Eb\u2013Gb sonority at bar 9 is Ab7 (V/IV) functioning as a secondary dominant in Ab major, not a modulation to a new key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to F minor, a minor key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes; after starting in Ab major, it modulates in bars 9\u201316 to F minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014at bar 9 the C7 acts as V of F, pivoting from Ab major to its relative minor (F minor)."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; the C7 at bar 9 functions as V7 of F, so it modulates from Ab major to the minor key of F minor."
+ },
+ {
+  "item_id": "modgen_Gs_IV_vi_053",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014starting in Ab major, the bar\u20119 pitches C\u2013E\u2013G\u2013B\u266d form C7 (V of F), indicating a modulation to the relative minor, F minor."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to a new major key, E-flat major."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after beginning in A\u266d major, it modulates partway through to E\u266d major (a major key), as indicated for bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014starting in Ab major, the Bb7 at bar 9 functions as V of Eb, indicating a modulation to the major key (Eb major)."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the Bb7 at bar 9 functions as V7 of Eb (the V degree of Ab), indicating a modulation to a major key (Eb major)."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the Bb7 sonority (Bb\u2013D\u2013F\u2013Ab) functions as V7 of Eb, indicating a modulation to E-flat major (major)."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to Bb minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in A\u266d major, it modulates around bars 9\u201316 to B\u266d minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 it pivots on F7 and modulates into a minor key (Bb minor)."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the F7 functions as V7 of B-flat, so the music modulates to B-flat minor."
+ },
+ {
+  "item_id": "modgen_Gs_V_ii_066",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014bar 9\u2019s F\u2013A\u2013C\u2013Eb is F7 (V/ii), briefly tonicizing Bb minor within Ab major rather than modulating to a new key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014it modulates at bar 9 to F# major, a major key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes; it modulates from Ab major to F# major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes; it modulates around bar 9, and the new key is minor (F# minor), with C#7 acting as the pivot (V7 of F#)."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014the C#7 (enharmonic Db7) at bar 9 is V7 of F#/Gb, so the progression modulates to a major key (Gb/F# major)."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014the C#\u2013E#\u2013G#\u2013B sonority spells Db7 (V of Gb), indicating a modulation from Ab major to Gb major, i.e., to a major key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014the progression modulates at bar 9 to C minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014there\u2019s a modulation from Ab major to C minor (bars 9\u201316), so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes, it modulates partway through, and the new key is minor (C minor), using G7 at bar 9 as the pivot."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014via the G7 at bar 9 it modulates from Ab major to C minor, i.e., a minor key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_iii_041",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes\u2014around bar 9 the G\u2013B\u2013D\u2013F sonority (G7) functions as V of C, indicating a modulation to a minor key (C minor)."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d0_verdict",
+  "response": "Yes, it modulates at bar 9 to a new major key, F# major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014the progression modulates partway through from Ab major to F# major, which is a major key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the C#7 functions as V of F# (Gb), indicating a modulation to a new major key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes; it modulates to Gb (F#) major."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "a",
+  "rung": "d3_pivot_pitches",
+  "response": "Yes; the C#\u2013E#\u2013G#\u2013B chord in bar 9 is C#7 (V of F#), indicating a modulation to a major key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d0_verdict",
+  "response": "Yes\u2014at bar 9 it modulates to F minor, which is a minor key."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d1_target_key",
+  "response": "Yes\u2014after starting in A\u266d major, it modulates to F minor, which is a minor key, around bars 9\u201316."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d2_pivot_chord",
+  "response": "Yes\u2014around bar 9 the C7 acts as a pivot to F minor, so the new key is minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d2r_pivot_chord_rule",
+  "response": "Yes\u2014at bar 9 the C7 functions as V7 of F, indicating a modulation to F minor."
+ },
+ {
+  "item_id": "modgen_Gs_bVII_vi_004",
+  "version": "b",
+  "rung": "d3_pivot_pitches",
+  "response": "No\u2014the C\u2013E\u2013G\u2013Bb sonority at bar 9 is a C7 (V/vi) secondary dominant within Ab major, not a modulation to a new key."
+ }
+]

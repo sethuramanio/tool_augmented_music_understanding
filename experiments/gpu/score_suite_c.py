@@ -74,12 +74,66 @@ def gt_string_checkers(item):
             lambda c: c and item["ground_truth_b"].split(",")[0].split("--")[0].strip().lower() in c.lower())
 
 
+# 2026-12-09: motif and structure used independent keyword tests for the two
+# answers, and they were not mutually exclusive. "the same melodic idea but at
+# a DIFFERENT pitch" is an A-answer that also trips the B test on "differ"; 17%
+# of motif responses and 4.3% of structure responses satisfied BOTH. Because
+# twoAFC is is_a(correct_audio) and is_b(swapped_audio), a model that returns
+# one constant sentence scored CORRECT on every item -- the whole of Audio
+# Flamingo 3's apparent 87% on motif. Both are now decided by a single polarity
+# function, so exactly one of is_a/is_b can hold.
+_NEG = r"(?:rather than|instead of|as opposed to|not|never|without)\s+\w*\s*"
+
+
+def _negated(r, marker):
+    """True when `marker` occurs only inside a negation ("rather than new")."""
+    import re as _re
+    hits = [m.start() for m in _re.finditer(_re.escape(marker), r)]
+    if not hits:
+        return False
+    return all(_re.search(_NEG + r"[\w\s]{0,24}$", r[:h]) for h in hits)
+
+
+def _polarity(r, a_markers, b_markers):
+    """-> 'A', 'B' or '?'. B is checked on evidence that survives negation."""
+    r = " ".join((r or "").lower().split())
+    b_hit = [m for m in b_markers if m in r and not _negated(r, m)]
+    a_hit = [m for m in a_markers if m in r and not _negated(r, m)]
+    if b_hit and not a_hit:
+        return "B"
+    if a_hit and not b_hit:
+        return "A"
+    if a_hit and b_hit:
+        # both fire: prefer the one stated about the SECOND phrase/section,
+        # i.e. whichever marker appears later in the sentence.
+        return "A" if max(r.rfind(m) for m in a_hit) > max(r.rfind(m) for m in b_hit) else "B"
+    return "?"
+
+
+_MOTIF_A = ("transpos", "shifted up", "shifted down", "same melodic", "same motif",
+            "same phrase", "same idea", "same material", "restat")
+_MOTIF_B = ("new material", "new motif", "different motif", "different melodic",
+            "unrelated", "no,", "does not repeat", "not a transposition")
+_STRUCT_A = ("returns to the same", "return of the opening", "same material as the first",
+             "identical to the first", "recapitulat", "repeats the first", "aba", "ternary")
+_STRUCT_B = ("new material", "something new", "through-composed", "through composed",
+             "introduces new", "does not return", "not a return", "unrelated to the first")
+
+
+def _motif_checkers(item):
+    return (lambda c: _polarity(c, _MOTIF_A, _MOTIF_B) == "A",
+            lambda c: _polarity(c, _MOTIF_A, _MOTIF_B) == "B")
+
+
+def _structure_checkers(item):
+    return (lambda c: _polarity(c, _STRUCT_A, _STRUCT_B) == "A",
+            lambda c: _polarity(c, _STRUCT_A, _STRUCT_B) == "B")
+
+
 CHECKERS = {"modulation": mod_checkers, "cadence": cadence_checkers,
             "scale": list_checkers, "style": list_checkers,
-            "motif": lambda item: (lambda c: c and "same" in c.lower() and ("transpos" in c.lower() or "shift" in c.lower()),
-                                    lambda c: c and ("differ" in c.lower() or "no," in c.lower() or ("not" in c.lower() and "same" not in c.lower()))),
-            "structure": lambda item: (lambda c: c and ("return" in c.lower() or "repeat" in c.lower() or "same" in c.lower()),
-                                        lambda c: c and ("new" in c.lower() or "introduce" in c.lower() or "different" in c.lower()))}
+            "motif": _motif_checkers,
+            "structure": _structure_checkers}
 
 
 def evidence_value_tokens(tool_report_a: str) -> list[str]:

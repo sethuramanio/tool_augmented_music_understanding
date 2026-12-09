@@ -1,0 +1,722 @@
+[
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+0",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t+6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v0_t-6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+0",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t+6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v1_t-6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+0",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t+6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v2_t-6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+0",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t+6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v3_t-6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+0",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t+6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v4_t-6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+0",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t+6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-3",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "a",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **minor** (A minor)."
+ },
+ {
+  "ph": "modulation",
+  "item_id": "mod_scaled_v5_t-6",
+  "version": "b",
+  "response": "Yes, this progression modulates to a new key partway through (at bar 9), and the new key is **major** (G major)."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v0_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v1_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v2_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v3_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v4_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+0",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t+6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-3",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "a",
+  "response": "The third section introduces new material, rather than returning to the material presented in the first section."
+ },
+ {
+  "ph": "structure",
+  "item_id": "struct_scaled_v5_t-6",
+  "version": "b",
+  "response": "The third section returns to the same material as the first section, making this a ternary (ABA) form."
+ }
+]
