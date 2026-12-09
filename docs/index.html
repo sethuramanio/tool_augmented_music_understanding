@@ -898,6 +898,45 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
     exactly on all 30 items, but 5 of 23 scale items do not (fluidsynth's version was
     never pinned), and those five are excluded, which is why scale shows a smaller
     <em>n</em>.</p>
+
+    <h3 class="title is-5">A newer open model, and its reasoning variant</h3>
+    <p>Qwen3-Omni on the modulation ladder, 72 items, pair accuracy. The newer
+    generation narrows the gap to the frontier models without closing it, and turning
+    on the reasoning variant makes it <em>worse</em> at depth, not better.</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Model</th><th>d0</th><th>d1</th><th>d2</th><th>d3</th></tr></thead>
+      <tbody>
+        <tr><th>Qwen2.5-Omni</th><td class="good">100</td><td class="warn">76</td><td class="bad">26</td><td class="bad">0</td></tr>
+        <tr><th>Qwen3-Omni Instruct</th><td class="good">100</td><td class="good">100</td><td class="bad">33</td><td class="bad">31</td></tr>
+        <tr><th>Qwen3-Omni Thinking</th><td class="good">100</td><td class="good">100</td><td class="bad">24</td><td class="bad">8</td></tr>
+      </tbody>
+    </table>
+    <p class="ci">An earlier version of this run reported 0% at d2 and d3. That was
+    truncation, not the model: a bare <code>max_new_tokens</code> is silently ignored by
+    this architecture &mdash; the budget has to be passed as
+    <code>thinker_max_new_tokens</code> &mdash; so the reasoning preamble was cut before
+    any answer appeared. Re-run with a 32k budget, 91.7&ndash;100% of responses now close
+    <code>&lt;/think&gt;</code> and are scored on the text after it. Responses that never
+    resolve are counted wrong.</p>
+
+    <h3 class="title is-5">Standard chain-of-thought, as a control for the two-call procedure</h3>
+    <p>The two-call procedure withholds the measurement in the second call, so part of its
+    effect could be the information loss rather than the reasoning. A standard
+    chain-of-thought baseline keeps the report visible throughout. It does not rescue the
+    deep rungs on any of the three open models; it helps in some cells and hurts in others.</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Model</th><th>d1 single &rarr; CoT</th><th>d2 single &rarr; CoT</th><th>d3 single &rarr; CoT</th></tr></thead>
+      <tbody>
+        <tr><th>Qwen2.5-Omni</th><td class="good">78 &rarr; 93</td><td class="bad">26 &rarr; 10</td><td class="bad">0 &rarr; 1</td></tr>
+        <tr><th>Music Flamingo</th><td class="bad">61 &rarr; 38</td><td class="warn">6 &rarr; 19</td><td class="bad">3 &rarr; 6</td></tr>
+        <tr><th>Audio Flamingo 3</th><td class="bad">82 &rarr; 44</td><td class="bad">0 &rarr; 3</td><td class="bad">0 &rarr; 3</td></tr>
+      </tbody>
+    </table>
+    <p class="ci">An earlier version of this condition produced one-sentence replies with
+    no reasoning at all, because the long generation budget reached only one of the three
+    models and the prompt did not force a trace. With the budget applied to every model and
+    the answer prefilled, the median response is 308&ndash;495 characters over 5&ndash;7
+    lines and none of the 576 responses per model is under 150 characters.</p>
   </div>
 </section>
 

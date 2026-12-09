@@ -1,0 +1,40 @@
+{
+ "item": {
+  "item_id": "modgen_E_V_ii_051",
+  "home_key": "E major",
+  "tool_report_a": "chord_report: bar1=E, bar2=A, bar3=E, bar4=B, bar5=E, bar6=A, bar7=B, bar8=E, bar9=F#7, bar10=B, bar11=E, bar12=F#, bar13=B, bar14=E, bar15=B, bar16=F# | target_key=B major | pivot_bar9=F#7 | pivot_pitches=F#,A#,C#,E | home_key=E major | relationship=V",
+  "ground_truth_a": "modulates from E major to B major at bar 9 (pivot F#7 = V7/V)",
+  "audio_a": "stimuli/suite_gen/modgen_E_V_ii_051_a.wav",
+  "tool_report_b": "chord_report: bar1=E, bar2=A, bar3=E, bar4=B, bar5=E, bar6=A, bar7=B, bar8=E, bar9=C#7, bar10=F#m, bar11=Bm, bar12=Db, bar13=F#m, bar14=Bm, bar15=F#m, bar16=Db | target_key=F# minor | pivot_bar9=C#7 | pivot_pitches=C#,E#,G#,B | home_key=E major | relationship=ii",
+  "ground_truth_b": "modulates from E major to F# minor at bar 9 (pivot C#7 = V7/ii)",
+  "audio_b": "stimuli/suite_gen/modgen_E_V_ii_051_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen3omni_instruct",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key at bar 9, and the new key is minor."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to F# minor, which is a minor key."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to the key of C# minor, as indicated by the pivot chord C#7 in bar 9."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to B major, as the pitches C#, E#, G#, and B in bar 9 form the B major chord, which is the dominant of E major, indicating a temporary modulation to the key of B major."
+  }
+ ]
+}

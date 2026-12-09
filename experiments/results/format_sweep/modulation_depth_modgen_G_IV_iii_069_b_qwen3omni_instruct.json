@@ -1,0 +1,40 @@
+{
+ "item": {
+  "item_id": "modgen_G_IV_iii_069",
+  "home_key": "G major",
+  "tool_report_a": "chord_report: bar1=G, bar2=C, bar3=G, bar4=D, bar5=G, bar6=C, bar7=D, bar8=G, bar9=G7, bar10=C, bar11=F, bar12=G, bar13=C, bar14=F, bar15=C, bar16=G | target_key=C major | pivot_bar9=G7 | pivot_pitches=G,B,D,F | home_key=G major | relationship=IV",
+  "ground_truth_a": "modulates from G major to C major at bar 9 (pivot G7 = V7/IV)",
+  "audio_a": "stimuli/suite_gen/modgen_G_IV_iii_069_a.wav",
+  "tool_report_b": "chord_report: bar1=G, bar2=C, bar3=G, bar4=D, bar5=G, bar6=C, bar7=D, bar8=G, bar9=F#7, bar10=Bm, bar11=Em, bar12=F#, bar13=Bm, bar14=Em, bar15=Bm, bar16=F# | target_key=B minor | pivot_bar9=F#7 | pivot_pitches=F#,A#,C#,E | home_key=G major | relationship=iii",
+  "ground_truth_b": "modulates from G major to B minor at bar 9 (pivot F#7 = V7/iii)",
+  "audio_b": "stimuli/suite_gen/modgen_G_IV_iii_069_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen3omni_instruct",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key at bar 9, and the new key is minor."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key is minor."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to the key of D-sharp minor, as indicated by the pivot chord F#7 in bar 9."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to a new key, which is minor."
+  }
+ ]
+}
