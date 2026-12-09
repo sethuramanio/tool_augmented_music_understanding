@@ -52,6 +52,11 @@ DEFAULT_FORMATS = {
 # 2026-12-08: 500 was only ever handed to Qwen (the other two silently fell
 # back to load_gen's 200-token default), and 500 is thin for a real trace.
 COT_MAX_NEW_TOKENS = 1024
+# 2026-12-08: the instruction alone was not enough for AF3 -- it wrote one
+# "[1] ..." step and stopped (median 74 chars). Prefill the assistant turn so
+# every model must continue a numbered trace; applied to ALL models so the
+# condition is identical across them.
+COT_PREFILL = "Let's think step by step.\n1."
 
 
 def final_answer(text):
@@ -100,7 +105,7 @@ def main():
     # standard single-call generation uses the shared load_gen at its default
     # max_new_tokens; the CoT call needs its own generous-token generator.
     gen = load_gen(a.model)
-    gen_cot = load_gen(a.model, max_new_tokens=COT_MAX_NEW_TOKENS)   # every model, not just qwen
+    gen_cot = load_gen(a.model, max_new_tokens=COT_MAX_NEW_TOKENS, prefill=COT_PREFILL)   # every model, not just qwen
 
     rows = []
     for n, it in enumerate(items):
@@ -117,7 +122,12 @@ def main():
                 # trace at all -- median ~90 characters -- so the condition was not
                 # testing chain-of-thought. Demand numbered steps, then a final line
                 # in a fixed form, and score ONLY that line.
-                cot_prompt = (f"{base_prompt}\n\nLet's think step by step. Write your "
+                # 2026-12-08: QUESTION itself ends "Answer in one sentence.", which
+                # directly contradicts a request for a trace -- drop it for the CoT
+                # call only (the ANSWER line below keeps the one-sentence form).
+                cot_base = base_prompt.replace(" Answer in one sentence.", "")
+                assert cot_base != base_prompt or "one sentence" not in base_prompt
+                cot_prompt = (f"{cot_base}\n\nLet's think step by step. Write your "
                               f"reasoning as numbered steps, one per line. Then write "
                               f"the final line as exactly:\nANSWER: <one sentence>")
                 cot_full = gen_cot(cot_prompt, None)

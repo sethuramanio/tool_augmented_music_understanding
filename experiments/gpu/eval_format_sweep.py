@@ -401,8 +401,16 @@ def build_prompt(phenom, fmt_string, with_audio):
     return f"{lead}\n{fmt_string}\n\n{QUESTION[phenom]}"
 
 
-def load_gen(model, max_new_tokens=200):
-    """max_new_tokens defaults to 200, the value every existing sweep used --
+_LOADED = {}  # model key -> loaded weights, so a second load_gen() call reuses them
+
+
+def load_gen(model, max_new_tokens=None, prefill=None):
+    """max_new_tokens=None keeps each backend's historical default (200 for
+    Qwen, 400 for the Flamingo models) so previously-collected conditions stay
+    comparable; pass an explicit value to override it for ANY backend.
+    Weights are loaded once per process and shared between generators.
+
+    Original note: max_new_tokens defaults to 200, the value every existing sweep used --
     do not change that default or previously-collected conditions stop being
     comparable. Chain-of-thought prompts need more: Qwen spends the whole 200
     on preamble and never reaches its answer, which reads as 0% accuracy when
@@ -410,16 +418,33 @@ def load_gen(model, max_new_tokens=200):
     if model == "qwen":
         from train_track_d import load_qwen_omni_for_training
         import torch
-        m, p, _ = load_qwen_omni_for_training(); m.eval()
+        if "qwen" not in _LOADED:
+            _m, _p, _ = load_qwen_omni_for_training(); _m.eval()
+            _LOADED["qwen"] = (_m, _p)
+        m, p = _LOADED["qwen"]
+        mnt = max_new_tokens or 200
 
         def g(prompt, audio):
             content = ([{"type": "audio", "audio": str(audio)}] if audio else []) + \
                       [{"type": "text", "text": prompt}]
+            if prefill is not None:
+                # assistant-turn prefill (text-only): the reply is forced to
+                # continue from this text; it is prepended to the return value.
+                assert not audio, "prefill is only implemented for text-only prompts"
+                text = p.apply_chat_template([{"role": "user", "content": content}],
+                                             add_generation_prompt=True, tokenize=False) + prefill
+                inp = p(text=text, return_tensors="pt").to(m.device)
+                with torch.no_grad():
+                    out = m.generate(**inp, max_new_tokens=mnt, do_sample=False, return_audio=False)
+                if isinstance(out, tuple):
+                    out = out[0]
+                return prefill + p.batch_decode(out[:, inp["input_ids"].shape[1]:],
+                                                skip_special_tokens=True)[0]
             inp = p.apply_chat_template([{"role": "user", "content": content}],
                                         add_generation_prompt=True, tokenize=True,
                                         return_dict=True, return_tensors="pt").to(m.device)
             with torch.no_grad():
-                out = m.generate(**inp, max_new_tokens=max_new_tokens, do_sample=False, return_audio=False)
+                out = m.generate(**inp, max_new_tokens=mnt, do_sample=False, return_audio=False)
             if isinstance(out, tuple):
                 out = out[0]
             return p.batch_decode(out[:, inp["input_ids"].shape[1]:], skip_special_tokens=True)[0]
@@ -430,8 +455,11 @@ def load_gen(model, max_new_tokens=200):
         return lambda prompt, audio: gm.call_gemini(None, None, prompt,
                                                     Path(audio) if audio else None)
     import eval_suite_c_flamingo as fl
-    mdl, proc = fl.load_model(model)
-    return lambda prompt, audio: fl.generate(mdl, proc, prompt, audio)
+    if model not in _LOADED:
+        _LOADED[model] = fl.load_model(model)
+    mdl, proc = _LOADED[model]
+    mnt = max_new_tokens or 400
+    return lambda prompt, audio: fl.generate(mdl, proc, prompt, audio, max_new_tokens=mnt, prefill=prefill)
 
 
 def main():

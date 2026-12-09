@@ -51,7 +51,10 @@ MODEL_IDS = {"instruct": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
 # unclosed ones clustered in a ~2-character band at the ceiling -- the hallmark
 # of a hard cap, not of a model declining to answer. Reporting those as 0%
 # accuracy would attribute a configuration choice to the model.
-MAX_NEW_TOKENS = {"instruct": 200, "thinking": 4096}
+# 2026-12-08 (second pass): at 4096, 15% of d2 and 38% of d3 replies were still
+# mid-derivation at the cap (12-28k chars of live interval arithmetic, not loops).
+# 32768 is the checkpoint's own generation_config default.
+MAX_NEW_TOKENS = {"instruct": 200, "thinking": 32768}
 
 
 def load_model(variant):
@@ -70,10 +73,36 @@ def gen(model, proc, prompt, variant):
     text = proc.apply_chat_template(conv, add_generation_prompt=True, tokenize=False)
     inp = proc.tokenizer(text, return_tensors="pt").to(model.device)
     with torch.no_grad():
-        out = model.generate(**inp, max_new_tokens=MAX_NEW_TOKENS[variant], do_sample=False)
+        # Qwen3OmniMoe.generate() routes a bare max_new_tokens into shared kwargs and
+        # its own thinker_max_new_tokens=1024 default wins, so the budget silently
+        # capped at 1024 (2026-12-08). Pass it under the thinker_ prefix.
+        out = model.generate(**inp, thinker_max_new_tokens=MAX_NEW_TOKENS[variant],
+                             do_sample=False, return_audio=False)
     if isinstance(out, tuple):
         out = out[0]
     return proc.tokenizer.decode(out[0, inp["input_ids"].shape[1]:], skip_special_tokens=True)
+
+
+def run_vllm(prompts, variant):
+    """Batched greedy decoding with vLLM (2026-12-08, rebuttal deadline).
+
+    Same chat-template text as gen() (built by the HF processor), same greedy
+    decoding and the same max_new_tokens, so only the inference engine changes.
+    Returns responses in prompt order."""
+    import os
+    from transformers import AutoProcessor
+    from vllm import LLM, SamplingParams
+    mid = MODEL_IDS[variant]
+    proc = AutoProcessor.from_pretrained(mid)
+    texts = [proc.apply_chat_template(
+        [{"role": "user", "content": [{"type": "text", "text": p}]}],
+        add_generation_prompt=True, tokenize=False) for p in prompts]
+    llm = LLM(model=mid, tensor_parallel_size=int(os.environ.get("TP", "2")),
+              dtype="bfloat16", max_model_len=MAX_NEW_TOKENS[variant] + 2048, trust_remote_code=True,
+              limit_mm_per_prompt={"audio": 0, "image": 0, "video": 0})
+    sp = SamplingParams(temperature=0.0, max_tokens=MAX_NEW_TOKENS[variant])
+    outs = llm.generate(texts, sp)
+    return [o.outputs[0].text for o in outs]
 
 
 def main():
@@ -81,6 +110,10 @@ def main():
     ap.add_argument("--variant", required=True, choices=list(MODEL_IDS))
     ap.add_argument("--phenom", default="modulation_depth")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--backend", default="hf", choices=["hf", "vllm"])
+    ap.add_argument("--start", type=int, default=0,
+                     help="shard: first item index (inclusive); outputs are per item, so shards never collide")
+    ap.add_argument("--end", type=int, default=None, help="shard: last item index (exclusive)")
     ap.add_argument("--rungs", default=None,
                      help="comma-separated subset of rungs (default: all present in FMT)")
     a = ap.parse_args()
@@ -92,7 +125,34 @@ def main():
     items = [json.load(open(f))["item"] for f in files]
     if a.limit:
         items = items[:a.limit]
+    items = items[a.start:a.end]
     print(f"{len(items)} items, model={MODEL_IDS[a.variant]}", flush=True)
+
+    if a.backend == "vllm":
+        # build every prompt first, generate them in one batch, then write the
+        # same per-item files the HF path writes.
+        jobs = []
+        for it in items:
+            for version in ("a", "b"):
+                fmts = FMT[phenom](it[f"tool_report_{version}"], version)
+                for fmt_key, fmt_string in fmts.items():
+                    if want_rungs and fmt_key not in want_rungs:
+                        continue
+                    jobs.append((it, version, fmt_key, build_prompt(phenom, fmt_string, False)))
+        resps = run_vllm([j[3] for j in jobs], a.variant)
+        out_dir = RESULTS_ROOT / "format_sweep"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        per_file = defaultdict(list)
+        for (it, version, fmt_key, _), resp in zip(jobs, resps):
+            per_file[(it["item_id"], version)].append(
+                (it, {"format": fmt_key, "with_audio": 0, "version": version, "raw_response": resp}))
+        for (iid, version), rs in per_file.items():
+            p = out_dir / f"{phenom}_{iid}_{version}_{tag}.json"
+            json.dump({"item": rs[0][0], "phenom": phenom, "tag": tag, "backend": "vllm",
+                       "results": [r for _, r in rs]}, open(p, "w"), indent=1)
+        closed = sum("</think>" in r for r in resps)
+        print(f"wrote {len(per_file)} files; </think> closed in {closed}/{len(resps)}")
+        return
 
     model, proc = load_model(a.variant)
     out_dir = RESULTS_ROOT / "format_sweep"

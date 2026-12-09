@@ -55,7 +55,19 @@ def load_model(model_key):
     return model, proc
 
 
-def generate(model, proc, prompt, audio_path=None):
+def generate(model, proc, prompt, audio_path=None, max_new_tokens=400, prefill=None):
+    """prefill: text placed at the start of the assistant turn (text-only
+    prompts); the returned string includes it, so the caller sees the full
+    reply exactly as the model continued it."""
+    if prefill is not None:
+        assert audio_path is None, "prefill is only implemented for text-only prompts"
+        conv = [{"role": "user", "content": [{"type": "text", "text": prompt}]}]
+        text = proc.apply_chat_template(conv, tokenize=False, add_generation_prompt=True) + prefill
+        inputs = proc(text=text, return_tensors="pt").to(model.device)
+        with torch.no_grad():
+            out = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
+        dec = proc.batch_decode(out[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)
+        return (prefill + dec[0]).strip()
     content = []
     if audio_path is not None:
         content.append({"type": "audio", "path": str(audio_path)})
@@ -69,7 +81,7 @@ def generate(model, proc, prompt, audio_path=None):
         if torch.is_tensor(v) and torch.is_floating_point(v):
             inputs[k] = v.to(model.dtype)
     with torch.no_grad():
-        out = model.generate(**inputs, max_new_tokens=400, do_sample=False)
+        out = model.generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
     dec = proc.batch_decode(out[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)
     return dec[0].strip()
 
