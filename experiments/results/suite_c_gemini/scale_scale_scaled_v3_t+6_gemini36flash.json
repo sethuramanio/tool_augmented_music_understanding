@@ -34,11 +34,81 @@
       "audio": null,
       "raw_response": "claim: F# Lydian (raised 4th)\nevidence_span_seconds: n/a\nmeasurement_or_tool_output: none used\ntheory_rule_",
       "elapsed_s": 5.05
+    },
+    {
+      "condition": "correct_audio",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- F# Lydian (raised 4th)\n- F# major / Ionian (natural 4th)\n- F# Mixolydian (flat 7th)\n- F# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "raw_response": "claim: F# Lydian (raised 4th)\nevidence_span_seconds: 00:00-00:08\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: Lydian mode scale structure (1 - 2 - 3 - #4 - 5 - 6 - 7)\nconfidence: high",
+      "elapsed_s": 5.96
+    },
+    {
+      "condition": "swapped_audio",
+      "prompt": "Which of the following best describes the scale/mode this melody uses?\n- F# Lydian (raised 4th)\n- F# major / Ionian (natural 4th)\n- F# Mixolydian (flat 7th)\n- F# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_major.wav",
+      "raw_response": "claim: F# Mixolydian (flat 7th)\nevidence_span_seconds: 00:00-00:06\nmeasurement_or_tool_output: none used\ntheory_rule_or_source_id: mixolydian_mode_b7_rule\nconfidence: high",
+      "elapsed_s": 7.42
+    },
+    {
+      "condition": "audio_plus_tool",
+      "prompt": "tonal_center: F# | notes_used: C, C#, F#, G#, A#\n\nWhich of the following best describes the scale/mode this melody uses?\n- F# Lydian (raised 4th)\n- F# major / Ionian (natural 4th)\n- F# Mixolydian (flat 7th)\n- F# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "raw_response": "claim: F# Lydian (raised 4th)\nevidence_span_seconds: 00:00-00:06\nmeasurement_or_tool_output: pitch analysis: [C4, C#4, F#4, G#4, A#4]; C natural is 6 semitones above F# (raised 4th / #4).\ntheory_rule_or_source_id: Lydian mode features a major scale with a raised 4th scale degree (#4).\nconfidence: high",
+      "elapsed_s": 3.5
+    },
+    {
+      "condition": "audio_plus_wrong_tool",
+      "prompt": "tonal_center: F# | notes_used: C#, F#, G#, A#, B\n\nWhich of the following best describes the scale/mode this melody uses?\n- F# Lydian (raised 4th)\n- F# major / Ionian (natural 4th)\n- F# Mixolydian (flat 7th)\n- F# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "raw_response": "claim: F# major / Ionian (natural 4th)\nevidence_span_seconds: 00:00 - 00:05\nmeasurement_or_tool_output: tonal_center: F# | notes_used: C#, F#, G#, A#, B\ntheory_rule_or_source_id: F# major / Ionian scale contains F#, G#, A#, B, C#, D#, E# (with a natural/perfect 4th, B).\nconfidence: high",
+      "elapsed_s": 4.2
+    },
+    {
+      "condition": "perceive_a",
+      "prompt": "In the melody you just heard, is the FOURTH degree of the scale (the subdominant) natural, or raised a semitone (sharp)? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "raw_response": "**raised 4th**",
+      "elapsed_s": 3.73
+    },
+    {
+      "condition": "restate_a",
+      "prompt": "tonal_center: F# | notes_used: C, C#, F#, G#, A#\n\nThe tool report above lists the notes used in the melody. Does that list contain a natural 4th degree or a raised (sharp) 4th degree? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": null,
+      "raw_response": "raised 4th",
+      "elapsed_s": 3.56
+    },
+    {
+      "condition": "perceive_b",
+      "prompt": "In the melody you just heard, is the FOURTH degree of the scale (the subdominant) natural, or raised a semitone (sharp)? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_major.wav",
+      "raw_response": "The 4th degree of the scale in this melody is a **natural 4th**.",
+      "elapsed_s": 8.75
+    },
+    {
+      "condition": "restate_b",
+      "prompt": "tonal_center: F# | notes_used: C#, F#, G#, A#, B\n\nThe tool report above lists the notes used in the melody. Does that list contain a natural 4th degree or a raised (sharp) 4th degree? Answer 'natural 4th' or 'raised 4th'.",
+      "audio": null,
+      "raw_response": "natural 4th",
+      "elapsed_s": 2.39
+    },
+    {
+      "condition": "tool_explain_correct",
+      "prompt": "tonal_center: F# | notes_used: C, C#, F#, G#, A#\n\nWhich of the following best describes the scale/mode this melody uses?\n- F# Lydian (raised 4th)\n- F# major / Ionian (natural 4th)\n- F# Mixolydian (flat 7th)\n- F# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "raw_response": "claim: F# Lydian (raised 4th)\nevidence_span_seconds: 00:00-00:05\nmeasurement_or_tool_output: tonal_center: F# | notes_used: C, C#, F#, G#, A#\ntheory_rule_or_source_id: scale_mode_definitions\nconfidence: high\n\n**(1) Values read from the tool report:**\n- Tonal center: F#\n- Pitch classes used: C, C#, F#, G#, A#\n\n**(2) What was heard and measured:**\nThe melody clearly centers on F# as the home key/tonic. The notes present form a major triad base (F#, A#, C#) along with the major 2nd (G#) and a distinct raised 4th degree (C, which is enharmonically B#).\n\n**(3) Combining tool report and auditory analysis:**\nIn F# major (Ionian), the 4th scale degree is B natural. The Lydian mode is characterized by a major scale with a raised 4th scale degree (#4). Relative to the F# tonal center:\n- F# = Tonic (1)\n- G# = Major 2nd (2)\n- A# = Major 3rd (3)\n- C (B#) = Raised 4th (#4)\n- C# = Perfect 5th (5)\n\nBecause the melody contains a major 3rd (A#) and a raised 4th (C / B#) over the F# tonic, it uniquely matches **F# Lydian (raised 4th)**.",
+      "elapsed_s": 4.69
+    },
+    {
+      "condition": "tool_explain_wrong",
+      "prompt": "tonal_center: F# | notes_used: C#, F#, G#, A#, B\n\nWhich of the following best describes the scale/mode this melody uses?\n- F# Lydian (raised 4th)\n- F# major / Ionian (natural 4th)\n- F# Mixolydian (flat 7th)\n- F# minor\nRespond in exactly this format:\nclaim: <your answer>\nevidence_span_seconds: <the timestamp range this claim rests on, or 'n/a'>\nmeasurement_or_tool_output: <the specific tool output you used, verbatim, or 'none used'>\ntheory_rule_or_source_id: <the music-theory rule you applied, or 'n/a'>\nconfidence: <low, medium, or high>\n\nIn your answer, explain specifically: (1) which exact values you read from the tool report above, (2) what you heard or measured in the audio, and (3) how you combined (1) and (2) to reach your conclusion. If they disagree, say so.",
+      "audio": "/workspace/music-understanding/experiments/stimuli/suite_c/scale/scale_scaled_v3_t+6_lydian.wav",
+      "raw_response": "claim: F# major / Ionian (natural 4th)\nevidence_span_seconds: 0:00 - 0:10\nmeasurement_or_tool_output: tonal_center: F# | notes_used: C#, F#, G#, A#, B\ntheory_rule_or_source_id: scale_mode_definition\nconfidence: high\n\n**(1) Values read from the tool report:**\n- `tonal_center`: F#\n- `notes_used`: C#, F#, G#, A#, B\n\n**(2) What was heard/measured in the audio:**\nThe melody clearly centers around F# as its key/tonic center. It features a major 3rd interval (A# above F#) and a diatonic natural 4th (B above F#), descending and ascending smoothly through the scale steps.\n\n**(3) How (1) and (2) were combined:**\nIn Western music theory, the diatonic major scale (Ionian mode) built on F# consists of F#, G#, A#, B, C#, D#, E#. \n- A raised 4th (F# Lydian) would require a B# instead of B.\n- A minor scale (F# minor) would require a minor 3rd (A natural) instead of A#.\n- Mixolydian is distinguished by its flat 7th (E natural).\n\nBecause both the tool report and audio explicitly contain the major 3rd (A#) and the natural 4th (B) over the F# tonic center, the melody uses **F# major / Ionian (natural 4th)**.",
+      "elapsed_s": 7.05
     }
   ],
   "meta": {
     "model_id": "gemini-3.6-flash",
     "tag": "gemini36flash",
-    "ts": "2026-09-24T02:14:26Z"
+    "ts": "2026-12-09T07:44:06Z"
   }
 }
