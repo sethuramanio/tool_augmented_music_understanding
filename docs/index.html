@@ -283,6 +283,14 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
 .b-bad  > i{background:linear-gradient(90deg,#d4675c,#b4332a)}
 .depthcap{font-size:.82rem;color:var(--muted);margin:.9rem 0 0;text-align:center}
 
+/* ---------- live spectrum ---------- */
+.viz{display:block;width:100%;height:54px;border-radius:7px;background:#f4f4f7;
+  margin:0 0 .6rem;transition:background .3s ease}
+.pair-card.playing .viz{background:#f0f0f5}
+.pair-card.playing{border-color:#b9b9c4;box-shadow:0 8px 22px rgba(0,0,0,.07)}
+.viz-hint{font-size:.72rem;color:var(--muted);margin:-.35rem 0 .55rem;text-align:right;
+  letter-spacing:.01em}
+
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.depthbar > i{transition:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -486,6 +494,7 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
       <div class="pair-card">
         <div class="pair-tag tag-major">Target: <b>major</b></div>
         <audio controls preload="none" src="audio/m_major.mp3"></audio>
+        <canvas class="viz" data-accent="major" height="54" aria-hidden="true"></canvas>
         <p class="pair-report"><span class="dim">chord_report:</span> bar1=C &hellip; bar8=C,
           <b class="hl">bar9=D7</b>, bar10=G &hellip;</p>
         <p class="pair-gt">C major &rarr; <b>G major</b> at bar 9 &middot; pivot D7 = V7/V</p>
@@ -493,6 +502,7 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
       <div class="pair-card">
         <div class="pair-tag tag-minor">Target: <b>minor</b></div>
         <audio controls preload="none" src="audio/m_minor.mp3"></audio>
+        <canvas class="viz" data-accent="minor" height="54" aria-hidden="true"></canvas>
         <p class="pair-report"><span class="dim">chord_report:</span> bar1=C &hellip; bar8=C,
           <b class="hl">bar9=E7</b>, bar10=Am &hellip;</p>
         <p class="pair-gt">C major &rarr; <b>A minor</b> at bar 9 &middot; pivot E7 = V7/vi</p>
@@ -507,6 +517,7 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
       <div class="pair-card">
         <div class="pair-tag tag-major">Cadence: <b>authentic</b></div>
         <audio controls preload="none" src="audio/c_authentic.mp3"></audio>
+        <canvas class="viz" data-accent="major" height="54" aria-hidden="true"></canvas>
         <p class="pair-report"><span class="dim">chord_report:</span> &hellip; bar7=G,
           <b class="hl">bar8=C</b></p>
         <p class="pair-gt">G7 resolves to the tonic C &mdash; authentic (V7&ndash;I)</p>
@@ -514,6 +525,7 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
       <div class="pair-card">
         <div class="pair-tag tag-minor">Cadence: <b>deceptive</b></div>
         <audio controls preload="none" src="audio/c_deceptive.mp3"></audio>
+        <canvas class="viz" data-accent="minor" height="54" aria-hidden="true"></canvas>
         <p class="pair-report"><span class="dim">chord_report:</span> &hellip; bar7=G,
           <b class="hl">bar8=Am</b></p>
         <p class="pair-gt">G7 resolves to A minor instead &mdash; deceptive (V7&ndash;vi)</p>
@@ -1240,6 +1252,100 @@ paint();
   players.forEach(function (a) {
     a.addEventListener('play', function () {
       players.forEach(function (o) { if (o !== a) { o.pause(); } });
+    });
+  });
+
+  // ---- live log-frequency spectrum --------------------------------------
+  // A linear FFT spreads one octave at the top over half the display and
+  // squeezes the musical range into the left edge, so the bars are mapped
+  // logarithmically between FMIN and FMAX: one octave occupies the same
+  // width wherever it sits, and the bar-9 chord change is visible as a shift
+  // in where the energy sits rather than a flicker near the origin.
+  var FMIN = 70, FMAX = 8000, NBARS = 64;
+  var actx = null, wired = new WeakMap();
+  var ACCENT = {
+    major: ['#39a86a', '#1f7a3f'],
+    minor: ['#c9538a', '#9c2b5e']
+  };
+
+  function analyserFor(audio) {
+    if (wired.has(audio)) return wired.get(audio);
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    try {
+      if (!actx) actx = new AC();
+      var src = actx.createMediaElementSource(audio);
+      var an = actx.createAnalyser();
+      an.fftSize = 2048;
+      an.smoothingTimeConstant = 0.78;
+      src.connect(an);
+      an.connect(actx.destination);          // keep it audible
+      var o = { an: an, buf: new Uint8Array(an.frequencyBinCount), peak: new Float32Array(NBARS) };
+      wired.set(audio, o);
+      return o;
+    } catch (e) { return null; }             // e.g. cross-origin or unsupported
+  }
+
+  function draw(audio, canvas, node) {
+    var cctx = canvas.getContext('2d');
+    var dpr = window.devicePixelRatio || 1;
+    var cols = ACCENT[canvas.dataset.accent] || ACCENT.major;
+    var nyq = (actx ? actx.sampleRate : 44100) / 2;
+    var bins = node.an.frequencyBinCount;
+
+    function frame() {
+      if (audio.paused || audio.ended) {
+        audio.closest('.pair-card').classList.remove('playing');
+        cctx.clearRect(0, 0, canvas.width, canvas.height);
+        return;
+      }
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      if (canvas.width !== w * dpr) { canvas.width = w * dpr; canvas.height = h * dpr; }
+      cctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      cctx.clearRect(0, 0, w, h);
+      node.an.getByteFrequencyData(node.buf);
+
+      var grad = cctx.createLinearGradient(0, h, 0, 0);
+      grad.addColorStop(0, cols[1]); grad.addColorStop(1, cols[0]);
+      cctx.fillStyle = grad;
+
+      var gap = 1.5, bw = (w - gap * (NBARS - 1)) / NBARS, ratio = FMAX / FMIN;
+      for (var i = 0; i < NBARS; i++) {
+        var f0 = FMIN * Math.pow(ratio, i / NBARS);
+        var f1 = FMIN * Math.pow(ratio, (i + 1) / NBARS);
+        var b0 = Math.max(0, Math.floor(f0 / nyq * bins));
+        var b1 = Math.min(bins - 1, Math.max(b0, Math.ceil(f1 / nyq * bins) - 1));
+        var m = 0;
+        for (var b = b0; b <= b1; b++) { if (node.buf[b] > m) m = node.buf[b]; }
+        var v = m / 255;
+        node.peak[i] = Math.max(v, node.peak[i] * 0.92);   // gentle decay
+        var bh = Math.max(2, node.peak[i] * (h - 4));
+        var x = i * (bw + gap);
+        var r = Math.min(bw / 2, 2);
+        cctx.beginPath();
+        if (cctx.roundRect) { cctx.roundRect(x, h - bh, bw, bh, [r, r, 0, 0]); }
+        else { cctx.rect(x, h - bh, bw, bh); }
+        cctx.fill();
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  document.querySelectorAll('.pair-card audio').forEach(function (audio) {
+    var canvas = audio.parentNode.querySelector('canvas.viz');
+    if (!canvas) return;
+    audio.addEventListener('play', function () {
+      var node = analyserFor(audio);
+      audio.closest('.pair-card').classList.add('playing');
+      if (!node) { canvas.style.display = 'none'; return; }
+      if (actx && actx.state === 'suspended') { actx.resume(); }
+      draw(audio, canvas, node);
+    });
+    ['pause', 'ended'].forEach(function (ev) {
+      audio.addEventListener(ev, function () {
+        audio.closest('.pair-card').classList.remove('playing');
+      });
     });
   });
 })();
