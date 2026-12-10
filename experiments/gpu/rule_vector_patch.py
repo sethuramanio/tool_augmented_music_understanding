@@ -96,6 +96,13 @@ def main():
     # comparison.
     ap.add_argument("--pooled", action="store_true",
                      help="old behaviour: average the diff vector over both classes")
+    # rebuttal control (2026-12-09): Qwen's d2 baseline is mostly constant
+    # responding, so ANY perturbation that breaks the habit can lift pair
+    # accuracy. --controls runs, at each --layers entry, the per-class vector,
+    # N norm-matched random Gaussian vectors (per item, same L2 norm as that
+    # item's per-class vector) and the sign-flipped per-class vector.
+    ap.add_argument("--controls", action="store_true")
+    ap.add_argument("--n_random", type=int, default=5)
     a = ap.parse_args()
     want_layers = [int(x) for x in a.layers.split(",")]
     donor_fmt = a.donor      # local: DONOR_FMT is only the argparse default
@@ -167,12 +174,19 @@ def main():
             handle.remove()
         return tok.decode(o[0, inp["input_ids"].shape[1]:], skip_special_tokens=True)
 
-    conds = [("baseline_d2", None), ("donor", None)] + \
-            [(f"patched_L{L}", L) for L in want_layers]
+    if a.controls:
+        conds = [("baseline_d2", None)]
+        for L in want_layers:
+            conds += [(f"perclass_L{L}", L)] + \
+                     [(f"random{k}_L{L}", L) for k in range(a.n_random)] + \
+                     [(f"negated_L{L}", L)]
+    else:
+        conds = [("baseline_d2", None), ("donor", None)] + \
+                [(f"patched_L{L}", L) for L in want_layers]
 
     for ci, (cname, layer) in enumerate(conds):
         n_ok = 0
-        for r in recs:
+        for ri, r in enumerate(recs):
             fmts, version = r["fmts"], r["version"]
             if cname == "donor":
                 text = prompt_text(proc, PHENOM, fmts[donor_fmt])
@@ -190,6 +204,13 @@ def main():
                           if o["item_id"] != r["item_id"]
                           and (a.pooled or o["version"] == version)]
                 v = torch.stack(others).mean(0)
+                if cname.startswith("negated"):
+                    v = -v
+                elif cname.startswith("random"):
+                    k = int(cname[len("random"):cname.index("_")])
+                    g = torch.Generator().manual_seed(1000 * k + ri)
+                    rnd = torch.randn(v.shape, generator=g)
+                    v = rnd * (v.norm() / rnd.norm())
                 text = prompt_text(proc, PHENOM, fmts[FAIL_FMT])
                 resp = gen(text, layer=layer, vec=v, scale=a.scale)
             ok = is_correct(PHENOM, version, resp)
@@ -206,6 +227,8 @@ def main():
     # overwritten by the null-donor run and a figure built from the CSV then
     # mislabelled the null as the verdict. Key the file by donor and scale.
     tagp = "_pooled" if a.pooled else "_perclass"
+    if a.controls:
+        tagp += "_controls_L" + "-".join(str(L) for L in want_layers)
     model_tag = "" if a.model == "qwen" else f"_{a.model}"
     p = out_dir / f"rule_vector_patch_{donor_fmt}_s{a.scale:g}{tagp}{model_tag}.csv"
     with open(p, "w", newline="") as f:
