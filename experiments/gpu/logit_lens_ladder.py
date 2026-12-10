@@ -48,6 +48,13 @@ from musicprobe.config import RESULTS_ROOT  # noqa: E402
 from eval_format_sweep import FMT, build_prompt  # noqa: E402
 
 MODEL_NAME = "Qwen/Qwen2.5-Omni-7B"
+# (rebuttal fix, 2026-12-05) R2-M5: "only one model is analyzed". AF3's text
+# backbone is Qwen2 itself (confirmed via introspection: model.model.language_model
+# is a Qwen2Model with the same 28-layer/3584-dim shape), so the same lens logic
+# applies -- only the module path and the "thinker"-equivalent (the whole
+# AF3ForConditionalGeneration, since it has no separate thinker/talker split)
+# differ.
+MODEL_NAMES = {"qwen": "Qwen/Qwen2.5-Omni-7B", "af3": "nvidia/audio-flamingo-3-hf"}
 # default is the shipped ladder; --rungs overrides. NOTE the shipped modulation
 # rungs collapse to 2 distinct prompt strings across the whole item set, which is
 # why the first run of this script reproduced its own 2-item smoke test exactly.
@@ -71,20 +78,33 @@ ANSWER_WORDS = {"modulation": ("major", "minor"),
                 "structure": ("returns", "introduces")}
 
 
-def load_model():
+def load_model(which="qwen"):
     import torch
-    from transformers import Qwen2_5OmniForConditionalGeneration, AutoProcessor
-    proc = AutoProcessor.from_pretrained(MODEL_NAME)
-    model = Qwen2_5OmniForConditionalGeneration.from_pretrained(
-        MODEL_NAME, torch_dtype="auto", device_map="auto").eval()
-    thinker = getattr(model, "thinker", model)
+    from transformers import AutoProcessor
+    model_name = MODEL_NAMES[which]
+    proc = AutoProcessor.from_pretrained(model_name)
+    if which == "qwen":
+        from transformers import Qwen2_5OmniForConditionalGeneration
+        model = Qwen2_5OmniForConditionalGeneration.from_pretrained(
+            model_name, torch_dtype="auto", device_map="auto").eval()
+        thinker = getattr(model, "thinker", model)  # "thinker" = the whole text/reasoning path
+    else:
+        from transformers import AudioFlamingo3ForConditionalGeneration
+        model = AudioFlamingo3ForConditionalGeneration.from_pretrained(
+            model_name, torch_dtype=torch.bfloat16, device_map="auto").eval()
+        thinker = model  # no thinker/talker split -- the whole model IS the LM here
     lm_head = thinker.lm_head
     # final norm lives on the inner decoder; hidden_states are pre-final-norm,
-    # so the lens must apply it before unembedding or early layers read as noise
+    # so the lens must apply it before unembedding or early layers read as noise.
+    # Walk down (.model -> .language_model) until .norm is found rather than
+    # hardcoding the depth -- Qwen's thinker and AF3's text backbone nest it
+    # one level apart from each other.
     inner = getattr(thinker, "model", thinker)
+    if not hasattr(inner, "norm") and hasattr(inner, "language_model"):
+        inner = inner.language_model
     norm = getattr(inner, "norm", None)
-    assert norm is not None, "could not find the thinker's final norm"
-    assert lm_head is not None, "could not find the thinker's lm_head"
+    assert norm is not None, "could not find the final norm"
+    assert lm_head is not None, "could not find the lm_head"
     return model, proc, thinker, lm_head, norm
 
 
@@ -97,6 +117,7 @@ def first_token_id(tok, word):
 def main():
     import torch
     ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default="qwen", choices=list(MODEL_NAMES))
     ap.add_argument("--phenom", default="modulation")
     ap.add_argument("--all-transpose", action="store_true")
     ap.add_argument("--limit", type=int, default=None)
@@ -119,7 +140,7 @@ def main():
         items = items[:a.limit]
     print(f"{len(items)} items x {len(rungs)} rungs x 2 versions: {rungs}", flush=True)
 
-    model, proc, thinker, lm_head, norm = load_model()
+    model, proc, thinker, lm_head, norm = load_model(a.model)
     tok = proc.tokenizer
     wa, wb = ANSWER_WORDS[phenom]
     id_a, id_b = first_token_id(tok, wa), first_token_id(tok, wb)
@@ -149,8 +170,8 @@ def main():
                     logits = lm_head(norm(v.to(lm_head.weight.dtype)))
                     lp = torch.log_softmax(logits.float(), dim=-1)
                     rows.append({
-                        "phenom": phenom, "item_id": it["item_id"], "version": version,
-                        "rung": rung, "layer": layer,
+                        "model": a.model, "phenom": phenom, "item_id": it["item_id"],
+                        "version": version, "rung": rung, "layer": layer,
                         "logprob_correct": round(lp[correct_id].item(), 5),
                         "logprob_wrong": round(lp[wrong_id].item(), 5),
                         "margin": round((lp[correct_id] - lp[wrong_id]).item(), 5),
@@ -161,7 +182,8 @@ def main():
 
     out_dir = RESULTS_ROOT / "mechanism"
     out_dir.mkdir(parents=True, exist_ok=True)
-    p = out_dir / f"logit_lens_{phenom}.csv"
+    model_tag = "" if a.model == "qwen" else f"_{a.model}"  # keep Qwen's existing filename unchanged
+    p = out_dir / f"logit_lens_{phenom}{model_tag}.csv"
     with open(p, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()

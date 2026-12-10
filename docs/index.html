@@ -937,6 +937,43 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
     models and the prompt did not force a trace. With the budget applied to every model and
     the answer prefilled, the median response is 308&ndash;495 characters over 5&ndash;7
     lines and none of the 576 responses per model is under 150 characters.</p>
+
+    <h3 class="title is-5">Steering: the conclusion is present <em>and</em> usable, but not used</h3>
+    <p>Our first steering test averaged the difference vector over both answer classes.
+    Since the two classes have opposite correct answers, the component encoding
+    <em>which</em> mode is right cancels, and the vector could only ever carry what the two
+    classes share. Rebuilt per class and swept over seven layers and five strengths, it does
+    recover &mdash; but only well away from the single strength originally tried.</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Qwen2.5-Omni, modulation d2</th><th>pair accuracy</th><th>vs baseline</th></tr></thead>
+      <tbody>
+        <tr><th>baseline (no injection)</th><td class="bad">26.4%</td><td>&mdash;</td></tr>
+        <tr><th>per-class vector, layer 27, scale 2</th><td class="good">58.3%</td><td class="good">+31.9pp</td></tr>
+        <tr><th>norm-matched random, same site (5 draws)</th><td class="bad">21.9% &plusmn; 5.4</td><td class="bad">&minus;4.4pp</td></tr>
+        <tr class="rowgroup"><th>per-class vector, layer 16, scale 4</th><td class="good">50.0%</td><td class="good">+23.6pp</td></tr>
+        <tr><th>norm-matched random, same site (5 draws)</th><td class="bad">14.7% &plusmn; 2.5</td><td class="bad">&minus;11.7pp</td></tr>
+      </tbody>
+    </table>
+    <p>The random control is what makes this interpretable. Qwen's d2 baseline is dominated
+    by <em>constant responding</em> &mdash; it gives the same mode to both members of 48 of
+    72 pairs &mdash; so any perturbation large enough to disturb that habit would raise
+    paired accuracy without the injected vector carrying an answer. It does not: five
+    norm-matched random vectors land <em>below</em> baseline, and although they do break the
+    constant-answer habit (48 &rarr; 23 of 72 pairs), they do not improve accuracy. The
+    per-class vector breaks the habit <em>and</em> raises per-response accuracy from 60% to
+    78%. Together with a linear probe that decodes the answer from the same hidden states at
+    94&ndash;96% against a permutation null of 49&ndash;50%, this indicates the conclusion is
+    both represented and causally usable, and simply is not used by default. We therefore
+    retract our earlier description of this as a failure to form the conclusion.</p>
+    <p class="ci">Two limits. The recovering cell is the maximum over 35 layer &times;
+    strength combinations and the pattern is not dose-responsive (layer 27 gives 58% at
+    scale 2 and 0% at scale 4), so we report it as a confirmed follow-up rather than a swept
+    result, on five random draws. A sign-flipped vector drives accuracy to 0% at both sites,
+    but that is not evidence of directionality: at layer 27 it leaves the output unparseable
+    on every item, and at layer 16 it collapses to a single constant answer on all 72 pairs.
+    Neither shows the answer inverting, so we do not cite it. Audio Flamingo 3 answers
+    constantly at d2 (72 of 72 pairs), which makes paired accuracy 0% whatever is injected;
+    steering is untestable on that model rather than null.</p>
   </div>
 </section>
 
