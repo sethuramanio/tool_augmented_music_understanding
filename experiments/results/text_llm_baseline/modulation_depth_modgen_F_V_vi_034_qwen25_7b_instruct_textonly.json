@@ -1,0 +1,88 @@
+{
+ "item": {
+  "item_id": "modgen_F_V_vi_034",
+  "home_key": "F major",
+  "tool_report_a": "chord_report: bar1=F, bar2=Bb, bar3=F, bar4=C, bar5=F, bar6=Bb, bar7=C, bar8=F, bar9=G7, bar10=C, bar11=F, bar12=G, bar13=C, bar14=F, bar15=C, bar16=G | target_key=C major | pivot_bar9=G7 | pivot_pitches=G,B,D,F | home_key=F major | relationship=V",
+  "ground_truth_a": "modulates from F major to C major at bar 9 (pivot G7 = V7/V)",
+  "audio_a": "stimuli/suite_gen/modgen_F_V_vi_034_a.wav",
+  "tool_report_b": "chord_report: bar1=F, bar2=Bb, bar3=F, bar4=C, bar5=F, bar6=Bb, bar7=C, bar8=F, bar9=A7, bar10=Dm, bar11=Gm, bar12=A, bar13=Dm, bar14=Gm, bar15=Dm, bar16=A | target_key=D minor | pivot_bar9=A7 | pivot_pitches=A,C#,E,G | home_key=F major | relationship=vi",
+  "ground_truth_b": "modulates from F major to D minor at bar 9 (pivot A7 = V7/vi)",
+  "audio_b": "stimuli/suite_gen/modgen_F_V_vi_034_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen25_7b_instruct_textonly",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to a new major key (C major) partway through."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key is C major."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The evidence suggests a modulation to a new key partway through the progression, and based on the pivot chord G7, the new key is likely to be C major."
+  },
+  {
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The progression does not modulate to a new key partway through; instead, it uses a pivot chord G7 (V7 of C) to emphasize the key of F major."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The evidence does not indicate a modulation to a new key partway through; the progression remains in F major."
+  },
+  {
+   "format": "d_full_report",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The progression modulates to a new key (C major) partway through, starting from bar 9."
+  },
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to a new minor key (D minor) partway through."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The evidence suggests a modulation to a new key partway through, specifically to D minor, as indicated by the pivot chord A7 (which is ii7 in D minor)."
+  },
+  {
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression does not modulate to a new key partway through; instead, it uses a pivot chord A7 (V7 of D) to emphasize the key of F major."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Based on the given information, there is no evidence of a modulation to a new key partway through the progression; the analysis only provides the home key as F major and specific pitches for bar 9, without indicating a change in key."
+  },
+  {
+   "format": "d_full_report",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to a new key (G minor) partway through, specifically in bar 11."
+  }
+ ]
+}

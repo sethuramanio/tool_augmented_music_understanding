@@ -1,0 +1,417 @@
+{
+ "qwen3_instruct_d0_verdict": {
+  "pct": 100.0,
+  "ci": [
+   94.93470601886035,
+   100
+  ],
+  "n": 72
+ },
+ "qwen3_instruct_d1_target_key": {
+  "pct": 100.0,
+  "ci": [
+   94.93470601886035,
+   100
+  ],
+  "n": 72
+ },
+ "qwen3_instruct_d2_pivot_chord": {
+  "pct": 33.333333333333336,
+  "ci": [
+   22.22222222222222,
+   44.44444444444444
+  ],
+  "n": 72
+ },
+ "qwen3_instruct_d3_pivot_pitches": {
+  "pct": 30.555555555555557,
+  "ci": [
+   20.833333333333336,
+   41.66666666666667
+  ],
+  "n": 72
+ },
+ "qwen3_thinking_audited_d0_verdict": {
+  "pct": 22.5,
+  "ci": [
+   10.0,
+   35.0
+  ],
+  "n": 40,
+  "resolution_pct": 45.0,
+  "resolution_ci": [
+   34.57751037437976,
+   55.88068698826599
+  ]
+ },
+ "qwen3_thinking_audited_d1_target_key": {
+  "pct": 90.0,
+  "ci": [
+   80.0,
+   97.5
+  ],
+  "n": 40,
+  "resolution_pct": 95.0,
+  "resolution_ci": [
+   87.8375474489178,
+   98.03867628727045
+  ]
+ },
+ "qwen3_thinking_audited_d2_pivot_chord": {
+  "pct": 0.0,
+  "ci": [
+   0,
+   8.762453925039232
+  ],
+  "n": 40,
+  "resolution_pct": 35.0,
+  "resolution_ci": [
+   25.45439440982969,
+   45.92019767810756
+  ]
+ },
+ "qwen3_thinking_audited_d3_pivot_pitches": {
+  "pct": 0.0,
+  "ci": [
+   0,
+   8.762453925039232
+  ],
+  "n": 40,
+  "resolution_pct": 5.0,
+  "resolution_ci": [
+   1.9613237127295562,
+   12.1624525510822
+  ]
+ },
+ "textllm_d0_verdict": {
+  "pct": 100.0,
+  "ci": [
+   94.93470601886035,
+   100
+  ],
+  "n": 72
+ },
+ "textllm_d1_target_key": {
+  "pct": 91.66666666666667,
+  "ci": [
+   84.72222222222221,
+   97.22222222222221
+  ],
+  "n": 72
+ },
+ "textllm_d2_pivot_chord": {
+  "pct": 4.166666666666667,
+  "ci": [
+   0.0,
+   9.722222222222223
+  ],
+  "n": 72
+ },
+ "textllm_d3_pivot_pitches": {
+  "pct": 0.0,
+  "ci": [
+   0,
+   5.0652939811396385
+  ],
+  "n": 72
+ },
+ "textllm_d_full_report": {
+  "pct": 63.888888888888886,
+  "ci": [
+   52.77777777777778,
+   75.0
+  ],
+  "n": 72
+ },
+ "tempo_qwen_with_audio": {
+  "mae": 29.333333333333332,
+  "ci": [
+   23.55666666666667,
+   35.44666666666667
+  ],
+  "n": 60
+ },
+ "tempo_qwen_no_audio": {
+  "mae": 28.80666666666667,
+  "ci": [
+   24.264999999999997,
+   33.58833333333333
+  ],
+  "n": 60
+ },
+ "tempo_af3_with_audio": {
+  "mae": 28.80666666666667,
+  "ci": [
+   24.186666666666667,
+   33.42166666666667
+  ],
+  "n": 60
+ },
+ "tempo_af3_no_audio": {
+  "mae": 28.80666666666667,
+  "ci": [
+   24.211666666666666,
+   33.49666666666666
+  ],
+  "n": 60
+ },
+ "tempo_music_flamingo_with_audio": {
+  "mae": 15.9415,
+  "ci": [
+   10.951333333333334,
+   21.505499999999998
+  ],
+  "n": 60
+ },
+ "tempo_music_flamingo_no_audio": {
+  "mae": 28.80666666666667,
+  "ci": [
+   24.263333333333332,
+   33.39
+  ],
+  "n": 60
+ },
+ "cot_base_model_d0_verdict": {
+  "single_pct": 100.0,
+  "cot_pct": 100.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "cot_base_model_d1_target_key": {
+  "single_pct": 77.77777777777777,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   -87.5,
+   -68.05555555555556
+  ],
+  "n": 72
+ },
+ "cot_base_model_d2_pivot_chord": {
+  "single_pct": 26.38888888888889,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   -36.11111111111111,
+   -16.666666666666664
+  ],
+  "n": 72
+ },
+ "cot_base_model_d3_pivot_pitches": {
+  "single_pct": 0.0,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "cot_af3_d0_verdict": {
+  "single_pct": 100.0,
+  "cot_pct": 100.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "cot_af3_d1_target_key": {
+  "single_pct": 79.16666666666667,
+  "cot_pct": 45.833333333333336,
+  "delta_ci": [
+   -47.22222222222222,
+   -19.444444444444443
+  ],
+  "n": 72
+ },
+ "cot_af3_d2_pivot_chord": {
+  "single_pct": 0.0,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "cot_af3_d3_pivot_pitches": {
+  "single_pct": 0.0,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "cot_music_flamingo_d0_verdict": {
+  "single_pct": 100.0,
+  "cot_pct": 100.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "cot_music_flamingo_d1_target_key": {
+  "single_pct": 65.27777777777777,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   -76.38888888888889,
+   -54.166666666666664
+  ],
+  "n": 72
+ },
+ "cot_music_flamingo_d2_pivot_chord": {
+  "single_pct": 9.722222222222221,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   -16.666666666666664,
+   -4.166666666666666
+  ],
+  "n": 72
+ },
+ "cot_music_flamingo_d3_pivot_pitches": {
+  "single_pct": 4.166666666666667,
+  "cot_pct": 0.0,
+  "delta_ci": [
+   -9.722222222222223,
+   0.0
+  ],
+  "n": 72
+ },
+ "twocall_af3_d0_verdict": {
+  "single_pct": 100.0,
+  "twocall_pct": 100.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "twocall_af3_d1_target_key": {
+  "single_pct": 79.16666666666667,
+  "twocall_pct": 100.0,
+  "delta_ci": [
+   12.5,
+   30.555555555555557
+  ],
+  "n": 72
+ },
+ "twocall_af3_d2_pivot_chord": {
+  "single_pct": 0.0,
+  "twocall_pct": 0.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "twocall_af3_d3_pivot_pitches": {
+  "single_pct": 0.0,
+  "twocall_pct": 0.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "twocall_music_flamingo_d0_verdict": {
+  "single_pct": 100.0,
+  "twocall_pct": 100.0,
+  "delta_ci": [
+   0.0,
+   0.0
+  ],
+  "n": 72
+ },
+ "twocall_music_flamingo_d1_target_key": {
+  "single_pct": 65.27777777777777,
+  "twocall_pct": 25.0,
+  "delta_ci": [
+   -52.77777777777778,
+   -27.77777777777778
+  ],
+  "n": 72
+ },
+ "twocall_music_flamingo_d2_pivot_chord": {
+  "single_pct": 9.722222222222221,
+  "twocall_pct": 0.0,
+  "delta_ci": [
+   -16.666666666666664,
+   -2.7777777777777777
+  ],
+  "n": 72
+ },
+ "twocall_music_flamingo_d3_pivot_pitches": {
+  "single_pct": 4.166666666666667,
+  "twocall_pct": 0.0,
+  "delta_ci": [
+   -9.722222222222223,
+   0.0
+  ],
+  "n": 72
+ },
+ "guitarset_follow_Music Flamingo": {
+  "k": 37,
+  "n": 37,
+  "pct": 100.0,
+  "ci": [
+   90.59390425448564,
+   100
+  ]
+ },
+ "guitarset_follow_Qwen2.5-Omni": {
+  "k": 17,
+  "n": 33,
+  "pct": 51.515151515151516,
+  "ci": [
+   35.218104586210245,
+   67.49621835307578
+  ]
+ },
+ "guitarset_follow_Audio Flamingo 3": {
+  "k": 6,
+  "n": 30,
+  "pct": 20.0,
+  "ci": [
+   9.504978102401235,
+   37.30604738102745
+  ]
+ },
+ "guitarset_follow_Gemini 2.5 Flash": {
+  "k": 5,
+  "n": 5,
+  "pct": 100.0,
+  "ci": [
+   56.550850524791905,
+   100
+  ]
+ },
+ "guitarset_follow_Gemini 3.6 Flash": {
+  "k": 9,
+  "n": 9,
+  "pct": 100.0,
+  "ci": [
+   70.08472464490407,
+   100
+  ]
+ },
+ "verif_follow_synthetic (Qwen)": {
+  "k": 60,
+  "n": 60,
+  "pct": 100.0,
+  "ci": [
+   93.9826069522067,
+   99.99999999999999
+  ]
+ },
+ "verif_follow_librosa (Qwen)": {
+  "k": 56,
+  "n": 60,
+  "pct": 93.33333333333333,
+  "ci": [
+   84.07442010623228,
+   97.3771725856802
+  ]
+ }
+}

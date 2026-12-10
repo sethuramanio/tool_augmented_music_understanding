@@ -1,0 +1,88 @@
+{
+ "item": {
+  "item_id": "modgen_As_IV_iii_003",
+  "home_key": "Bb major",
+  "tool_report_a": "chord_report: bar1=Bb, bar2=Eb, bar3=Bb, bar4=F, bar5=Bb, bar6=Eb, bar7=F, bar8=Bb, bar9=Bb7, bar10=Eb, bar11=Ab, bar12=Bb, bar13=Eb, bar14=Ab, bar15=Eb, bar16=Bb | target_key=Eb major | pivot_bar9=Bb7 | pivot_pitches=Bb,D,F,Ab | home_key=Bb major | relationship=IV",
+  "ground_truth_a": "modulates from Bb major to Eb major at bar 9 (pivot Bb7 = V7/IV)",
+  "audio_a": "stimuli/suite_gen/modgen_As_IV_iii_003_a.wav",
+  "tool_report_b": "chord_report: bar1=Bb, bar2=Eb, bar3=Bb, bar4=F, bar5=Bb, bar6=Eb, bar7=F, bar8=Bb, bar9=A7, bar10=Dm, bar11=Gm, bar12=A, bar13=Dm, bar14=Gm, bar15=Dm, bar16=A | target_key=D minor | pivot_bar9=A7 | pivot_pitches=A,C#,E,G | home_key=Bb major | relationship=iii",
+  "ground_truth_b": "modulates from Bb major to D minor at bar 9 (pivot A7 = V7/iii)",
+  "audio_b": "stimuli/suite_gen/modgen_As_IV_iii_003_b.wav"
+ },
+ "phenom": "modulation_depth",
+ "tag": "qwen25_7b_instruct_textonly",
+ "results": [
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to a new major key (Eb major) partway through."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "Yes, the progression modulates to a new key (Eb major) partway through, and the new key is major."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The evidence suggests no modulation to a new key partway through, as the pivot chord Bb7 does not indicate a change in key; the progression remains in Bb major."
+  },
+  {
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The progression does not modulate to a new key partway through; instead, it uses a pivot chord (Bb7) to emphasize the home key of Bb major."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The given progression does not explicitly show a modulation to a new key partway through; it remains in Bb major based on the provided information."
+  },
+  {
+   "format": "d_full_report",
+   "with_audio": 0,
+   "version": "a",
+   "raw_response": "The progression modulates to a new key (Ab major) partway through, specifically in bar 9 with the Bb7 chord transitioning to Ab major in bars 10-16."
+  },
+  {
+   "format": "d0_verdict",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to a new minor key (D minor) partway through."
+  },
+  {
+   "format": "d1_target_key",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Yes, the progression modulates to a new key partway through, and the new key is D minor."
+  },
+  {
+   "format": "d2_pivot_chord",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The evidence suggests a modulation to a new key partway through, specifically to the key of D minor, as indicated by the pivot chord A7 in bar 9."
+  },
+  {
+   "format": "d2r_pivot_chord_rule",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression does not modulate to a new key partway through; instead, it uses A7 as a V7 chord leading to Bb major, which is the home key."
+  },
+  {
+   "format": "d3_pivot_pitches",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "Based on the given information, there is no evidence of a modulation to a new key partway through the progression; the analysis only provides the home key as Bb major and specific pitches for bar 9, without indicating a change in key."
+  },
+  {
+   "format": "d_full_report",
+   "with_audio": 0,
+   "version": "b",
+   "raw_response": "The progression modulates to a new key partway through, specifically to D minor."
+  }
+ ]
+}
