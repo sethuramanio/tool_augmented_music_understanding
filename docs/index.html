@@ -1097,6 +1097,52 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
     sample per item. Gemini models use provider defaults with a 4096-token cap; Gemini 3.6
     Flash reasons internally before answering, Gemini 2.5 Flash does not.</p>
 
+    <h3 class="title is-5">Two axes: how the formats and the depths relate</h3>
+    <p><b>F1&ndash;F6 and d0&ndash;d3 are different axes, measured on different batteries.</b>
+    The formats vary <em>how one fact is written</em> at a roughly fixed depth; the ladder
+    varies <em>how many steps the report leaves</em> with the wording held constant. The
+    ladder exists because the format axis is not clean: F2 names the new key but omits the
+    home key, so it does not establish that a modulation happened at all, and the open
+    models answer &ldquo;does not modulate&rdquo;. Every rung of the ladder contains
+    sufficient information; only the number of inferences changes.</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Format</th><th>What the report contains</th><th>Nearest rung</th></tr></thead>
+      <tbody>
+        <tr><th>F1 verdict</th><td><code>modulates at bar 9 to a new MAJOR key (G major)</code></td><td class="good">d0 &mdash; states the conclusion</td></tr>
+        <tr><th>F3 prose</th><td><code>From bar 9 the harmony re-centres on G major, a major key (pivot chord D7).</code></td><td class="good">d0 &mdash; states the conclusion</td></tr>
+        <tr><th>F2 key&ndash;value</th><td><code>bars9_16_key: G major</code></td><td class="warn">d1 &mdash; but omits the home key</td></tr>
+        <tr class="rowgroup"><th>F4 tool output</th><td><code>chord_report: bar1=C, &hellip; bar9=D7, &hellip;</code></td><td class="bad">&asymp; d2 &mdash; the pivot must be found and used</td></tr>
+        <tr><th>F5 output + noise</th><td>F4 plus <code>tempo_bpm</code>, <code>time_signature</code>, <code>rms_db</code> &hellip;</td><td class="bad">&asymp; d2, with clutter</td></tr>
+        <tr><th>F6 JSON</th><td><code>{"chords_by_bar": {"1": "C", &hellip;}}</code></td><td class="bad">&asymp; d2, restructured</td></tr>
+      </tbody>
+    </table>
+    <p class="ci">F4&ndash;F6 differ from one another in clutter and structure rather than in
+    depth: all three carry the full chord report, so the same two inferences remain. That is
+    why they cluster together in the format profile while F1 and F3 sit apart.</p>
+
+    <h3 class="title is-5">Are the 72 ladder items pairs or single items?</h3>
+    <p><b>Minimal pairs.</b> Each of the 72 items is two separate renders and two separate
+    reports &mdash; a major-target version and a minor-target version of the same
+    progression &mdash; so each rung draws <b>144 responses</b>, not 72. A pair counts as
+    correct only when both members are answered correctly, which is what makes a model that
+    always says &ldquo;major&rdquo; score 0% rather than 50%, and puts chance at 25%.</p>
+    <p>The two batteries are sized differently and should not be confused: the <b>ladder</b>
+    is 72 pairs generated to vary key and harmonic relation, while the <b>format profile</b>
+    is 60 pairs over 12 content realisations, pooling modulation and structure. Confidence
+    intervals on the ladder resample items; on the format profile they resample content
+    realisations, since the five transpositions of one realisation are not independent.</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Rung</th><th>Report (home key A major)</th><th>Inferences left to the model</th></tr></thead>
+      <tbody>
+        <tr><th>d0</th><td><code>modulates at bar 9 to a new MAJOR key (D major)</code></td><td class="good">0</td></tr>
+        <tr><th>d1</th><td><code>home_key: A major, bars9_16_key: D major</code></td><td class="warn">1 &mdash; is D major a major key?</td></tr>
+        <tr><th>d2</th><td><code>home_key: A major, pivot_chord_bar9: A7</code></td><td class="bad">2 &mdash; which key A7 resolves to, then its mode</td></tr>
+        <tr><th>d3</th><td><code>home_key: A major, bar9_pitches: A, C#, E, G</code></td><td class="bad">3 &mdash; name the chord, then as d2</td></tr>
+      </tbody>
+    </table>
+    <p class="ci">The question is identical at every rung &mdash; <em>is the new key major or
+    minor?</em> &mdash; and so is the answer. Only the report changes.</p>
+
     <h3 class="title is-5">Does F2 carry the result? No</h3>
     <p>Modulation F2 gives the new key but not the home key, so the report alone does not
     establish that a modulation occurred. Dropping F2 from the measurement side leaves the
