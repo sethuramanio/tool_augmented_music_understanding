@@ -239,6 +239,51 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
   .rung .meter{grid-column:2;margin-top:.8rem}
   .has-text-justified{text-align:left}
 }
+
+/* ---------- listen section ---------- */
+.pair-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin:1.2rem 0 .5rem}
+.pair-card{border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem;background:var(--bg);
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.pair-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.09);border-color:#c9c9c9}
+.pair-card audio{width:100%;margin:.55rem 0 .7rem;height:36px}
+.pair-tag{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.02em;
+  padding:.2rem .6rem;border-radius:999px;margin-bottom:.1rem}
+.tag-major{background:#e8f3ec;color:#1f7a3f}
+.tag-minor{background:#f6eaf0;color:#9c2b5e}
+.pair-report{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;
+  background:var(--bg-soft);border-radius:7px;padding:.5rem .6rem;margin:.1rem 0 .55rem;line-height:1.5}
+.pair-report .dim{color:var(--muted)}
+.pair-report .hl{background:#fff2c2;padding:.05rem .25rem;border-radius:4px;color:#7a5a00}
+.pair-gt{font-size:.85rem;color:var(--muted);margin:0}
+.pair-note{font-size:.9rem;color:var(--text);max-width:46rem;margin:.3rem auto 1.6rem;text-align:center}
+@media(max-width:720px){.pair-grid{grid-template-columns:1fr}}
+
+/* ---------- scroll reveal ---------- */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal:nth-child(2){transition-delay:.06s}
+.reveal:nth-child(3){transition-delay:.12s}
+
+/* ---------- table polish ---------- */
+.table tbody tr{transition:background .18s ease}
+.table tbody tr:hover{background:#fbfbfd}
+.table tbody tr:hover th{color:var(--strong)}
+
+/* ---------- animated depth bars ---------- */
+.depthwrap{border:1px solid var(--line);border-radius:12px;padding:1.3rem 1.4rem;background:var(--bg-soft);margin:1.4rem 0}
+.depthrow{display:grid;grid-template-columns:7.5rem 1fr 3rem;align-items:center;gap:.8rem;margin:.5rem 0}
+.depthrow .lab{font-size:.85rem;color:var(--muted);text-align:right}
+.depthbar{height:16px;background:#ececf0;border-radius:999px;overflow:hidden}
+.depthbar > i{display:block;height:100%;width:0;border-radius:999px;
+  transition:width 1.1s cubic-bezier(.2,.7,.3,1)}
+.depthwrap.in .depthbar > i{width:var(--w)}
+.depthrow .val{font-size:.85rem;font-weight:700;font-variant-numeric:tabular-nums}
+.b-good > i{background:linear-gradient(90deg,#2f9e5c,#1f7a3f)}
+.b-warn > i{background:linear-gradient(90deg,#d6a52b,#9a6700)}
+.b-bad  > i{background:linear-gradient(90deg,#d4675c,#b4332a)}
+.depthcap{font-size:.82rem;color:var(--muted);margin:.9rem 0 0;text-align:center}
+
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.depthbar > i{transition:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -422,6 +467,65 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
         model follows the report even against the correct answer.
       </p>
     </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<!-- ===================== LISTEN ===================== -->
+<section class="section" id="listen">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered reveal">Hear the stimuli</h2>
+    <p class="has-text-centered reveal" style="max-width:46rem;margin:0 auto 2rem">
+      Every item is a <b>minimal pair</b>: two renders that are identical until one bar,
+      where a single chord decides the answer. The tool report is correct in both cases.
+      The question never changes &mdash; only how much the report leaves you to work out.
+    </p>
+
+    <div class="pair-grid reveal">
+      <div class="pair-card">
+        <div class="pair-tag tag-major">Target: <b>major</b></div>
+        <audio controls preload="none" src="audio/m_major.mp3"></audio>
+        <p class="pair-report"><span class="dim">chord_report:</span> bar1=C &hellip; bar8=C,
+          <b class="hl">bar9=D7</b>, bar10=G &hellip;</p>
+        <p class="pair-gt">C major &rarr; <b>G major</b> at bar 9 &middot; pivot D7 = V7/V</p>
+      </div>
+      <div class="pair-card">
+        <div class="pair-tag tag-minor">Target: <b>minor</b></div>
+        <audio controls preload="none" src="audio/m_minor.mp3"></audio>
+        <p class="pair-report"><span class="dim">chord_report:</span> bar1=C &hellip; bar8=C,
+          <b class="hl">bar9=E7</b>, bar10=Am &hellip;</p>
+        <p class="pair-gt">C major &rarr; <b>A minor</b> at bar 9 &middot; pivot E7 = V7/vi</p>
+      </div>
+    </div>
+    <p class="pair-note reveal"><b>Modulation.</b> The two renders share bars 1&ndash;8. The pivot
+      chord at bar 9 differs &mdash; D7 or E7 &mdash; and that alone fixes whether the new key is
+      major or minor. A model given the full chord report has everything it needs; at the deepest
+      rung it is given only the pivot's four pitches and must name the chord first.</p>
+
+    <div class="pair-grid reveal">
+      <div class="pair-card">
+        <div class="pair-tag tag-major">Cadence: <b>authentic</b></div>
+        <audio controls preload="none" src="audio/c_authentic.mp3"></audio>
+        <p class="pair-report"><span class="dim">chord_report:</span> &hellip; bar7=G,
+          <b class="hl">bar8=C</b></p>
+        <p class="pair-gt">G7 resolves to the tonic C &mdash; authentic (V7&ndash;I)</p>
+      </div>
+      <div class="pair-card">
+        <div class="pair-tag tag-minor">Cadence: <b>deceptive</b></div>
+        <audio controls preload="none" src="audio/c_deceptive.mp3"></audio>
+        <p class="pair-report"><span class="dim">chord_report:</span> &hellip; bar7=G,
+          <b class="hl">bar8=Am</b></p>
+        <p class="pair-gt">G7 resolves to A minor instead &mdash; deceptive (V7&ndash;vi)</p>
+      </div>
+    </div>
+    <p class="pair-note reveal"><b>Cadence.</b> One chord at bar 8 separates the pair. A musician
+      scored 60 of 60 clips correctly from audio alone, across all five tasks; the models score at
+      or below chance without the report.</p>
+    <p class="ci has-text-centered reveal" style="margin-top:1.5rem">
+      Rendered with FluidSynth and the TimGM6mb soundfont from programmatically generated MIDI,
+      so the ground truth is exact. These four clips reproduce the originally recorded analysis
+      field-for-field.</p>
   </div>
 </section>
 
@@ -876,15 +980,15 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
       <thead><tr><th>Model</th><th class="vsep">scale (n)</th><th>audio only</th><th>+ tool</th><th>wrong tool</th>
                  <th class="vsep">motif (n)</th><th>audio only</th><th>+ tool</th><th>wrong tool</th></tr></thead>
       <tbody>
-        <tr><th>Qwen2.5-Omni</th><td class="vsep">19</td><td class="bad">0</td><td class="warn">42</td><td class="bad">58</td>
+        <tr><th>Qwen2.5-Omni</th><td class="vsep">24</td><td class="bad">0</td><td class="warn">50</td><td class="bad">50</td>
             <td class="vsep">31</td><td class="bad">0</td><td class="good">100</td><td class="good">0</td></tr>
-        <tr><th>Music Flamingo</th><td class="vsep">17</td><td class="bad">0</td><td class="bad">0</td><td class="bad">100</td>
+        <tr><th>Music Flamingo</th><td class="vsep">22</td><td class="bad">0</td><td class="bad">0</td><td class="bad">100</td>
             <td class="vsep">30</td><td class="bad">0</td><td class="good">100</td><td class="good">0</td></tr>
-        <tr><th>Audio Flamingo 3</th><td class="vsep">17</td><td class="bad">0</td><td class="good">100</td><td class="good">0</td>
+        <tr><th>Audio Flamingo 3</th><td class="vsep">22</td><td class="bad">0</td><td class="good">100</td><td class="good">0</td>
             <td class="vsep">30</td><td class="bad">0</td><td class="bad">10</td><td class="good">0</td></tr>
-        <tr class="rowgroup"><th>Gemini 2.5 Flash</th><td class="vsep">18</td><td class="warn">28</td><td class="good">94</td><td class="bad">100</td>
-            <td class="vsep">30</td><td class="bad">0</td><td class="good">100</td><td class="warn">33</td></tr>
-        <tr><th>Gemini 3.6 Flash</th><td class="vsep">18</td><td class="warn">22</td><td class="good">100</td><td class="bad">100</td>
+        <tr class="rowgroup"><th>Gemini 2.5 Flash</th><td class="vsep">23</td><td class="warn">26</td><td class="good">96</td><td class="bad">100</td>
+            <td class="vsep">30</td><td class="bad">10</td><td class="good">100</td><td class="warn">33</td></tr>
+        <tr><th>Gemini 3.6 Flash<sup>&dagger;</sup></th><td class="vsep">23</td><td class="warn">26</td><td class="good">100</td><td class="bad">100</td>
             <td class="vsep">30</td><td class="bad">3</td><td class="good">100</td><td class="good">0</td></tr>
       </tbody>
     </table>
@@ -894,10 +998,13 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
     every item. 17% of motif responses and 4.3% of structure responses were affected.
     With the tests made exclusive, Audio Flamingo 3's motif score falls from 87% to 0%,
     and all three open models sit at 0% audio-only, as they do on every other task.
-    Second, the stimuli had to be re-rendered; motif reproduces the original analysis
-    exactly on all 30 items, but 5 of 23 scale items do not (fluidsynth's version was
-    never pinned), and those five are excluded, which is why scale shows a smaller
-    <em>n</em>.</p>
+    Second, <sup>&dagger;</sup>Gemini 3.6 Flash had never been run on either task, and
+    the renders it needed no longer existed, so its audio was regenerated from the
+    original scripts. Motif reproduces the recorded analysis exactly on all 30 items;
+    5 of 23 scale items do not, because fluidsynth's version was never pinned and the
+    scale report's fields are derived from the render. Restricted to the 18 that do
+    reproduce, its scale row reads 22 / 100 / 100 rather than 26 / 100 / 100. The other
+    four models were evaluated on the original audio and need no such caveat.</p>
 
     <h3 class="title is-5">A newer open model, and its reasoning variant</h3>
     <p>Qwen3-Omni on the modulation ladder, 72 items, pair accuracy. The newer
@@ -911,6 +1018,18 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
         <tr><th>Qwen3-Omni Thinking</th><td class="good">100</td><td class="good">100</td><td class="bad">24</td><td class="bad">8</td></tr>
       </tbody>
     </table>
+    <div class="depthwrap reveal">
+      <div class="depthrow"><span class="lab">d0 &middot; stated</span>
+        <span class="depthbar b-good"><i style="--w:100%"></i></span><span class="val">100%</span></div>
+      <div class="depthrow"><span class="lab">d1 &middot; one step</span>
+        <span class="depthbar b-good"><i style="--w:100%"></i></span><span class="val">100%</span></div>
+      <div class="depthrow"><span class="lab">d2 &middot; two steps</span>
+        <span class="depthbar b-bad"><i style="--w:24%"></i></span><span class="val">24%</span></div>
+      <div class="depthrow"><span class="lab">d3 &middot; three steps</span>
+        <span class="depthbar b-bad"><i style="--w:8%"></i></span><span class="val">8%</span></div>
+      <p class="depthcap">Qwen3-Omni <b>Thinking</b>, modulation, no audio. The report is correct at every
+        rung; only the number of steps it leaves changes. Chance is 25%.</p>
+    </div>
     <p class="ci">An earlier version of this run reported 0% at d2 and d3. That was
     truncation, not the model: a bare <code>max_new_tokens</code> is silently ignored by
     this architecture &mdash; the budget has to be passed as
@@ -1101,5 +1220,29 @@ document.getElementById("audio-toggle").addEventListener("change", function(e){
 paint();
 </script>
 
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var targets = document.querySelectorAll('.reveal, .depthwrap');
+  if (reduce || !('IntersectionObserver' in window)) {
+    targets.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  targets.forEach(function (el) { io.observe(el); });
+
+  // only one clip plays at a time
+  var players = document.querySelectorAll('audio');
+  players.forEach(function (a) {
+    a.addEventListener('play', function () {
+      players.forEach(function (o) { if (o !== a) { o.pause(); } });
+    });
+  });
+})();
+</script>
 </body>
 </html>

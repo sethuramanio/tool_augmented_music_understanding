@@ -26,3 +26,6 @@ experiments/stimuli/
 
 # Soundfonts: 5.7 MB binaries, fetch with experiments/scripts/fetch_soundfont.sh
 experiments/assets/soundfonts/
+
+# Demo clips served by the project page (4 files, ~670 KB)
+!docs/audio/*.mp3
