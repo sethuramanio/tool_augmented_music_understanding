@@ -803,26 +803,30 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
 <section class="section">
   <div class="container is-max-desktop">
     <div class="has-text-centered"><span class="finding-label">Finding 5</span></div>
-    <h2 class="title is-3 has-text-centered">Derivation fails either because the conclusion is never formed or because it is lost</h2>
+    <h2 class="title is-3 has-text-centered">Derivation fails either because the conclusion is never read out or because it is lost</h2>
     <div class="content has-text-justified">
       <p>
         Behavioral failure alone cannot tell us whether the model never computes an answer or computes one
-        it fails to use. A <em>logit lens</em> on the frozen Qwen2.5-Omni projects the residual stream at
-        the answer position through the output head at every layer, tracking its preference between the two
-        candidate answers. The two tasks diverge.
+        it fails to use. A <em>logit lens</em> projects the residual stream at the answer position through
+        the output head at every layer, tracking its preference between the two candidate answers; a
+        <em>linear probe</em> asks instead whether the answer is in those hidden states at all, whether or
+        not the output head reads it; and <em>steering</em> asks whether that signal can be used causally.
+        Run on two models, Qwen2.5-Omni and Audio Flamingo 3. The two tasks diverge.
       </p>
     </div>
 
     <div class="mech-grid">
       <div class="mech absence">
-        <p class="tag">Modulation &mdash; absence</p>
-        <p class="big">never</p>
-        <h4>The conclusion is not formed</h4>
+        <p class="tag">Modulation &mdash; present, not read out</p>
+        <p class="big">94&ndash;96%</p>
+        <h4>It is formed, then not used</h4>
         <p>
-          The correct answer never becomes reliably decodable at any layer. Activation steering does not
-          recover it &mdash; Qwen moves from 25% to at most 29% across seven layers &mdash; and stating the
-          required rule in the prompt moves the open models nowhere (Qwen 26&rarr;12, AF3 0&rarr;0,
-          MF 6&rarr;0) while lifting the Geminis to 92% and 99%. There is nothing internal to recover.
+          The answer never becomes decodable through either model's <em>output head</em> at any layer. But a
+          linear probe on the same hidden states recovers it at <b>94&ndash;96%</b> held-out accuracy against
+          a 49&ndash;50% permutation null, and injecting the per-class direction lifts Qwen2.5-Omni from 26%
+          to <b>58%</b> pair accuracy, where five norm-matched random vectors give 22% &plusmn; 5 &mdash;
+          below baseline. So the conclusion is both represented and causally usable; the model simply does
+          not use it. We previously described this as absence, on the logit lens alone, and retract that.
         </p>
       </div>
       <div class="mech loss">
@@ -845,7 +849,9 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
         Logit lens on Qwen2.5-Omni: log-probability margin between the correct and incorrect answer words
         decoded from each layer. With derivation required the margin never leaves zero for modulation
         (d2, n = 72 items) but rises to +0.9 at layer 25 for structure (F4, n = 30) before falling at the
-        output.
+        output. Audio Flamingo 3 behaves the same way on modulation: +0.05 at d2 against +4.43 when the
+        verdict is stated. The flat modulation trace is a property of the output head, not of the hidden
+        states &mdash; a linear probe on those same states reaches 94&ndash;96%.
       </p>
     </figure>
   </div>
@@ -923,7 +929,7 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
       <ol class="takeaways">
         <li><b>The failure is ordered by inferential distance, not by surface form.</b> One elementary step costs up to 43 points, and the step at which a model collapses differs by task.</li>
         <li><b>It is not a knowledge gap at the first step.</b> Every model answers the required fact perfectly alone. Deeper down a real gap (chord spelling, 0&ndash;23%) is mixed in for everyone, frontier models included.</li>
-        <li><b>Only one of the two mechanisms is addressable by prompting.</b> A conclusion that is formed and lost can be caught; one that is never formed cannot.</li>
+        <li><b>The two mechanisms call for different fixes.</b> A conclusion that is formed and lost can be caught by externalising it; one that is formed but never read out needs the readout changed, not the prompt &mdash; which is why stating the rule moves the open models nowhere while steering the representation directly does.</li>
       </ol>
     </div>
   </div>
