@@ -1,0 +1,5 @@
+condition,n
+audio_only,600
+audio_plus_annot,600
+annot_only,600
+audio_plus_wrong_annot,600

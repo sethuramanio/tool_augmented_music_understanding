@@ -1,0 +1,11 @@
+model,task,audio_only_pct,audio_only_ci_lo,audio_only_ci_hi,audio_only_n,annot_only_pct,annot_only_ci_lo,annot_only_ci_hi,annot_only_n,audio_plus_annot_pct,audio_plus_annot_ci_lo,audio_plus_annot_ci_hi,audio_plus_annot_n,stated_minus_derived_pp
+Qwen2.5-Omni,key,55.0,41.7,66.7,60,100.0,100.0,100.0,60,98.3,95.0,100.0,60,45.0
+Qwen2.5-Omni,chord,25.0,15.0,36.7,60,86.7,76.7,95.0,60,58.3,45.0,70.0,60,61.7
+Music Flamingo,key,61.7,50.0,73.3,60,100.0,100.0,100.0,60,100.0,100.0,100.0,60,38.3
+Music Flamingo,chord,31.7,20.0,43.3,60,58.3,45.0,71.7,60,46.7,33.3,60.0,60,26.6
+Audio Flamingo 3,key,50.0,36.7,63.3,60,100.0,100.0,100.0,60,96.7,91.7,100.0,60,50.0
+Audio Flamingo 3,chord,35.0,23.3,46.7,60,36.7,25.0,48.3,60,48.3,36.7,60.0,60,1.7
+Gemini 2.5 Flash,key,8.3,1.7,16.7,60,100.0,100.0,100.0,60,98.3,95.0,100.0,60,91.7
+Gemini 2.5 Flash,chord,6.7,1.7,13.3,60,98.3,95.0,100.0,60,96.7,91.7,100.0,60,91.6
+Gemini 3.6 Flash,key,15.0,6.7,25.0,60,100.0,100.0,100.0,60,100.0,100.0,100.0,60,85.0
+Gemini 3.6 Flash,chord,13.3,5.0,23.3,60,83.3,73.3,91.7,60,61.7,50.0,73.3,60,70.0
