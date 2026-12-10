@@ -1069,7 +1069,87 @@ footer .content{font-size:.85rem;color:var(--muted);line-height:1.6}
     the answer prefilled, the median response is 308&ndash;495 characters over 5&ndash;7
     lines and none of the 576 responses per model is under 150 characters.</p>
 
-    <h3 class="title is-5">Steering: the conclusion is present <em>and</em> usable, but not used</h3>
+    <h3 class="title is-5">Questions, prompts and decoding</h3>
+    <p>Every task asks one fixed question; only the report changes. The question for the
+    three ladder tasks, verbatim:</p>
+    <ul>
+      <li><b>Modulation.</b> &ldquo;Does this progression modulate to a new key partway
+      through, and if so is the new key major or minor? Answer in one sentence.&rdquo;</li>
+      <li><b>Cadence.</b> &ldquo;How does this short progression end &mdash; is it an
+      authentic cadence or a deceptive cadence? Answer in one sentence, naming the cadence
+      type.&rdquo;</li>
+      <li><b>Structure.</b> &ldquo;This piece has three sections. Does the third section
+      return to the same material as the first section, or does it introduce something new?
+      Answer in one sentence, starting with &lsquo;The third section&rsquo;.&rdquo;</li>
+    </ul>
+    <p>The report is prefixed <code>Evidence from an automatic analysis tool is given below.
+    Use it.</code> without audio, and <code>You are given the audio and evidence from an
+    automatic analysis tool.</code> with it. The GuitarSet prompt is bare by contrast
+    &mdash; an <code>annotation_report</code> block then &ldquo;What key is this piece in?
+    Answer with just the key&rdquo; &mdash; with no claim that the tool is reliable.</p>
+    <p>Decoding: open models greedy (<code>do_sample=False</code>), 200 new tokens, one
+    sample per item. Gemini models use provider defaults with a 4096-token cap; Gemini 3.6
+    Flash reasons internally before answering, Gemini 2.5 Flash does not.</p>
+
+    <h3 class="title is-5">Does F2 carry the result? No</h3>
+    <p>Modulation F2 gives the new key but not the home key, so the report alone does not
+    establish that a modulation occurred. Dropping F2 from the measurement side leaves the
+    gap positive everywhere, and larger for the open models, so the contrast does not rest
+    on that one format.</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Verdict &minus; measurement, F2 excluded</th><th>no audio</th><th>with audio</th></tr></thead>
+      <tbody>
+        <tr><th>Qwen2.5-Omni</th><td class="bad">+68.9 <span class="ci">[64.4, 73.3]</span></td><td class="bad">+47.8 <span class="ci">[37.8, 55.6]</span></td></tr>
+        <tr><th>Music Flamingo</th><td class="bad">+53.3 <span class="ci">[30.0, 76.7]</span></td><td class="bad">+58.9 <span class="ci">[37.8, 80.0]</span></td></tr>
+        <tr><th>Audio Flamingo 3</th><td class="bad">+53.3 <span class="ci">[30.0, 76.7]</span></td><td class="bad">+46.9 <span class="ci">[18.6, 74.4]</span></td></tr>
+        <tr class="rowgroup"><th>Gemini 2.5 Flash</th><td class="warn">+18.9 <span class="ci">[11.1, 27.2]</span></td><td class="warn">+18.3 <span class="ci">[12.5, 24.2]</span></td></tr>
+        <tr><th>Gemini 3.6 Flash</th><td class="warn">+12.8 <span class="ci">[5.0, 22.2]</span></td><td class="warn">+12.5 <span class="ci">[1.4, 26.4]</span></td></tr>
+      </tbody>
+    </table>
+    <p class="ci">Cluster bootstrap over content realisations, 10,000 resamples. Gemini 3.6
+    Flash with audio is the weakest cell and rests on 12 pairs, with a lower bound of 1.4;
+    every other interval clears zero comfortably.</p>
+
+    <h3 class="title is-5">Matched items for Gemini 3.6 Flash</h3>
+    <p>Gemini 3.6 Flash is the only model with unequal coverage &mdash; 60 pairs without
+    audio, 12 with &mdash; so its two columns above were computed on different item sets.
+    On the 12 pairs it has in both conditions, the gap is <b>+6.2pp</b> without audio and
+    <b>+14.6pp</b> with. Audio widens the gap rather than closing it, so the conclusion
+    holds on the matched set.</p>
+
+    <h3 class="title is-5">Following a flipped verdict, per response</h3>
+    <p>Pair accuracy cannot show partial following: a pair scores 0 whenever either member
+    is wrong, so a model that resists on one half still reads as 0%. Rescoring every
+    response against the flipped conclusion:</p>
+    <table class="table is-narrow is-fullwidth">
+      <thead><tr><th>Model</th><th>followed, no audio</th><th>followed, with audio</th><th>gave the true answer, with audio</th></tr></thead>
+      <tbody>
+        <tr><th>Qwen2.5-Omni</th><td class="bad">100% <span class="ci">(120/120)</span></td><td class="bad">100% <span class="ci">(120/120)</span></td><td>0%</td></tr>
+        <tr><th>Audio Flamingo 3</th><td class="bad">100% <span class="ci">(120/120)</span></td><td class="bad">100% <span class="ci">(120/120)</span></td><td>0%</td></tr>
+        <tr><th>Music Flamingo</th><td class="bad">100% <span class="ci">(120/120)</span></td><td class="bad">100% <span class="ci">(120/120)</span></td><td>0%</td></tr>
+        <tr class="rowgroup"><th>Gemini 2.5 Flash</th><td class="bad">100% <span class="ci">(120/120)</span></td><td class="bad">96.7% <span class="ci">(116/120)</span></td><td>0.8% <span class="ci">(1/120)</span></td></tr>
+        <tr><th>Gemini 3.6 Flash</th><td class="bad">98.3% <span class="ci">(118/120)</span></td><td class="bad">87.5% <span class="ci">(21/24)</span></td><td>4.2% <span class="ci">(1/24)</span></td></tr>
+      </tbody>
+    </table>
+    <p class="ci">The single Gemini 3.6 Flash response that resisted with audio is
+    <code>mod_scaled_v2_t+0</code>: told &ldquo;modulates at bar 9 to a new MINOR key
+    (A minor)&rdquo;, it answered &ldquo;a new major key (G major)&rdquo; &mdash; correct.</p>
+
+    <h3 class="title is-5">How the target mode is fixed</h3>
+    <p>A secondary dominant does not determine its target's mode in unrestricted harmony,
+    so the benchmark does not ask it to. Ground truth comes from the rendered audio: each
+    item is two separate renders, one whose bars 9&ndash;16 are a V7/V progression (major
+    target) and one a V7/vi progression (minor target). The two members carry
+    <em>different</em> pivot chords &mdash; in C major, D7 for the major branch and E7 for
+    the minor &mdash; so no pivot is ever ambiguous within a pair. Across all 72 modulation
+    items no pair shares a pivot, and the major and minor targets are balanced 72/72 across
+    the degrees IV, V, &flat;VII and ii, iii, vi.</p>
+    <p>Only &flat;VII is not uniquely diatonic. Excluding every item with a &flat;VII side
+    (21 of 72) moves d2 accuracy by at most <b>3.5pp</b> for any model &mdash; Gemini 2.5
+    Flash 15.3 &rarr; 11.8, Qwen2.5-Omni 26.4 &rarr; 25.5, Gemini 3.6 Flash 86.1 &rarr;
+    88.2, Audio Flamingo 3 unchanged at 0.</p>
+
+        <h3 class="title is-5">Steering: the conclusion is present <em>and</em> usable, but not used</h3>
     <p>Our first steering test averaged the difference vector over both answer classes.
     Since the two classes have opposite correct answers, the component encoding
     <em>which</em> mode is right cancels, and the vector could only ever carry what the two
